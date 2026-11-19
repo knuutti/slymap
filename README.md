@@ -3,6 +3,21 @@
 Interactive maps for the Sly Cooper series. The map layout is based on SoniMap
 (a Sonic Frontiers map).
 
+## AI usage
+<table>
+  <tr>
+    <td align="center" width="64">
+      <a href="https://github.com/knuutti/knuutti#ai-usage-labels"><img src="https://raw.githubusercontent.com/knuutti/knuutti/main/assets/ai-assisted.png" alt="AI Assisted" width="48" height="48"/></a>
+    </td>
+    <td>
+      <b>AI Assisted</b>: Human-led project where AI writes substantial parts of the code under my direction, review and testing.
+      The project started as a fork of the <a href="https://github.com/tashiww/sonimap">sonimap</a> project, and during 2026 the development transitioned to AI-driven agentic development where almost 100% of the new code is written by AI.
+    </td>
+  </tr>
+</table>
+
+See the [AI usage label definitions](https://github.com/knuutti/knuutti#ai-usage-labels) for details.
+
 ## Running locally
 
 The page loads its data with `fetch`, so serve the folder over HTTP:

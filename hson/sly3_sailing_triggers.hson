@@ -8,6 +8,7 @@
     {"type":"Island Entry Trigger","name":"X Marks the Spot: Dagger Isle entry","position":[110406,0,-46835],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-1360,9905],"vertices":[[-18056,3199],[3823,-18894],[18055,-10939],[-13477,18894]]}},
     {"type":"Ship Fight Trigger","name":"Battle on the High Seas: 3-ship fight","position":[170698,0,209084],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-12000,12000],"vertices":[[-12000,-12000],[12000,-12000],[12000,12000],[-12000,12000]]}},
     {"type":"Ship Fight Trigger","name":"Battle on the High Seas: 4-ship fight","position":[307678,0,160298],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-12000,12000],"vertices":[[-12000,-12000],[12000,-12000],[12000,12000],[-12000,12000]]}},
-    {"type":"Ship Start","name":"Ship start, day 2","position":[92581,-31378,0],"parameters":{}}
+    {"type":"Ship Start","name":"Ship start, day 2","position":[92581,-31378,0],"parameters":{}},
+    {"type":"Enemy Ship Start","name":"Battle on the High Seas: fight 1 enemy ship","position":[111970,0,340553],"parameters":{"heading":"The arrow shows its heading (not to scale)","note":"First try only. After a retry it is placed relative to your ship","vertices":[[-3450,-6091],[5945,2379],[1232,2175],[-1016,6322]]}}
   ]
 }

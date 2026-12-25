@@ -80,9 +80,10 @@ function getShape(item, style, projection) {
   const color = style.color;
 
   if (Array.isArray(params.vertices)) {
-    const vertices = params.vertices.map((vertex) =>
-      projection.toLatLng([item.position[0] + vertex[0], item.position[2] + vertex[1]]));
-    return L.polygon(vertices, { color, weight: 1 });
+    // `holes` are rings cut out of the area, given like the vertices
+    const rings = [params.vertices, ...(params.holes ?? [])].map((ring) => ring.map((vertex) =>
+      projection.toLatLng([item.position[0] + vertex[0], item.position[2] + vertex[1]])));
+    return L.polygon(rings, { color, weight: 1 });
   }
   if (Array.isArray(params.points)) {
     const points = params.points.map((point) =>
@@ -122,8 +123,17 @@ function getPopup(item, label, filename, findMap) {
     '<p><span class="emphasize">file:</span> ' + filename + '</p>' +
     model +
     dimensions +
-    '<pre>' + JSON.stringify(item, null, 2) + '</pre>'
+    '<pre>' + JSON.stringify(item, shortenOutlines, 2) + '</pre>'
   );
+}
+
+/* Long outlines would fill the whole popup, so only their length is shown. */
+const MAX_POPUP_POINTS = 12;
+function shortenOutlines(key, value) {
+  if (key == 'holes' && Array.isArray(value)) {
+    return `(${value.length})`;
+  }
+  return key == 'vertices' && value.length > MAX_POPUP_POINTS ? `(${value.length} points)` : value;
 }
 
 /* The marker or shape an object is drawn as; an icon wins over a shape. */

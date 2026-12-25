@@ -1,0 +1,17 @@
+{
+  "objects": [
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 1","position":[-4748,1000,580],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[-4748,580,710],"heightRange":[0,2000],"step":"0xf94","vertices":[[-1383,-294],[294,-1383],[1383,294],[-294,1383]]}},
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 2","position":[-4578,1000,4073],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[-4578,4073,234],"heightRange":[0,2000],"step":"0xf96","vertices":[[-700,-700],[700,-700],[700,700],[-700,700]]}},
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 3","position":[-2516,1000,5691],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[-2516,5691,935],"heightRange":[0,2000],"step":"0xf98","vertices":[[-332,-781],[781,-332],[332,781],[-781,332]]}},
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 4","position":[1777,1000,1739],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[1333,1533,231],"heightRange":[0,2000],"step":"0xf9a","vertices":[[-1000,-1000],[1000,-1000],[1000,1000],[-1000,1000]]}},
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 5","position":[2407,1000,6083],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[2459,5745,918],"heightRange":[0,2000],"step":"0xf9c","vertices":[[-69,-988],[988,-69],[69,988],[-988,69]]}},
+    {"type":"Penelope Checkpoint","name":"Penelope checkpoint 6","position":[6598,1000,3834],"parameters":{"trigger":"Penelope enters the box; the last box entered counts","penelopeRestartsAt":[6688,4463,933],"heightRange":[0,2000],"step":"0x7f7","vertices":[[-1271,-620],[620,-1271],[1271,620],[-620,1271]]}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 1","position":[-4748,580,710],"parameters":{"checkpoint":1,"distanceToFinish":9324}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 2","position":[-4578,4073,234],"parameters":{"checkpoint":2,"distanceToFinish":9499}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 3","position":[-2516,5691,935],"parameters":{"checkpoint":3,"distanceToFinish":8254}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 4","position":[1333,1533,231],"parameters":{"checkpoint":4,"distanceToFinish":3208}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 5","position":[2459,5745,918],"parameters":{"checkpoint":5,"distanceToFinish":4811}},
+    {"type":"Penelope Restart","name":"Penelope restart, checkpoint 6","position":[6688,4463,933],"parameters":{"checkpoint":6,"distanceToFinish":3736}},
+    {"type":"Bentley Restart","name":"Bentley restart, all checkpoints","position":[4308,977,1039],"parameters":{}}
+  ]
+}

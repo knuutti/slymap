@@ -211,8 +211,8 @@
               "image": "base_img/pirates.png", "calib": { "origin": [1630, 2346], "scale": 0.123, "flip": "y", "rotate": 90 },
               "data": ["hson/sly3_pirates_walkzones.hson", "hson/sly3_pirates_checkpoints.hson"] },
             { "id": "sailing", "name": "Sailing Hub", "location": "Caribbean Sea", "kind": "hub",
-              "image": "base_img/sailing.png", "calib": { "origin": [1889, 1950], "scale": 0.00413 },
-              "data": [] }
+              "image": "base_img/sailing.png", "calib": { "origin": [1889, 1950], "scale": 0.00413, "flip": "y", "rotate": 90 },
+              "data": ["hson/sly3_sailing_triggers.hson"] }
           ]
         },
         {

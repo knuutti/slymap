@@ -1,0 +1,13 @@
+{
+  "objects": [
+    {"type":"Job Trigger Box","name":"Crusher from the Depths","position":[-287007,0,177890],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-2197,3785],"vertices":[[-10767,-9865],[10767,-9865],[10767,9865],[-10767,9865]]}},
+    {"type":"Job Trigger Box","name":"Battle on the High Seas","position":[111970,0,299962],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-17875,17875],"vertices":[[-17875,-17875],[17875,-17875],[17875,17874],[-17875,17874]]}},
+    {"type":"Job Trigger Box","name":"Deep Sea Danger","position":[383218,0,-283020],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-1748,9497],"vertices":[[-15869,4136],[-4352,-15812],[15870,-4136],[4353,15812]]}},
+    {"type":"Job Trigger Box","name":"Operation: Reverse Double-Cross","position":[-306692,0,-223326],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-17030,17030],"vertices":[[-17029,-17030],[17030,-17030],[17030,17029],[-17029,17029]]}},
+    {"type":"Ship Fight Trigger","name":"X Marks the Spot: ship fight","position":[94416,0,-56578],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-7619,12255],"vertices":[[-30095,4005],[2767,-30234],[30096,-4004],[-2766,30235]]}},
+    {"type":"Island Entry Trigger","name":"X Marks the Spot: Dagger Isle entry","position":[110406,0,-46835],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-1360,9905],"vertices":[[-18056,3199],[3823,-18894],[18055,-10939],[-13477,18894]]}},
+    {"type":"Ship Fight Trigger","name":"Battle on the High Seas: 3-ship fight","position":[170698,0,209084],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-12000,12000],"vertices":[[-12000,-12000],[12000,-12000],[12000,12000],[-12000,12000]]}},
+    {"type":"Ship Fight Trigger","name":"Battle on the High Seas: 4-ship fight","position":[307678,0,160298],"parameters":{"trigger":"Your ship's centre is inside while sailing","heightRange":[-12000,12000],"vertices":[[-12000,-12000],[12000,-12000],[12000,12000],[-12000,12000]]}},
+    {"type":"Ship Start","name":"Ship start, day 2","position":[92581,-31378,0],"parameters":{}}
+  ]
+}

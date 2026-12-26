@@ -5,6 +5,7 @@
 {"type": "Entrance", "name": "2 restart", "position": [-8224.48, 2102.54, 1075.06], "parameters": {"internalName": "2_restart", "entranceId": 2185}},
 {"type": "Entrance", "name": "1 start", "position": [-3649.33, 7081.97, 1096.29], "parameters": {"internalName": "1_start", "entranceId": 2187}},
 {"type": "Level Exit", "name": "To A Daring Rescue", "position": [5450.05, -1069.98, 376.04], "parameters": {"level": "cw_security"}},
+{"type": "Level Exit Area", "name": "To A Daring Rescue", "position": [5450.05, 376.04, -1069.98], "parameters": {"level": "cw_security", "exitId": 2459, "height": [-123.96, 876.04], "vertices": [[-746.75, -832.08], [217.61, -1096.65], [746.75, 832.08], [-217.62, 1096.65]]}},
 {"type": "Guard Spot", "name": "Guard", "position": [-5431.37, -2619.37, 542.74], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [1423.54, 5572.31, 562.54], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [5663.36, 666.77, 568.56], "parameters": {}},

@@ -48,6 +48,8 @@
   "Event Trigger": { "color": "#a9a9a9", "label": "Event Triggers" },
   "Interaction Point": { "color": "#42d4f4", "label": "Interaction Points" },
   "Level Exit": { "color": "#aaffc3", "label": "Level Exits" },
+  "Level Exit Area": { "color": "#00e676", "label": "Level Entry / Exit Areas" },
+  "Fallback Exit Area": { "color": "#7f8c8d", "label": "Fallback Exit Areas" },
   "Guard Patrol: Flashlight Guards": { "color": "#e6194b" },
   "Guard Patrol: Small Guards": { "color": "#ff9f1c" },
   "Bear Patrol": { "color": "#8b4513" },

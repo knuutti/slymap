@@ -6,7 +6,11 @@
 {"type": "Entrance", "name": "back inside", "position": [-3257.07, 86.04, 5.2], "parameters": {"internalName": "back_inside", "entranceId": 2155}},
 {"type": "Entrance", "name": "from hub", "position": [-4576.15, 660.81, 185.36], "parameters": {"internalName": "from_hub", "entranceId": 2400}},
 {"type": "Level Exit", "name": "To Piranha Lake", "position": [-5586.92, 795.98, 6022.98], "parameters": {"level": "v_puffer"}},
+{"type": "Level Exit Area", "name": "To Piranha Lake", "position": [-5586.91, 6022.98, 795.99], "parameters": {"level": "v_puffer", "exitId": 2183, "height": [5022.98, 7022.98], "vertices": [[-737.26, -840.51], [230.05, -1094.11], [737.25, 840.5], [-230.06, 1094.1]]}},
 {"type": "Level Exit", "name": "To The Swamp's Dark Centre", "position": [3795.99, 600.41, 517.2], "parameters": {"level": "v_hub"}},
+{"type": "Level Exit Area", "name": "To The Swamp's Dark Centre", "position": [3795.99, 517.2, 600.4], "parameters": {"level": "v_hub", "exitId": 2395, "height": [267.2, 767.2], "vertices": [[-305.23, -178.42], [178.43, -305.22], [305.23, 178.43], [-178.43, 305.23]]}},
+{"type": "Level Exit", "name": "To The Swamp's Dark Centre", "position": [-5586.92, 795.98, 4902.98], "parameters": {"level": "v_hub"}},
+{"type": "Level Exit Area", "name": "To The Swamp's Dark Centre", "position": [-5586.91, 4902.98, 795.99], "parameters": {"level": "v_hub", "exitId": 2184, "height": [3902.98, 5902.98], "vertices": [[-737.26, -840.51], [230.05, -1094.11], [737.25, 840.5], [-230.06, 1094.1]]}},
 {"type": "Event Trigger", "name": "Trigger zone", "position": [-2803.41, -84.03, -47.58], "parameters": {"triggerId": 2222, "note": "What it does is not identified", "height": [-155.84, -12.22], "vertices": [[-75.0, 0.0], [-53.03, -53.03], [0.0, -75.0], [53.03, -53.03], [75.0, 0.0], [53.03, 53.03], [0.0, 75.0], [-53.03, 53.03]]}},
 {"type": "Event Trigger", "name": "Trigger zone", "position": [3342.92, 295.69, 796.5], "parameters": {"triggerId": 2285, "note": "What it does is not identified", "height": [-4.31, 595.69], "vertices": [[-365.08, -138.64], [70.53, -384.09], [365.08, 138.63], [-70.53, 384.09]]}}
 ]

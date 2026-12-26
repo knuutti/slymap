@@ -5,6 +5,7 @@
 {"type": "Treasure Key", "name": "Treasure Key", "position": [-435.29, -12.7, 1317.41], "parameters": {}},
 {"type": "Entrance", "name": "Center", "position": [-1779.35, 0.0, 90.0], "parameters": {"internalName": "Center", "entranceId": 2293}},
 {"type": "Level Exit", "name": "To Prowling the Grounds", "position": [0.0, 0.0, 11701.87], "parameters": {"level": "uw_exterior_boat"}},
+{"type": "Level Exit Area", "name": "To Prowling the Grounds", "position": [0.0, 11701.87, 0.0], "parameters": {"level": "uw_exterior_boat", "exitId": 2193, "height": [11696.87, 11706.87], "vertices": [[-5.0, -5.0], [5.0, -5.0], [5.0, 5.0], [-5.0, 5.0]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [-1624.21, 6564.68, 128.05], "parameters": {"objectId": 2197, "length": 8855.4, "height": [350.89, 6564.68], "points": [[-0.0, 0.0], [1902.88, 693.82], [1830.16, 1569.83], [1002.55, 1322.19], [-228.66, -122.16]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [-1008.12, 0.0, 525.05], "parameters": {"objectId": 2197, "length": 6420.8, "height": [0.0, 6376.0], "points": [[0.0, 0.0], [-586.89, -478.58]]}}
 ]

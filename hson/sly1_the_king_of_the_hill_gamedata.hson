@@ -6,6 +6,7 @@
 {"type": "Entrance", "name": "murray endgame", "position": [-3096.69, 30.45, 817.38], "parameters": {"internalName": "murray_endgame", "entranceId": 2183}},
 {"type": "Entrance", "name": "from hub", "position": [-4158.38, 44.63, 622.77], "parameters": {"internalName": "from_hub", "entranceId": 2186}},
 {"type": "Entrance", "name": "bridge top", "position": [-3791.3, 35.63, 671.01], "parameters": {"internalName": "bridge_top", "entranceId": 2188}},
+{"type": "Fallback Exit Area", "name": "To Inside the Stronghold", "position": [0.0, 0.0, 0.0], "parameters": {"level": "s_hub", "exitId": 2383, "note": "Fallback exit: a standard-size box, probably only used by the game itself (inferred)", "height": [-5.0, 5.0], "vertices": [[-5.0, -5.0], [5.0, -5.0], [5.0, 5.0], [-5.0, 5.0]]}},
 {"type": "Alarms", "name": "Alarm", "position": [17263.52, 2239.8, 4616.52], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [17316.14, 1872.8, 5011.2], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [18060.8, 514.97, 3735.16], "parameters": {}},

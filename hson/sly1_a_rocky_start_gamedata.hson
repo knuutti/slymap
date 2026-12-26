@@ -99,6 +99,8 @@
 {"type": "Entrance", "name": "end", "position": [17352.31, -12279.31, 2044.16], "parameters": {"internalName": "end", "entranceId": 2679}},
 {"type": "Checkpoint", "name": "Checkpoint", "position": [15984.9, -2822.28, 1492.09], "parameters": {}},
 {"type": "Checkpoint", "name": "Checkpoint", "position": [4825.7, -2089.51, 638.38], "parameters": {}},
+{"type": "Level Exit", "name": "To Muggshot's Turf", "position": [19815.36, -12261.18, 1888.8], "parameters": {"level": "ms_exterior"}},
+{"type": "Level Exit Area", "name": "To Muggshot's Turf", "position": [19815.36, 1888.8, -12261.18], "parameters": {"level": "ms_exterior", "exitId": 2887, "height": [1682.86, 2094.74], "vertices": [[-324.18, -53.92], [-305.76, -137.55], [-279.19, -141.08], [304.51, -139.48], [323.67, -60.83], [324.19, 53.92], [305.77, 137.55], [279.2, 141.08], [-304.51, 139.48], [-323.66, 60.83]]}},
 {"type": "Key Lock", "name": "Lock for 1 treasure key", "position": [19880.08, -12254.75, 2170.63], "parameters": {"keys": 1}},
 {"type": "Alarms", "name": "Alarm", "position": [16875.69, -11570.25, 1426.39], "parameters": {}},
 {"type": "Alarms", "name": "Alarm", "position": [16834.83, -7408.01, 1019.66], "parameters": {}},

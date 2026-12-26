@@ -3,6 +3,7 @@
 "game": "sly1",
 "objects": [
 {"type": "Treasure Key", "name": "Treasure Key", "position": [-7177.08, 2523.06, 557.11], "parameters": {}},
+{"type": "Fallback Exit Area", "name": "To Muggshot's Turf", "position": [0.0, 0.0, 0.0], "parameters": {"level": "ms_exterior", "exitId": 2269, "note": "Fallback exit: a standard-size box, probably only used by the game itself (inferred)", "height": [-100.0, 100.0], "vertices": [[-100.0, -100.0], [100.0, -100.0], [100.0, 100.0], [-100.0, 100.0]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [-6093.44, 569.7, 3174.67], "parameters": {"objectId": 7, "length": 1565.1, "height": [569.7, 569.7], "points": [[-0.0, -0.0], [-1328.69, -827.21]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [0.0, 0.0, 0.0], "parameters": {"objectId": 7, "length": 400.0, "height": [0.0, 0.0], "points": [[0.0, 0.0], [400.0, 0.0]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [-10415.14, 192.91, 5939.59], "parameters": {"objectId": 1067, "length": 1050.0, "height": [192.91, 239.37], "points": [[-0.0, 0.0], [522.94, 0.0], [-0.0, 0.0]]}},

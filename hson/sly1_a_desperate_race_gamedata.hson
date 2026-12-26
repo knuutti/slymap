@@ -3,6 +3,8 @@
 "game": "sly1",
 "objects": [
 {"type": "Treasure Key", "name": "Treasure Key", "position": [-4477.03, 3950.84, 272.76], "parameters": {}},
+{"type": "Level Exit", "name": "To Inside the Stronghold", "position": [-5281.73, 3850.86, 226.65], "parameters": {"level": "s_hub"}},
+{"type": "Level Exit Area", "name": "To Inside the Stronghold", "position": [-5281.73, 226.65, 3850.86], "parameters": {"level": "s_hub", "exitId": 2362, "height": [26.65, 426.65], "vertices": [[-134.26, 44.44], [-44.44, -134.26], [134.26, -44.43], [44.44, 134.26]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [-3641.77, 0.0, 4378.58], "parameters": {"objectId": 7, "length": 1305.4, "height": [0.0, 0.0], "points": [[-0.0, -0.0], [-1183.02, -551.76]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [0.0, 0.0, 0.0], "parameters": {"objectId": 7, "length": 400.0, "height": [0.0, 0.0], "points": [[0.0, 0.0], [400.0, 0.0]]}},
 {"type": "Moving Object Route", "name": "Moving object", "position": [8268.73, 1010.7, -2146.25], "parameters": {"objectId": 1067, "length": 1050.0, "height": [975.97, 1010.7], "points": [[0.0, 0.0], [-493.5, 175.73], [0.0, 0.0]]}},

@@ -6,6 +6,7 @@
 {"type": "Entrance", "name": "inside", "position": [170.16, -1265.99, 977.52], "parameters": {"internalName": "inside", "entranceId": 2210}},
 {"type": "Entrance", "name": "from security", "position": [170.16, -1265.99, 977.52], "parameters": {"internalName": "from_security", "entranceId": 2431}},
 {"type": "Level Exit", "name": "To Sinking Peril", "position": [0.0, -1351.09, 0.0], "parameters": {"level": "cw_outclimb"}},
+{"type": "Level Exit Area", "name": "To Sinking Peril", "position": [0.0, 0.0, -1351.09], "parameters": {"level": "cw_outclimb", "exitId": 2769, "height": [-5.0, 5.0], "vertices": [[-5.0, -5.0], [5.0, -5.0], [5.0, 5.0], [-5.0, 5.0]]}},
 {"type": "Guard Spot", "name": "Guard", "position": [-2059.66, 5348.92, 3233.02], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [-1451.95, 3350.1, 1096.55], "parameters": {}},
 {"type": "Guard Spot", "name": "Guard", "position": [-3440.3, 3237.06, 1088.96], "parameters": {}},

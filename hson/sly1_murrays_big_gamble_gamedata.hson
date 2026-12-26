@@ -14,6 +14,8 @@
 {"type": "Entrance", "name": "down ladder", "position": [4153.32, 769.5, 1873.87], "parameters": {"internalName": "down_ladder", "entranceId": 2845}},
 {"type": "Entrance", "name": "barrel", "position": [4695.76, 653.78, 1295.05], "parameters": {"internalName": "barrel", "entranceId": 2847}},
 {"type": "Level Exit", "name": "To Muggshot's Turf", "position": [1088.0, -0.2, 0.0], "parameters": {"level": "ms_exterior"}},
+{"type": "Level Exit Area", "name": "To Muggshot's Turf", "position": [1088.0, 0.0, -0.2], "parameters": {"level": "ms_exterior", "exitId": 2319, "height": [-50.0, 50.0], "vertices": [[-100.0, -100.0], [100.0, -100.0], [100.0, 100.0], [-100.0, 100.0]]}},
+{"type": "Fallback Exit Area", "name": "To Muggshot's Turf", "position": [4169.01, 2830.43, 769.5], "parameters": {"level": "ms_exterior", "exitId": 2910, "note": "Fallback exit: a standard-size box, probably only used by the game itself (inferred)", "height": [2780.43, 2880.43], "vertices": [[-100.0, -100.0], [100.0, -100.0], [100.0, 100.0], [-100.0, 100.0]]}},
 {"type": "Guard Spot", "name": "Vinnie the Pincher", "position": [12527.61, 5517.58, 2420.98], "parameters": {"binocuCom": "Kneecapins Breakins / Casino Enforcer"}},
 {"type": "Guard Spot", "name": "Vinnie the Pincher", "position": [12688.95, 2519.97, 2175.51], "parameters": {"binocuCom": "Kneecapins Breakins / Casino Enforcer"}},
 {"type": "Guard Spot", "name": "Vinnie the Pincher", "position": [13078.51, -121.37, 2228.72], "parameters": {"binocuCom": "Kneecapins Breakins / Casino Enforcer"}},

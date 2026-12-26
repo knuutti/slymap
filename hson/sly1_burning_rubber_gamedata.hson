@@ -1,0 +1,16 @@
+{
+"type": "Locations",
+"game": "sly1",
+"objects": [
+{"type": "Entrance", "name": "2 restart", "position": [-8224.48, 2102.54, 1075.06], "parameters": {"internalName": "2_restart", "entranceId": 2185}},
+{"type": "Entrance", "name": "1 start", "position": [-3649.33, 7081.97, 1096.29], "parameters": {"internalName": "1_start", "entranceId": 2187}},
+{"type": "Level Exit", "name": "To A Daring Rescue", "position": [5450.05, -1069.98, 376.04], "parameters": {"level": "cw_security"}},
+{"type": "Guard Spot", "name": "Guard", "position": [-5431.37, -2619.37, 542.74], "parameters": {}},
+{"type": "Guard Spot", "name": "Guard", "position": [1423.54, 5572.31, 562.54], "parameters": {}},
+{"type": "Guard Spot", "name": "Guard", "position": [5663.36, 666.77, 568.56], "parameters": {}},
+{"type": "Guard Spot", "name": "Guard", "position": [1908.01, -5128.47, 542.74], "parameters": {}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [-3707.5, 1016.74, 7042.76], "parameters": {"objectId": 1067, "length": 1050.0, "height": [983.61, 1016.74], "points": [[-0.0, 0.0], [-443.1, -279.62], [-0.0, 0.0]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [-7646.8, 1013.86, 1696.21], "parameters": {"triggerId": 2255, "note": "What it does is not identified", "height": [613.86, 1413.86], "vertices": [[-249.54, -347.6], [44.26, -425.6], [249.54, 347.61], [-44.26, 425.61]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [5017.64, 560.25, -924.72], "parameters": {"triggerId": 2268, "note": "What it does is not identified", "height": [60.25, 1060.25], "vertices": [[-876.06, -606.93], [456.33, -963.12], [876.05, 606.93], [-456.33, 963.12]]}}
+]
+}

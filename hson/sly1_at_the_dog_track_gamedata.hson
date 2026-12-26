@@ -1,0 +1,11 @@
+{
+"type": "Locations",
+"game": "sly1",
+"objects": [
+{"type": "Treasure Key", "name": "Treasure Key", "position": [-7177.08, 2523.06, 557.11], "parameters": {}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [-6093.44, 569.7, 3174.67], "parameters": {"objectId": 7, "length": 1565.1, "height": [569.7, 569.7], "points": [[-0.0, -0.0], [-1328.69, -827.21]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [0.0, 0.0, 0.0], "parameters": {"objectId": 7, "length": 400.0, "height": [0.0, 0.0], "points": [[0.0, 0.0], [400.0, 0.0]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [-10415.14, 192.91, 5939.59], "parameters": {"objectId": 1067, "length": 1050.0, "height": [192.91, 239.37], "points": [[-0.0, 0.0], [522.94, 0.0], [-0.0, 0.0]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [-6553.1, 900.24, 2835.91], "parameters": {"triggerId": 2396, "note": "What it does is not identified", "height": [-99.76, 1900.24], "vertices": [[-1331.49, 476.58], [-476.59, -1331.49], [1331.49, -476.59], [476.58, 1331.49]]}}
+]
+}

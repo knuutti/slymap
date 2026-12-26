@@ -1,0 +1,14 @@
+{
+"type": "Locations",
+"game": "sly1",
+"objects": [
+{"type": "Treasure Key", "name": "Treasure Key", "position": [-12.34, -1305.94, 485.09], "parameters": {}},
+{"type": "Entrance", "name": "from outside", "position": [-25.1, 2180.66, 174.32], "parameters": {"internalName": "from_outside", "entranceId": 2427}},
+{"type": "Entrance", "name": "inside", "position": [50.23, 406.99, -42.5], "parameters": {"internalName": "inside", "entranceId": 2429}},
+{"type": "Level Exit", "name": "To Down Home Cooking", "position": [-13.42, 2552.97, 3019.24], "parameters": {"level": "v_chicken"}},
+{"type": "Guard Spot", "name": "Rodentia Undeadius", "position": [-0.07, -34.75, 1091.45], "parameters": {}},
+{"type": "Guard Patrol", "name": "Rodentia Undeadius", "position": [-16.85, 1050.33, -48.82], "parameters": {"returnsToStart": false, "length": 2117.7, "height": [569.21, 1050.33], "points": [[0.0, -0.0], [39.01, 282.19], [269.17, 140.07], [296.02, -138.66], [-26.92, -245.25], [-216.82, 72.16], [271.54, 78.48]]}},
+{"type": "Guard Patrol", "name": "Rodentia Undeadius", "position": [-681.76, 1057.57, 514.46], "parameters": {"returnsToStart": true, "length": 9550.8, "height": [1057.57, 1057.57], "points": [[0.0, 0.0], [29.22, -262.93], [351.37, -335.57], [664.84, -164.23], [1078.58, -53.69], [1369.15, -221.87], [1436.26, -610.35], [1219.13, -780.9], [1050.94, -589.82], [1292.56, -412.95], [1517.59, -799.06], [1121.22, -1051.72], [410.59, -968.03], [88.44, -729.57], [26.85, -984.61], [227.41, -1239.65], [506.92, -1235.7], [648.25, -936.44], [465.07, -656.93], [176.08, -383.73], [570.09, -127.12], [966.46, -465.85], [881.97, -768.26], [392.43, -654.56], [154.76, -12.63], [0.0, 0.0]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [0.0, -78.77, -44.46], "parameters": {"triggerId": 2426, "note": "What it does is not identified", "height": [-1578.77, 1421.23], "vertices": [[-1078.56, -675.62], [1078.56, -675.62], [900.0, 675.63], [-900.0, 675.63]]}}
+]
+}

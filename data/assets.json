@@ -539,6 +539,90 @@
     "levels": 5,
     "preview": "previews/sly1/sly1-a-cunning-disguise-c4c59d48dd.webp"
   },
+  "sly1/sly1-a-daring-rescue": {
+    "hash": "ec030a0c64",
+    "size": [
+      2720,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-a-daring-rescue/ec030a0c64/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-a-daring-rescue-ec030a0c64.webp"
+  },
+  "sly1/sly1-a-desperate-race": {
+    "hash": "1399edd0d9",
+    "size": [
+      14280,
+      11160
+    ],
+    "tiles": "tiles/sly1/sly1-a-desperate-race/1399edd0d9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-desperate-race-1399edd0d9.webp"
+  },
+  "sly1/sly1-a-ghastly-voyage": {
+    "hash": "5338e22367",
+    "size": [
+      10200,
+      8680
+    ],
+    "tiles": "tiles/sly1/sly1-a-ghastly-voyage/5338e22367/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-ghastly-voyage-5338e22367.webp"
+  },
+  "sly1/sly1-a-grave-undertaking": {
+    "hash": "b1e6d5c297",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-a-grave-undertaking/b1e6d5c297/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-a-grave-undertaking-b1e6d5c297.webp"
+  },
+  "sly1/sly1-a-hazardous-path": {
+    "hash": "f5189cea44",
+    "size": [
+      15640,
+      8680
+    ],
+    "tiles": "tiles/sly1/sly1-a-hazardous-path/f5189cea44/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-hazardous-path-f5189cea44.webp"
+  },
+  "sly1/sly1-a-perilous-ascent": {
+    "hash": "4c30fa6d9d",
+    "size": [
+      8840,
+      7440
+    ],
+    "tiles": "tiles/sly1/sly1-a-perilous-ascent/4c30fa6d9d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-perilous-ascent-4c30fa6d9d.webp"
+  },
+  "sly1/sly1-a-rocky-start": {
+    "hash": "74036406c6",
+    "size": [
+      10200,
+      7440
+    ],
+    "tiles": "tiles/sly1/sly1-a-rocky-start/74036406c6/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-rocky-start-74036406c6.webp"
+  },
   "sly1/sly1-a-stealthy-approach": {
     "hash": "c1af807f7e",
     "size": [
@@ -550,6 +634,102 @@
     "overlap": 2,
     "levels": 7,
     "preview": "previews/sly1/sly1-a-stealthy-approach-c1af807f7e.webp"
+  },
+  "sly1/sly1-a-temporary-truce": {
+    "hash": "37d7d2f72e",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-a-temporary-truce/37d7d2f72e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-a-temporary-truce-37d7d2f72e.webp"
+  },
+  "sly1/sly1-at-the-dog-track": {
+    "hash": "71966fbc2e",
+    "size": [
+      14280,
+      12400
+    ],
+    "tiles": "tiles/sly1/sly1-at-the-dog-track/71966fbc2e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-at-the-dog-track-71966fbc2e.webp"
+  },
+  "sly1/sly1-back-alley-heist": {
+    "hash": "c37ead242f",
+    "size": [
+      4760,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-back-alley-heist/c37ead242f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-back-alley-heist-c37ead242f.webp"
+  },
+  "sly1/sly1-boneyard-casino": {
+    "hash": "39046c6e8b",
+    "size": [
+      9520,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-boneyard-casino/39046c6e8b/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-boneyard-casino-39046c6e8b.webp"
+  },
+  "sly1/sly1-burning-rubber": {
+    "hash": "ba4485324f",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-burning-rubber/ba4485324f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-burning-rubber-ba4485324f.webp"
+  },
+  "sly1/sly1-descent-into-danger": {
+    "hash": "8aa5175842",
+    "size": [
+      6120,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-descent-into-danger/8aa5175842/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-descent-into-danger-8aa5175842.webp"
+  },
+  "sly1/sly1-down-home-cooking": {
+    "hash": "6e4b4121ca",
+    "size": [
+      2040,
+      2480
+    ],
+    "tiles": "tiles/sly1/sly1-down-home-cooking/6e4b4121ca/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly1/sly1-down-home-cooking-6e4b4121ca.webp"
+  },
+  "sly1/sly1-duel-by-the-dragon": {
+    "hash": "370401b341",
+    "size": [
+      7480,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-duel-by-the-dragon/370401b341/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-duel-by-the-dragon-370401b341.webp"
   },
   "sly1/sly1-eye-of-the-storm": {
     "hash": "086b96499b",
@@ -575,6 +755,18 @@
     "levels": 6,
     "preview": "previews/sly1/sly1-fire-down-below-cb803ecac5.webp"
   },
+  "sly1/sly1-flaming-temple-of-flame": {
+    "hash": "5083473458",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-flaming-temple-of-flame/5083473458/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-flaming-temple-of-flame-5083473458.webp"
+  },
   "sly1/sly1-high-class-heist": {
     "hash": "4d5b6351d5",
     "size": [
@@ -586,6 +778,18 @@
     "overlap": 2,
     "levels": 6,
     "preview": "previews/sly1/sly1-high-class-heist-4d5b6351d5.webp"
+  },
+  "sly1/sly1-inside-the-stronghold": {
+    "hash": "7bfddfa261",
+    "size": [
+      4760,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-inside-the-stronghold/7bfddfa261/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-inside-the-stronghold-7bfddfa261.webp"
   },
   "sly1/sly1-into-the-machine": {
     "hash": "ea43ec59a3",
@@ -599,6 +803,30 @@
     "levels": 7,
     "preview": "previews/sly1/sly1-into-the-machine-ea43ec59a3.webp"
   },
+  "sly1/sly1-muggshots-turf": {
+    "hash": "134ea53179",
+    "size": [
+      6800,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-muggshots-turf/134ea53179/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-muggshots-turf-134ea53179.webp"
+  },
+  "sly1/sly1-murrays-big-gamble": {
+    "hash": "8c1e6af6d9",
+    "size": [
+      6800,
+      8680
+    ],
+    "tiles": "tiles/sly1/sly1-murrays-big-gamble/8c1e6af6d9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-murrays-big-gamble-8c1e6af6d9.webp"
+  },
   "sly1/sly1-paris-france": {
     "hash": "114e18b1c0",
     "size": [
@@ -610,6 +838,18 @@
     "overlap": 2,
     "levels": 7,
     "preview": "previews/sly1/sly1-paris-france-114e18b1c0.webp"
+  },
+  "sly1/sly1-piranha-lake": {
+    "hash": "dcbd09373d",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-piranha-lake/dcbd09373d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-piranha-lake-dcbd09373d.webp"
   },
   "sly1/sly1-prowling-the-ground": {
     "hash": "e6b73128b8",
@@ -623,6 +863,54 @@
     "levels": 6,
     "preview": "previews/sly1/sly1-prowling-the-ground-e6b73128b8.webp"
   },
+  "sly1/sly1-rapid-fire-assault": {
+    "hash": "7b88b0f25d",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-rapid-fire-assault/7b88b0f25d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-rapid-fire-assault-7b88b0f25d.webp"
+  },
+  "sly1/sly1-sinking-peril": {
+    "hash": "45d43e0f8e",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-sinking-peril/45d43e0f8e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-sinking-peril-45d43e0f8e.webp"
+  },
+  "sly1/sly1-straight-to-the-top": {
+    "hash": "b8d07dc866",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-straight-to-the-top/b8d07dc866/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-straight-to-the-top-b8d07dc866.webp"
+  },
+  "sly1/sly1-the-dread-swamp-path": {
+    "hash": "34a39bff2c",
+    "size": [
+      5440,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-the-dread-swamp-path/34a39bff2c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-the-dread-swamp-path-34a39bff2c.webp"
+  },
   "sly1/sly1-the-gunboat-graveyard": {
     "hash": "037a3cc052",
     "size": [
@@ -635,6 +923,54 @@
     "levels": 6,
     "preview": "previews/sly1/sly1-the-gunboat-graveyard-037a3cc052.webp"
   },
+  "sly1/sly1-the-king-of-the-hill": {
+    "hash": "396ebeeb6e",
+    "size": [
+      9520,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-the-king-of-the-hill/396ebeeb6e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-the-king-of-the-hill-396ebeeb6e.webp"
+  },
+  "sly1/sly1-the-lair-of-the-beast": {
+    "hash": "668099f563",
+    "size": [
+      6120,
+      7440
+    ],
+    "tiles": "tiles/sly1/sly1-the-lair-of-the-beast/668099f563/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-the-lair-of-the-beast-668099f563.webp"
+  },
+  "sly1/sly1-the-swamps-dark-centre": {
+    "hash": "fa609a1581",
+    "size": [
+      5440,
+      7440
+    ],
+    "tiles": "tiles/sly1/sly1-the-swamps-dark-centre/fa609a1581/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-the-swamps-dark-centre-fa609a1581.webp"
+  },
+  "sly1/sly1-the-unseen-foe": {
+    "hash": "91eb3c7ebf",
+    "size": [
+      6120,
+      4960
+    ],
+    "tiles": "tiles/sly1/sly1-the-unseen-foe/91eb3c7ebf/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-the-unseen-foe-91eb3c7ebf.webp"
+  },
   "sly1/sly1-treasure-in-the-depths": {
     "hash": "e7c62369bc",
     "size": [
@@ -646,6 +982,18 @@
     "overlap": 2,
     "levels": 5,
     "preview": "previews/sly1/sly1-treasure-in-the-depths-e7c62369bc.webp"
+  },
+  "sly1/sly1-two-to-tango": {
+    "hash": "b5cea93b32",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-two-to-tango/b5cea93b32/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-two-to-tango-b5cea93b32.webp"
   },
   "sly2/blimp": {
     "hash": "7a5a2ee14d",

@@ -87,7 +87,7 @@
             { "id": "sly2-paris-hub", "name": "Paris Hub", "kind": "hub",
               "image": "base_img/Sly2_Paris_Hub.png", "calib": { "origin": [9296.3, 7814.3], "scale": 0.72092, "flip": "y", "rotate": 90 },
               "size": [17000, 18600],
-              "data": ["hson/sly2_paris_hub.hson"] }
+              "data": ["hson/sly2_paris_hub.hson", "hson/sly2_paris_gamedata.hson"] }
           ]
         },
         {
@@ -96,7 +96,7 @@
           "maps": [
             { "id": "india1", "name": "Rajan's Palace", "location": "Rajan's palace, India", "kind": "hub",
               "image": "base_img/india1.png", "calib": { "origin": [1973, 1528], "scale": 0.1269, "flip": "y", "rotate": 90 },
-              "data": ["hson/india1.hson"] }
+              "data": ["hson/india1.hson", "hson/sly2_india1_gamedata.hson"] }
           ]
         },
         {
@@ -105,7 +105,7 @@
           "maps": [
             { "id": "india2", "name": "Spice Temple", "location": "Spice temple, India", "kind": "hub",
               "image": "base_img/india2.png", "calib": { "origin": [2283, 2198], "scale": 0.146, "flip": "y", "rotate": 90 },
-              "data": ["hson/sly2_temple_hub.hson"] }
+              "data": ["hson/sly2_temple_hub.hson", "hson/sly2_india2_gamedata.hson"] }
           ]
         },
         {
@@ -114,7 +114,7 @@
           "maps": [
             { "id": "prague1", "name": "Contessa's Jail", "location": "The Contessa's prison, Prague", "kind": "hub",
               "image": "base_img/prague1.png", "calib": { "origin": [2675, 2129], "scale": 0.151, "flip": "y", "rotate": 90 },
-              "data": ["hson/prague1.hson"] }
+              "data": ["hson/prague1.hson", "hson/sly2_prague1_gamedata.hson"] }
           ]
         },
         {
@@ -124,7 +124,7 @@
             { "id": "prague2", "name": "Contessa's Castle", "location": "Contessa's castle, Prague", "kind": "hub",
               "image": "base_img/Sly2_Castle_Hub.png", "calib": { "origin": [4341.5, 3062.3], "scale": 0.23959, "flip": "y", "rotate": 90 },
               "size": [7480, 8680],
-              "data": ["hson/sly2_castle_hub.hson"] }
+              "data": ["hson/sly2_castle_hub.hson", "hson/sly2_prague2_gamedata.hson"] }
           ]
         },
         {
@@ -133,7 +133,7 @@
           "maps": [
             { "id": "canada1", "name": "Nunavut Bay", "location": "Nunavut Bay, Canada", "kind": "hub",
               "image": "base_img/canada1.png", "calib": { "origin": [2197, 2184], "scale": 0.1418, "flip": "y", "rotate": 90 },
-              "data": ["hson/canada1.hson"] }
+              "data": ["hson/canada1.hson", "hson/sly2_canada1_gamedata.hson"] }
           ]
         },
         {
@@ -142,7 +142,7 @@
           "maps": [
             { "id": "canada2", "name": "Lumber Camp", "location": "Lumber camp, Canada", "kind": "hub",
               "image": "base_img/canada2.png", "calib": { "origin": [2132, 2312], "scale": 0.131, "flip": "y", "rotate": 90 },
-              "data": ["hson/canada2.hson"] }
+              "data": ["hson/canada2.hson", "hson/sly2_canada2_gamedata.hson"] }
           ]
         },
         {
@@ -151,7 +151,7 @@
           "maps": [
             { "id": "blimp", "name": "Arpeggio's Blimp", "location": "Arpeggio's blimp", "kind": "hub",
               "image": "base_img/blimp.png", "calib": { "origin": [2038, 2029], "scale": 0.136, "flip": "y", "rotate": 90 },
-              "data": ["hson/blimp.hson"] }
+              "data": ["hson/blimp.hson", "hson/sly2_blimp_gamedata.hson"] }
           ]
         }
       ]

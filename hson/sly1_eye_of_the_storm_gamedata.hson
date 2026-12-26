@@ -1,0 +1,9 @@
+{
+"type": "Locations",
+"game": "sly1",
+"objects": [
+{"type": "Entrance", "name": "pad", "position": [-1200.0, 0.0, 0.0], "parameters": {"internalName": "pad", "entranceId": 2192}},
+{"type": "Entrance", "name": "from boat", "position": [-4812.02, -1350.85, 539.14], "parameters": {"internalName": "from_boat", "entranceId": 2238}},
+{"type": "Guard Spot", "name": "Raleigh", "position": [3592.5, -13.49, 836.82], "parameters": {}}
+]
+}

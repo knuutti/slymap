@@ -244,7 +244,7 @@
               "id": "sly4-paris-streets", "name": "Paris Streets", "kind": "level",
               "image": "base_img/Sly4_Paris_Streets.png", 
               "calib": { "origin": [10527.6, 13026.4], "scale": 72.024 },
-              "data": ["hson/sly4_paris_streets.hson"] },
+              "data": ["hson/sly4_paris_streets.hson", "hson/sly4_paris_streets_gamedata.hson"] },
             { 
               "id": "sly4-paris-sewers", "name": "Paris Sewers","kind": "level",
               "image": "base_img/Sly4_Paris_Sewers.png", 
@@ -257,7 +257,7 @@
               "image": "base_img/Sly4_Paris_Blimp.png", 
               "calib": { "origin": [1863.1, 5098.1], "scale": 23.989, "rotate": 90 },
               "size": [12240, 3720],
-              "data": ["hson/sly4_paris_blimp.hson"] 
+              "data": ["hson/sly4_paris_blimp.hson", "hson/sly4_paris_blimp_gamedata.hson"] 
             }
           ]
         },
@@ -268,7 +268,7 @@
               "image": "base_img/Sly4_Japan_Village.png",
               "calib": { "origin": [5778, 6817.2], "scale": 24.01 },
               "size": [3410, 2890],
-              "data": ["hson/sly4_japan_village.hson"] }
+              "data": ["hson/sly4_japan_village.hson", "hson/sly4_japan_village_gamedata.hson"] }
           ]
         },
         {
@@ -278,12 +278,12 @@
               "image": "base_img/Sly4_West_Precidio.png",
               "calib": { "origin": [5785.5, 3096.6], "scale": 24.022 },
               "size": [9920, 9520],
-              "data": ["hson/sly4_west_precidio.hson"] },
+              "data": ["hson/sly4_west_precidio.hson", "hson/sly4_west_precidio_gamedata.hson"] },
             { "id": "sly4-west-town", "name": "West Town", "location": "Cotton Mouth Bluff", "kind": "hub",
               "image": "base_img/Sly4_West_Town.png",
               "calib": { "origin": [7143.5, 13017.5], "scale": 23.969 },
               "size": [19840, 17000],
-              "data": ["hson/sly4_west_town.hson"] }
+              "data": ["hson/sly4_west_town.hson", "hson/sly4_west_town_gamedata.hson"] }
           ]
         },
         {
@@ -293,7 +293,7 @@
               "image": "base_img/Sly4_Ice_Age_Village.png",
               "calib": { "origin": [11224.6, 9301.2], "scale": 35.99 },
               "size": [14880, 18360],
-              "data": ["hson/sly4_ice_age_village.hson"] }
+              "data": ["hson/sly4_ice_age_village.hson", "hson/sly4_ice_age_village_gamedata.hson"] }
           ]
         },
         {
@@ -303,7 +303,7 @@
               "image": "base_img/Sly4_England_Village.png",
               "calib": { "origin": [7140.8, 8059.9], "scale": 24.01 },
               "size": [16120, 14280],
-              "data": ["hson/sly4_england_village.hson"] }
+              "data": ["hson/sly4_england_village.hson", "hson/sly4_england_village_gamedata.hson"] }
           ]
         },
         {
@@ -313,7 +313,7 @@
               "image": "base_img/Sly4_Arabia_Village.png",
               "calib": { "origin": [7140.1, 6818.8], "scale": 23.998 },
               "size": [14880, 12920],
-              "data": ["hson/sly4_arabia_village.hson"] }
+              "data": ["hson/sly4_arabia_village.hson", "hson/sly4_arabia_village_gamedata.hson"] }
           ]
         },
         {

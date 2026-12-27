@@ -1091,6 +1091,270 @@
     "levels": 6,
     "preview": "previews/sly2/prague2-b4bd2932f6.webp"
   },
+  "sly2/sly2-arpeggios-blimp": {
+    "hash": "3896ddacb4",
+    "size": [
+      8160,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-arpeggios-blimp/3896ddacb4/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-arpeggios-blimp-3896ddacb4.webp"
+  },
+  "sly2/sly2-ballroom": {
+    "hash": "e11ca2a652",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/sly2/sly2-ballroom/e11ca2a652/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-ballroom-e11ca2a652.webp"
+  },
+  "sly2/sly2-basement": {
+    "hash": "74070037d3",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-basement/74070037d3/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-basement-74070037d3.webp"
+  },
+  "sly2/sly2-bearcave": {
+    "hash": "c54f19aaf8",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-bearcave/c54f19aaf8/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-bearcave-c54f19aaf8.webp"
+  },
+  "sly2/sly2-bisons-saw": {
+    "hash": "cd7e06e4df",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly2/sly2-bisons-saw/cd7e06e4df/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-bisons-saw-cd7e06e4df.webp"
+  },
+  "sly2/sly2-burn": {
+    "hash": "77c01cc5d5",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/sly2/sly2-burn/77c01cc5d5/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-burn-77c01cc5d5.webp"
+  },
+  "sly2/sly2-cabins": {
+    "hash": "a134bbf75a",
+    "size": [
+      8160,
+      8680
+    ],
+    "tiles": "tiles/sly2/sly2-cabins/a134bbf75a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-cabins-a134bbf75a.webp"
+  },
+  "sly2/sly2-castle-interior": {
+    "hash": "296a0cbbc0",
+    "size": [
+      7480,
+      7440
+    ],
+    "tiles": "tiles/sly2/sly2-castle-interior/296a0cbbc0/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-castle-interior-296a0cbbc0.webp"
+  },
+  "sly2/sly2-clockla": {
+    "hash": "7e71628c74",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly2/sly2-clockla/7e71628c74/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-clockla-7e71628c74.webp"
+  },
+  "sly2/sly2-disco": {
+    "hash": "34092db248",
+    "size": [
+      6800,
+      9920
+    ],
+    "tiles": "tiles/sly2/sly2-disco/34092db248/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-disco-34092db248.webp"
+  },
+  "sly2/sly2-engine-1": {
+    "hash": "50a9e79948",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-engine-1/50a9e79948/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-engine-1-50a9e79948.webp"
+  },
+  "sly2/sly2-engine-2": {
+    "hash": "eb6d4832ad",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-engine-2/eb6d4832ad/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-engine-2-eb6d4832ad.webp"
+  },
+  "sly2/sly2-engine-3": {
+    "hash": "00dcb4d990",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-engine-3/00dcb4d990/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-engine-3-00dcb4d990.webp"
+  },
+  "sly2/sly2-ghost-crypt": {
+    "hash": "adeec11365",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/sly2/sly2-ghost-crypt/adeec11365/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-ghost-crypt-adeec11365.webp"
+  },
+  "sly2/sly2-hotel": {
+    "hash": "a3b9c8407f",
+    "size": [
+      11560,
+      7440
+    ],
+    "tiles": "tiles/sly2/sly2-hotel/a3b9c8407f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-hotel-a3b9c8407f.webp"
+  },
+  "sly2/sly2-jail": {
+    "hash": "b30610300d",
+    "size": [
+      7480,
+      6200
+    ],
+    "tiles": "tiles/sly2/sly2-jail/b30610300d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-jail-b30610300d.webp"
+  },
+  "sly2/sly2-lighthouse": {
+    "hash": "754bbf6c21",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-lighthouse/754bbf6c21/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-lighthouse-754bbf6c21.webp"
+  },
+  "sly2/sly2-mojo-crypt-1": {
+    "hash": "cf21a6fc8e",
+    "size": [
+      3400,
+      2480
+    ],
+    "tiles": "tiles/sly2/sly2-mojo-crypt-1/cf21a6fc8e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-mojo-crypt-1-cf21a6fc8e.webp"
+  },
+  "sly2/sly2-mojo-crypt-2": {
+    "hash": "93250d5b69",
+    "size": [
+      1360,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-mojo-crypt-2/93250d5b69/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-mojo-crypt-2-93250d5b69.webp"
+  },
+  "sly2/sly2-mojo-crypt-3": {
+    "hash": "4d49ef000d",
+    "size": [
+      3400,
+      2480
+    ],
+    "tiles": "tiles/sly2/sly2-mojo-crypt-3/4d49ef000d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-mojo-crypt-3-4d49ef000d.webp"
+  },
+  "sly2/sly2-mojo-crypt-4": {
+    "hash": "5b3e22ce78",
+    "size": [
+      2040,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-mojo-crypt-4/5b3e22ce78/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-mojo-crypt-4-5b3e22ce78.webp"
+  },
+  "sly2/sly2-mulch": {
+    "hash": "c0f5e5e24a",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-mulch/c0f5e5e24a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-mulch-c0f5e5e24a.webp"
+  },
   "sly2/sly2-paris-hub": {
     "hash": "b326899096",
     "size": [
@@ -1102,6 +1366,138 @@
     "overlap": 2,
     "levels": 7,
     "preview": "previews/sly2/sly2-paris-hub-b326899096.webp"
+  },
+  "sly2/sly2-print-room": {
+    "hash": "899941583a",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly2/sly2-print-room/899941583a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-print-room-899941583a.webp"
+  },
+  "sly2/sly2-prison-vault": {
+    "hash": "c5800d1667",
+    "size": [
+      2040,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-prison-vault/c5800d1667/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly2/sly2-prison-vault-c5800d1667.webp"
+  },
+  "sly2/sly2-pump-room": {
+    "hash": "da8c8f5bdf",
+    "size": [
+      5440,
+      3720
+    ],
+    "tiles": "tiles/sly2/sly2-pump-room/da8c8f5bdf/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-pump-room-da8c8f5bdf.webp"
+  },
+  "sly2/sly2-temple-interior": {
+    "hash": "8f954f9124",
+    "size": [
+      4080,
+      7440
+    ],
+    "tiles": "tiles/sly2/sly2-temple-interior/8f954f9124/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-temple-interior-8f954f9124.webp"
+  },
+  "sly2/sly2-theater": {
+    "hash": "6be83a6c77",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/sly2/sly2-theater/6be83a6c77/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-theater-6be83a6c77.webp"
+  },
+  "sly2/sly2-train-a": {
+    "hash": "b61b085c76",
+    "size": [
+      2040,
+      13640
+    ],
+    "tiles": "tiles/sly2/sly2-train-a/b61b085c76/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-train-a-b61b085c76.webp"
+  },
+  "sly2/sly2-train-b": {
+    "hash": "9ebadd9b47",
+    "size": [
+      2040,
+      14880
+    ],
+    "tiles": "tiles/sly2/sly2-train-b/9ebadd9b47/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-train-b-9ebadd9b47.webp"
+  },
+  "sly2/sly2-train-c": {
+    "hash": "cb45853f1e",
+    "size": [
+      2040,
+      14880
+    ],
+    "tiles": "tiles/sly2/sly2-train-c/cb45853f1e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-train-c-cb45853f1e.webp"
+  },
+  "sly2/sly2-voice-crypt-3": {
+    "hash": "5627b9a27d",
+    "size": [
+      2040,
+      6200
+    ],
+    "tiles": "tiles/sly2/sly2-voice-crypt-3/5627b9a27d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly2/sly2-voice-crypt-3-5627b9a27d.webp"
+  },
+  "sly2/sly2-voice-crypts-1-and-2": {
+    "hash": "ce4309fd0c",
+    "size": [
+      4760,
+      9920
+    ],
+    "tiles": "tiles/sly2/sly2-voice-crypts-1-and-2/ce4309fd0c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-voice-crypts-1-and-2-ce4309fd0c.webp"
+  },
+  "sly2/sly2-wine-cellar": {
+    "hash": "83d5deac68",
+    "size": [
+      9520,
+      7440
+    ],
+    "tiles": "tiles/sly2/sly2-wine-cellar/83d5deac68/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly2/sly2-wine-cellar-83d5deac68.webp"
   },
   "sly3/china": {
     "hash": "28ee6b9012",
@@ -1187,6 +1583,138 @@
     "levels": 5,
     "preview": "previews/sly3/sly3-ayers-rock-2d13b79bcc.webp"
   },
+  "sly3/sly3-black-barons-hangar": {
+    "hash": "83810f07d7",
+    "size": [
+      2720,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-black-barons-hangar/83810f07d7/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-black-barons-hangar-83810f07d7.webp"
+  },
+  "sly3/sly3-canal-chase": {
+    "hash": "ed000019a9",
+    "size": [
+      18360,
+      19840
+    ],
+    "tiles": "tiles/sly3/sly3-canal-chase/ed000019a9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 7,
+    "preview": "previews/sly3/sly3-canal-chase-ed000019a9.webp"
+  },
+  "sly3/sly3-cave-1": {
+    "hash": "27ac90eb2d",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-cave-1/27ac90eb2d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-cave-1-27ac90eb2d.webp"
+  },
+  "sly3/sly3-cave-2": {
+    "hash": "103ff32bbe",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-cave-2/103ff32bbe/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-cave-2-103ff32bbe.webp"
+  },
+  "sly3/sly3-cave-3": {
+    "hash": "7cba4bbd1c",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-cave-3/7cba4bbd1c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-cave-3-7cba4bbd1c.webp"
+  },
+  "sly3/sly3-coffee-house": {
+    "hash": "cfb9cb4d3e",
+    "size": [
+      3400,
+      8680
+    ],
+    "tiles": "tiles/sly3/sly3-coffee-house/cfb9cb4d3e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-coffee-house-cfb9cb4d3e.webp"
+  },
+  "sly3/sly3-cooper-gang-hangar": {
+    "hash": "1347b4f536",
+    "size": [
+      2720,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-cooper-gang-hangar/1347b4f536/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-cooper-gang-hangar-1347b4f536.webp"
+  },
+  "sly3/sly3-cooper-vault": {
+    "hash": "fdebb3ea34",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-cooper-vault/fdebb3ea34/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-cooper-vault-fdebb3ea34.webp"
+  },
+  "sly3/sly3-dagger-island": {
+    "hash": "b2f26f479c",
+    "size": [
+      12920,
+      14880
+    ],
+    "tiles": "tiles/sly3/sly3-dagger-island/b2f26f479c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-dagger-island-b2f26f479c.webp"
+  },
+  "sly3/sly3-dogfight-arena": {
+    "hash": "a0894278cb",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-dogfight-arena/a0894278cb/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-dogfight-arena-a0894278cb.webp"
+  },
+  "sly3/sly3-flashback": {
+    "hash": "0b8f4225d9",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-flashback/0b8f4225d9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-flashback-0b8f4225d9.webp"
+  },
   "sly3/sly3-gauntlet": {
     "hash": "c471c302e6",
     "size": [
@@ -1198,6 +1726,210 @@
     "overlap": 2,
     "levels": 6,
     "preview": "previews/sly3/sly3-gauntlet-c471c302e6.webp"
+  },
+  "sly3/sly3-hazard-room": {
+    "hash": "fb8bdc1616",
+    "size": [
+      2720,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-hazard-room/fb8bdc1616/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-hazard-room-fb8bdc1616.webp"
+  },
+  "sly3/sly3-hotel": {
+    "hash": "666ea7b8b2",
+    "size": [
+      4080,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-hotel/666ea7b8b2/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-hotel-666ea7b8b2.webp"
+  },
+  "sly3/sly3-inner-sanctum": {
+    "hash": "f88f7c2533",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-inner-sanctum/f88f7c2533/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-inner-sanctum-f88f7c2533.webp"
+  },
+  "sly3/sly3-intro": {
+    "hash": "94c80c37cc",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-intro/94c80c37cc/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-intro-94c80c37cc.webp"
+  },
+  "sly3/sly3-lemonade-bar": {
+    "hash": "b35744d94d",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-lemonade-bar/b35744d94d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-lemonade-bar-b35744d94d.webp"
+  },
+  "sly3/sly3-oil-field": {
+    "hash": "0aa17bbc17",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly3/sly3-oil-field/0aa17bbc17/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-oil-field-0aa17bbc17.webp"
+  },
+  "sly3/sly3-opera-house": {
+    "hash": "2c329e5e39",
+    "size": [
+      9520,
+      9920
+    ],
+    "tiles": "tiles/sly3/sly3-opera-house/2c329e5e39/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-opera-house-2c329e5e39.webp"
+  },
+  "sly3/sly3-palace": {
+    "hash": "8586867b01",
+    "size": [
+      5440,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-palace/8586867b01/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-palace-8586867b01.webp"
+  },
+  "sly3/sly3-panda-kings-house": {
+    "hash": "0e2d4d0a2c",
+    "size": [
+      2040,
+      2480
+    ],
+    "tiles": "tiles/sly3/sly3-panda-kings-house/0e2d4d0a2c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-panda-kings-house-0e2d4d0a2c.webp"
+  },
+  "sly3/sly3-police-station": {
+    "hash": "8389953514",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-police-station/8389953514/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-police-station-8389953514.webp"
+  },
+  "sly3/sly3-sewer": {
+    "hash": "55882a6a65",
+    "size": [
+      14280,
+      18600
+    ],
+    "tiles": "tiles/sly3/sly3-sewer/55882a6a65/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 7,
+    "preview": "previews/sly3/sly3-sewer-55882a6a65.webp"
+  },
+  "sly3/sly3-team-belgiums-hangar": {
+    "hash": "3ead853512",
+    "size": [
+      2720,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-team-belgiums-hangar/3ead853512/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-team-belgiums-hangar-3ead853512.webp"
+  },
+  "sly3/sly3-treasure-temple": {
+    "hash": "0ef4692db9",
+    "size": [
+      6120,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-treasure-temple/0ef4692db9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly3/sly3-treasure-temple-0ef4692db9.webp"
+  },
+  "sly3/sly3-tsaos-battleground": {
+    "hash": "a9503b0dc5",
+    "size": [
+      4760,
+      14880
+    ],
+    "tiles": "tiles/sly3/sly3-tsaos-battleground/a9503b0dc5/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-tsaos-battleground-a9503b0dc5.webp"
+  },
+  "sly3/sly3-tsaos-business-center": {
+    "hash": "3364f9ce2e",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly3/sly3-tsaos-business-center/3364f9ce2e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly3/sly3-tsaos-business-center-3364f9ce2e.webp"
+  },
+  "sly3/sly3-underwater": {
+    "hash": "e3737bb028",
+    "size": [
+      18360,
+      27280
+    ],
+    "tiles": "tiles/sly3/sly3-underwater/e3737bb028/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 7,
+    "preview": "previews/sly3/sly3-underwater-e3737bb028.webp"
+  },
+  "sly3/sly3-underwater-shipwreck": {
+    "hash": "b647de4dfb",
+    "size": [
+      8160,
+      9920
+    ],
+    "tiles": "tiles/sly3/sly3-underwater-shipwreck/b647de4dfb/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-underwater-shipwreck-b647de4dfb.webp"
   },
   "sly3/venice": {
     "hash": "a327fc13ce",

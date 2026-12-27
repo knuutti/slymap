@@ -228,7 +228,27 @@
             { "id": "sly2-paris-hub", "name": "Paris Hub", "kind": "hub",
               "image": "base_img/Sly2_Paris_Hub.png", "calib": { "origin": [9296.3, 7814.3], "scale": 0.72092, "flip": "y", "rotate": 90 },
               "size": [17000, 18600],
-              "data": ["hson/sly2_paris_hub.hson", "hson/sly2_paris_gamedata.hson"] }
+              "data": ["hson/sly2_paris_hub.hson", "hson/sly2_paris_gamedata.hson"] },
+            { "id": "sly2-wine-cellar", "name": "Wine Cellar", "kind": "level",
+              "image": "base_img/Sly2_Wine_Cellar.png", "calib": { "origin": [4340, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [9520, 7440],
+              "data": ["hson/sly2_wine_cellar_gamedata.hson"] },
+            { "id": "sly2-disco", "name": "Disco", "kind": "level",
+              "image": "base_img/Sly2_Disco.png", "calib": { "origin": [3100, 6460], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [6800, 9920],
+              "data": ["hson/sly2_disco_gamedata.hson"] },
+            { "id": "sly2-print-room", "name": "Print Room", "kind": "level",
+              "image": "base_img/Sly2_Print_Room.png", "calib": { "origin": [1860, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4080, 4960],
+              "data": ["hson/sly2_print_room_gamedata.hson"] },
+            { "id": "sly2-theater", "name": "Theater", "kind": "level",
+              "image": "base_img/Sly2_Theater.png", "calib": { "origin": [-620, 340], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4760, 4960],
+              "data": ["hson/sly2_theater_gamedata.hson"] },
+            { "id": "sly2-pump-room", "name": "Pump Room", "kind": "level",
+              "image": "base_img/Sly2_Pump_Room.png", "calib": { "origin": [-620, 7140], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [5440, 3720],
+              "data": ["hson/sly2_pump_room_gamedata.hson"] }
           ]
         },
         {
@@ -237,7 +257,19 @@
           "maps": [
             { "id": "india1", "name": "Rajan's Palace", "location": "Rajan's palace, India", "kind": "hub",
               "image": "base_img/india1.png", "calib": { "origin": [1973, 1528], "scale": 0.1269, "flip": "y", "rotate": 90 },
-              "data": ["hson/india1.hson", "hson/sly2_india1_gamedata.hson"] }
+              "data": ["hson/india1.hson", "hson/sly2_india1_gamedata.hson"] },
+            { "id": "sly2-hotel", "name": "Hotel", "kind": "level",
+              "image": "base_img/Sly2_Hotel.png", "calib": { "origin": [4340, 5780], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [11560, 7440],
+              "data": ["hson/sly2_hotel_gamedata.hson"] },
+            { "id": "sly2-basement", "name": "Basement", "kind": "level",
+              "image": "base_img/Sly2_Basement.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4080, 3720],
+              "data": ["hson/sly2_basement_gamedata.hson"] },
+            { "id": "sly2-ballroom", "name": "Ballroom", "kind": "level",
+              "image": "base_img/Sly2_Ballroom.png", "calib": { "origin": [1860, 1020], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 4960],
+              "data": ["hson/sly2_ballroom_gamedata.hson"] }
           ]
         },
         {
@@ -246,7 +278,11 @@
           "maps": [
             { "id": "india2", "name": "Spice Temple", "location": "Spice temple, India", "kind": "hub",
               "image": "base_img/india2.png", "calib": { "origin": [2283, 2198], "scale": 0.146, "flip": "y", "rotate": 90 },
-              "data": ["hson/sly2_temple_hub.hson", "hson/sly2_india2_gamedata.hson"] }
+              "data": ["hson/sly2_temple_hub.hson", "hson/sly2_india2_gamedata.hson"] },
+            { "id": "sly2-temple-interior", "name": "Temple Interior", "kind": "level",
+              "image": "base_img/Sly2_Temple_Interior.png", "calib": { "origin": [4340, 5100], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4080, 7440],
+              "data": ["hson/sly2_temple_interior_gamedata.hson"] }
           ]
         },
         {
@@ -255,7 +291,15 @@
           "maps": [
             { "id": "prague1", "name": "Contessa's Jail", "location": "The Contessa's prison, Prague", "kind": "hub",
               "image": "base_img/prague1.png", "calib": { "origin": [2675, 2129], "scale": 0.151, "flip": "y", "rotate": 90 },
-              "data": ["hson/prague1.hson", "hson/sly2_prague1_gamedata.hson"] }
+              "data": ["hson/prague1.hson", "hson/sly2_prague1_gamedata.hson"] },
+            { "id": "sly2-jail", "name": "Jail", "kind": "level",
+              "image": "base_img/Sly2_Jail.png", "calib": { "origin": [3100, 3060], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [7480, 6200],
+              "data": ["hson/sly2_jail_gamedata.hson"] },
+            { "id": "sly2-prison-vault", "name": "Prison Vault", "kind": "level",
+              "image": "base_img/Sly2_Prison_Vault.png", "calib": { "origin": [1860, 1020], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2040, 3720],
+              "data": ["hson/sly2_prison_vault_gamedata.hson"] }
           ]
         },
         {
@@ -265,7 +309,39 @@
             { "id": "prague2", "name": "Contessa's Castle", "location": "Contessa's castle, Prague", "kind": "hub",
               "image": "base_img/Sly2_Castle_Hub.png", "calib": { "origin": [4341.5, 3062.3], "scale": 0.23959, "flip": "y", "rotate": 90 },
               "size": [7480, 8680],
-              "data": ["hson/sly2_castle_hub.hson", "hson/sly2_prague2_gamedata.hson"] }
+              "data": ["hson/sly2_castle_hub.hson", "hson/sly2_prague2_gamedata.hson"] },
+            { "id": "sly2-voice-crypt-3", "name": "Voice Crypt 3", "kind": "level",
+              "image": "base_img/Sly2_Voice_Crypt_3.png", "calib": { "origin": [5580, 13260], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2040, 6200],
+              "data": ["hson/sly2_waterrails_gamedata.hson"] },
+            { "id": "sly2-voice-crypts-1-and-2", "name": "Voice Crypts 1 and 2", "kind": "level",
+              "image": "base_img/Sly2_Voice_Crypts_1_and_2.png", "calib": { "origin": [6820, 9860], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4760, 9920],
+              "data": ["hson/sly2_guardbreak_gamedata.hson"] },
+            { "id": "sly2-ghost-crypt", "name": "Ghost Crypt", "kind": "level",
+              "image": "base_img/Sly2_Ghost_Crypt.png", "calib": { "origin": [6820, 340], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 4960],
+              "data": ["hson/sly2_wolftomb_gamedata.hson"] },
+            { "id": "sly2-castle-interior", "name": "Castle Interior", "kind": "level",
+              "image": "base_img/Sly2_Castle_Interior.png", "calib": { "origin": [3100, 3060], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [7480, 7440],
+              "data": ["hson/sly2_castle_heist_gamedata.hson"] },
+            { "id": "sly2-mojo-crypt-1", "name": "Mojo Crypt 1", "kind": "level",
+              "image": "base_img/Sly2_Mojo_Crypt_1.png", "calib": { "origin": [6820, 8500], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 2480],
+              "data": ["hson/sly2_ewoktrainer_gamedata.hson"] },
+            { "id": "sly2-mojo-crypt-2", "name": "Mojo Crypt 2", "kind": "level",
+              "image": "base_img/Sly2_Mojo_Crypt_2.png", "calib": { "origin": [4340, -3740], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [1360, 3720],
+              "data": ["hson/sly2_ewokhall_gamedata.hson"] },
+            { "id": "sly2-mojo-crypt-3", "name": "Mojo Crypt 3", "kind": "level",
+              "image": "base_img/Sly2_Mojo_Crypt_3.png", "calib": { "origin": [4340, 340], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 2480],
+              "data": ["hson/sly2_ewoktomb_gamedata.hson"] },
+            { "id": "sly2-mojo-crypt-4", "name": "Mojo Crypt 4", "kind": "level",
+              "image": "base_img/Sly2_Mojo_Crypt_4.png", "calib": { "origin": [5580, 13260], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2040, 3720],
+              "data": ["hson/sly2_ewokwater_gamedata.hson"] }
           ]
         },
         {
@@ -274,7 +350,23 @@
           "maps": [
             { "id": "canada1", "name": "Nunavut Bay", "location": "Nunavut Bay, Canada", "kind": "hub",
               "image": "base_img/canada1.png", "calib": { "origin": [2197, 2184], "scale": 0.1418, "flip": "y", "rotate": 90 },
-              "data": ["hson/canada1.hson", "hson/sly2_canada1_gamedata.hson"] }
+              "data": ["hson/canada1.hson", "hson/sly2_canada1_gamedata.hson"] },
+            { "id": "sly2-cabins", "name": "Cabins", "kind": "level",
+              "image": "base_img/Sly2_Cabins.png", "calib": { "origin": [4340, 4420], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [8160, 8680],
+              "data": ["hson/sly2_cabins_gamedata.hson"] },
+            { "id": "sly2-train-a", "name": "Train A", "kind": "level",
+              "image": "base_img/Sly2_Train_A.png", "calib": { "origin": [4340, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 13640],
+              "data": ["hson/sly2_train_a_gamedata.hson"] },
+            { "id": "sly2-train-b", "name": "Train B", "kind": "level",
+              "image": "base_img/Sly2_Train_B.png", "calib": { "origin": [4340, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 14880],
+              "data": ["hson/sly2_train_b_gamedata.hson"] },
+            { "id": "sly2-train-c", "name": "Train C", "kind": "level",
+              "image": "base_img/Sly2_Train_C.png", "calib": { "origin": [4340, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 14880],
+              "data": ["hson/sly2_train_c_gamedata.hson"] }
           ]
         },
         {
@@ -283,7 +375,27 @@
           "maps": [
             { "id": "canada2", "name": "Lumber Camp", "location": "Lumber camp, Canada", "kind": "hub",
               "image": "base_img/canada2.png", "calib": { "origin": [2132, 2312], "scale": 0.131, "flip": "y", "rotate": 90 },
-              "data": ["hson/canada2.hson", "hson/sly2_canada2_gamedata.hson"] }
+              "data": ["hson/canada2.hson", "hson/sly2_canada2_gamedata.hson"] },
+            { "id": "sly2-mulch", "name": "Mulch", "kind": "level",
+              "image": "base_img/Sly2_Mulch.png", "calib": { "origin": [1860, -7820], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_mulch_gamedata.hson"] },
+            { "id": "sly2-burn", "name": "Burn", "kind": "level",
+              "image": "base_img/Sly2_Burn.png", "calib": { "origin": [-6820, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 4960],
+              "data": ["hson/sly2_burn_gamedata.hson"] },
+            { "id": "sly2-lighthouse", "name": "Lighthouse", "kind": "level",
+              "image": "base_img/Sly2_Lighthouse.png", "calib": { "origin": [1860, 1700], "scale": 0.72, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_lighthouse_gamedata.hson"] },
+            { "id": "sly2-bearcave", "name": "Bearcave", "kind": "level",
+              "image": "base_img/Sly2_Bearcave.png", "calib": { "origin": [-620, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_bearcave_gamedata.hson"] },
+            { "id": "sly2-bisons-saw", "name": "Bison's Saw", "kind": "level",
+              "image": "base_img/Sly2_Bisons_Saw.png", "calib": { "origin": [3100, 3060], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [6120, 6200],
+              "data": [] }
           ]
         },
         {
@@ -292,7 +404,27 @@
           "maps": [
             { "id": "blimp", "name": "Arpeggio's Blimp", "location": "Arpeggio's blimp", "kind": "hub",
               "image": "base_img/blimp.png", "calib": { "origin": [2038, 2029], "scale": 0.136, "flip": "y", "rotate": 90 },
-              "data": ["hson/blimp.hson", "hson/sly2_blimp_gamedata.hson"] }
+              "data": ["hson/blimp.hson", "hson/sly2_blimp_gamedata.hson"] },
+            { "id": "sly2-arpeggios-blimp", "name": "Arpeggio's Blimp", "kind": "level",
+              "image": "base_img/Sly2_Arpeggios_Blimp.png", "calib": { "origin": [1860, 3740], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [8160, 3720],
+              "data": ["hson/sly2_blimp_interior_gamedata.hson"] },
+            { "id": "sly2-engine-1", "name": "Engine 1", "kind": "level",
+              "image": "base_img/Sly2_Engine_1.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_engine_1_gamedata.hson"] },
+            { "id": "sly2-engine-2", "name": "Engine 2", "kind": "level",
+              "image": "base_img/Sly2_Engine_2.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_engine_2_gamedata.hson"] },
+            { "id": "sly2-engine-3", "name": "Engine 3", "kind": "level",
+              "image": "base_img/Sly2_Engine_3.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly2_engine_3_gamedata.hson"] },
+            { "id": "sly2-clockla", "name": "Clock-La", "kind": "level",
+              "image": "base_img/Sly2_ClockLa.png", "calib": { "origin": [3100, 3060], "scale": 0.24, "flip": "y", "rotate": 90 },
+              "size": [6120, 6200],
+              "data": [] }
           ]
         }
       ]
@@ -309,7 +441,27 @@
           "maps": [
             { "id": "venice", "name": "Venice Hub", "location": "Venice, Italy", "kind": "hub",
               "image": "base_img/venice.png", "calib": { "origin": [1487, 2044], "scale": 0.144, "flip": "y", "rotate": 90 },
-              "data": ["hson/sly3_venice_gamedata.hson"] }
+              "data": ["hson/sly3_venice_gamedata.hson"] },
+            { "id": "sly3-hazard-room", "name": "Hazard Room", "kind": "level",
+              "image": "base_img/Sly3_Hazard_Room.png", "calib": { "origin": [1860, -340], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2720, 3720],
+              "data": ["hson/sly3_hazard_room_gamedata.hson"] },
+            { "id": "sly3-coffee-house", "name": "Coffee House", "kind": "level",
+              "image": "base_img/Sly3_Coffee_House.png", "calib": { "origin": [4340, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 8680],
+              "data": ["hson/sly3_coffee_house_gamedata.hson"] },
+            { "id": "sly3-opera-house", "name": "Opera House", "kind": "level",
+              "image": "base_img/Sly3_Opera_House.png", "calib": { "origin": [5580, 3740], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [9520, 9920],
+              "data": ["hson/sly3_opera_house_gamedata.hson"] },
+            { "id": "sly3-police-station", "name": "Police Station", "kind": "level",
+              "image": "base_img/Sly3_Police_Station.png", "calib": { "origin": [-620, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly3_police_station_gamedata.hson"] },
+            { "id": "sly3-canal-chase", "name": "Canal Chase", "kind": "level",
+              "image": "base_img/Sly3_Canal_Chase.png", "calib": { "origin": [9300, 10540], "scale": 0.16, "flip": "y", "rotate": 90 },
+              "size": [18360, 19840],
+              "data": ["hson/sly3_canal_chase_gamedata.hson"] }
           ]
         },
         {
@@ -322,7 +474,27 @@
               { "id": "sly3-ayers-rock", "name": "Ayer's Rock", "kind": "level",
               "image": "base_img/Sly3_Ayers_Rock.png", "calib": { "origin": [3876.3, 3486.2], "scale": 0.18001, "flip": "y", "rotate": 90 },
               "size": [6970, 8060],
-              "data": ["hson/sly3_ayers_rock.hson", "hson/sly3_ayers_rock_gamedata.hson"] }
+              "data": ["hson/sly3_ayers_rock.hson", "hson/sly3_ayers_rock_gamedata.hson"] },
+            { "id": "sly3-oil-field", "name": "Oil Field", "kind": "level",
+              "image": "base_img/Sly3_Oil_Field.png", "calib": { "origin": [3100, 3060], "scale": 0.24, "flip": "y", "rotate": 90 },
+              "size": [6120, 6200],
+              "data": ["hson/sly3_oil_field_gamedata.hson"] },
+            { "id": "sly3-cave-1", "name": "Cave 1", "kind": "level",
+              "image": "base_img/Sly3_Cave_1.png", "calib": { "origin": [3100, 3740], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_cave_1_gamedata.hson"] },
+            { "id": "sly3-cave-2", "name": "Cave 2", "kind": "level",
+              "image": "base_img/Sly3_Cave_2.png", "calib": { "origin": [3100, 3740], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_cave_2_gamedata.hson"] },
+            { "id": "sly3-cave-3", "name": "Cave 3", "kind": "level",
+              "image": "base_img/Sly3_Cave_3.png", "calib": { "origin": [4340, 3740], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_cave_3_gamedata.hson"] },
+            { "id": "sly3-lemonade-bar", "name": "Lemonade Bar", "kind": "level",
+              "image": "base_img/Sly3_Lemonade_Bar.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly3_lemonade_bar_gamedata.hson"] }
           ]
         },
         {
@@ -331,7 +503,31 @@
           "maps": [
             { "id": "holland", "name": "Holland Hub", "location": "Kinderdijk, Netherlands", "kind": "hub",
               "image": "base_img/holland.png", "calib": { "origin": [2309, 1725], "scale": 0.156, "flip": "y", "rotate": 90 },
-              "data": ["hson/sly3_holland_gamedata.hson"] }
+              "data": ["hson/sly3_holland_gamedata.hson"] },
+            { "id": "sly3-hotel", "name": "Hotel", "kind": "level",
+              "image": "base_img/Sly3_Hotel.png", "calib": { "origin": [3100, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4080, 6200],
+              "data": ["hson/sly3_hotel_gamedata.hson"] },
+            { "id": "sly3-team-belgiums-hangar", "name": "Team Belgium's Hangar", "kind": "level",
+              "image": "base_img/Sly3_Team_Belgiums_Hangar.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2720, 3720],
+              "data": ["hson/sly3_team_belgium_hangar_gamedata.hson"] },
+            { "id": "sly3-black-barons-hangar", "name": "Black Baron's Hangar", "kind": "level",
+              "image": "base_img/Sly3_Black_Barons_Hangar.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2720, 3720],
+              "data": ["hson/sly3_black_baron_hangar_gamedata.hson"] },
+            { "id": "sly3-cooper-gang-hangar", "name": "Cooper Gang Hangar", "kind": "level",
+              "image": "base_img/Sly3_Cooper_Gang_Hangar.png", "calib": { "origin": [1860, 1700], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [2720, 3720],
+              "data": ["hson/sly3_cooper_hangar_gamedata.hson"] },
+            { "id": "sly3-sewer", "name": "Sewer", "kind": "level",
+              "image": "base_img/Sly3_Sewer.png", "calib": { "origin": [9300, 2380], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [14280, 18600],
+              "data": ["hson/sly3_sewer_gamedata.hson"] },
+            { "id": "sly3-dogfight-arena", "name": "Dogfight Arena", "kind": "level",
+              "image": "base_img/Sly3_Dogfight_Arena.png", "calib": { "origin": [3100, 2380], "scale": 0.16, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_dogfight_arena_gamedata.hson"] }
           ]
         },
         {
@@ -341,7 +537,35 @@
             { "id": "china", "name": "China Hub", "location": "Kunlun Mountains, China", "kind": "hub",
               "image": "base_img/Sly3_China_Hub.png", "calib": { "origin": [10541.9, 7818.9], "scale": 0.72012, "flip": "y", "rotate": 90 },
               "size": [19040, 21080],
-              "data": ["hson/sly3_china_gamedata.hson"] }
+              "data": ["hson/sly3_china_gamedata.hson"] },
+            { "id": "sly3-intro", "name": "Intro", "kind": "level",
+              "image": "base_img/Sly3_Intro.png", "calib": { "origin": [17980, 2380], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_china_intro_gamedata.hson"] },
+            { "id": "sly3-flashback", "name": "Flashback", "kind": "level",
+              "image": "base_img/Sly3_Flashback.png", "calib": { "origin": [3100, 3060], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [6120, 6200],
+              "data": ["hson/sly3_flashback_gamedata.hson"] },
+            { "id": "sly3-tsaos-battleground", "name": "Tsao's Battleground", "kind": "level",
+              "image": "base_img/Sly3_Tsaos_Battleground.png", "calib": { "origin": [3100, 2380], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [4760, 14880],
+              "data": ["hson/sly3_tsao_battleground_gamedata.hson"] },
+            { "id": "sly3-panda-kings-house", "name": "Panda King's House", "kind": "level",
+              "image": "base_img/Sly3_Panda_Kings_House.png", "calib": { "origin": [1860, 1700], "scale": 0.45, "flip": "y", "rotate": 90 },
+              "size": [2040, 2480],
+              "data": ["hson/sly3_panda_king_house_gamedata.hson"] },
+            { "id": "sly3-tsaos-business-center", "name": "Tsao's Business Center", "kind": "level",
+              "image": "base_img/Sly3_Tsaos_Business_Center.png", "calib": { "origin": [1860, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [4080, 3720],
+              "data": ["hson/sly3_tsao_business_center_gamedata.hson"] },
+            { "id": "sly3-palace", "name": "Palace", "kind": "level",
+              "image": "base_img/Sly3_Palace.png", "calib": { "origin": [1860, 3740], "scale": 0.48, "flip": "y", "rotate": 90 },
+              "size": [5440, 3720],
+              "data": ["hson/sly3_palace_gamedata.hson"] },
+            { "id": "sly3-treasure-temple", "name": "Treasure Temple", "kind": "level",
+              "image": "base_img/Sly3_Treasure_Temple.png", "calib": { "origin": [1860, 3740], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [6120, 3720],
+              "data": ["hson/sly3_treasure_temple_gamedata.hson"] }
           ]
         },
         {
@@ -353,7 +577,15 @@
               "data": ["hson/sly3_pirates_walkzones.hson", "hson/sly3_pirates_checkpoints.hson", "hson/sly3_pirates_gamedata.hson"] },
             { "id": "sailing", "name": "Sailing Hub", "location": "Caribbean Sea", "kind": "hub",
               "image": "base_img/sailing.png", "calib": { "origin": [1889, 1950], "scale": 0.00413, "flip": "y", "rotate": 90 },
-              "data": ["hson/sly3_sailing_triggers.hson", "hson/sly3_sailing_gamedata.hson"] }
+              "data": ["hson/sly3_sailing_triggers.hson", "hson/sly3_sailing_gamedata.hson"] },
+            { "id": "sly3-underwater-shipwreck", "name": "Underwater Shipwreck", "kind": "level",
+              "image": "base_img/Sly3_Underwater_Shipwreck.png", "calib": { "origin": [620, 1700], "scale": 0.18, "flip": "y", "rotate": 90 },
+              "size": [8160, 9920],
+              "data": ["hson/sly3_shipwreck_gamedata.hson"] },
+            { "id": "sly3-dagger-island", "name": "Dagger Island", "kind": "level",
+              "image": "base_img/Sly3_Dagger_Island.png", "calib": { "origin": [4340, 6460], "scale": 0.288, "flip": "y", "rotate": 90 },
+              "size": [12920, 14880],
+              "data": ["hson/sly3_dagger_island_gamedata.hson"] }
           ]
         },
         {
@@ -366,7 +598,19 @@
               { "id": "sly3-gauntlet", "name": "Gauntlet", "kind": "level",
               "image": "base_img/Sly3_Gauntlet.png", "calib": { "origin": [3099.1, 9180.2], "scale": 0.23998, "flip": "y", "rotate": 90 },
               "size": [14960, 11160],
-              "data": ["hson/sly3_gauntlet_gamedata.hson"] }
+              "data": ["hson/sly3_gauntlet_gamedata.hson"] },
+            { "id": "sly3-cooper-vault", "name": "Cooper Vault", "kind": "level",
+              "image": "base_img/Sly3_Cooper_Vault.png", "calib": { "origin": [1860, 1700], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [4080, 3720],
+              "data": ["hson/sly3_cooper_vault_gamedata.hson"] },
+            { "id": "sly3-inner-sanctum", "name": "Inner Sanctum", "kind": "level",
+              "image": "base_img/Sly3_Inner_Sanctum.png", "calib": { "origin": [1860, 1700], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [4080, 3720],
+              "data": ["hson/sly3_inner_sanctum_gamedata.hson"] },
+            { "id": "sly3-underwater", "name": "Underwater", "kind": "level",
+              "image": "base_img/Sly3_Underwater.png", "calib": { "origin": [15500, 3060], "scale": 0.18, "flip": "y", "rotate": 90 },
+              "size": [18360, 27280],
+              "data": ["hson/sly3_underwater_gamedata.hson"] }
           ]
         }
       ]

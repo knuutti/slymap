@@ -1,5 +1,6 @@
 /* The object panel on the right of the map: object type toggles with a
- * text filter and counts. Collapsed, it is a button over the map's
+ * text filter and counts. A type opens to a list of its objects, grouped by
+ * job, that can be shown and hidden one by one. Collapsed, it is a button over the map's
  * top-right corner that shows how many types are on. */
 
 const NARROW_SCREEN = window.matchMedia('(max-width: 700px)');
@@ -7,6 +8,7 @@ const PANEL_STATE_KEY = 'slymap.objectPanelOpen';
 
 const ICONS = {
   layers: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>',
+  expand: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
   close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
 };
 
@@ -27,9 +29,11 @@ function storeOpen(open) {
   }
 }
 
-/* onToggle(type, on) when a type is switched, onClear() for "Clear all",
+/* onToggle(type, on) when a type is switched, onToggleObjects(type, ids, on)
+ * for single objects or a job's objects, onHighlight(item, on) when the
+ * pointer enters or leaves an object's row, onClear() for "Clear all",
  * onResize() when the panel changes the map's width. */
-export function createObjectPanel(root, { onToggle, onClear, onResize }) {
+export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight, onClear, onResize }) {
   root.innerHTML = `
     <button class="object-panel-open" type="button" aria-controls="object-panel-body">
       ${ICONS.layers}<span>Objects</span><span class="object-panel-badge"></span>
@@ -55,6 +59,7 @@ export function createObjectPanel(root, { onToggle, onClear, onResize }) {
   const list = root.querySelector('.object-list');
   const empty = root.querySelector('.empty');
   let rows = [];
+  let state = { enabled: new Set(), hidden: new Set() };
 
   function setOpen(open, remember = true) {
     root.classList.toggle('collapsed', !open);
@@ -68,8 +73,110 @@ export function createObjectPanel(root, { onToggle, onClear, onResize }) {
   function applyFilter() {
     const search = filter.value.trim().toLowerCase();
     rows.forEach((row) => {
-      row.label.hidden = !row.text.includes(search);
+      row.element.hidden = !row.text.includes(search);
     });
+  }
+
+  function createCheckRow(className, text, onChange) {
+    const label = document.createElement('label');
+    label.className = `object-row ${className}`;
+    label.title = text;
+    label.innerHTML = `<input type="checkbox"><span class="object-swatch" aria-hidden="true"></span>
+      <span class="object-name"></span><span class="object-count"></span>`;
+    label.querySelector('.object-name').textContent = text;
+    const checkbox = label.querySelector('input');
+    checkbox.addEventListener('change', () => onChange(checkbox.checked));
+    return {
+      label,
+      checkbox,
+      set(shown, total) {
+        checkbox.checked = shown > 0;
+        label.classList.toggle('on', shown > 0);
+        label.classList.toggle('partial', shown > 0 && shown < total);
+        label.querySelector('.object-count').textContent =
+          shown > 0 && shown < total ? `${shown}/${total}` : total;
+      },
+    };
+  }
+
+  /* The object list of a type, built when it is first opened. */
+  function createDetails(type, items) {
+    const element = document.createElement('div');
+    element.className = 'object-details';
+    element.setAttribute('role', 'group');
+    const checks = [];
+    const add = (className, text, members) => {
+      const check = createCheckRow(className, text,
+        (on) => onToggleObjects(type, members.map((item) => item.id), on));
+      checks.push({ ...check, members });
+      element.append(check.label);
+      return check;
+    };
+
+    const byName = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true });
+    const jobs = [...new Set(items.map((item) => item.job))]
+      .sort((a, b) => !a - !b || a.localeCompare(b));   // objects without a job last
+    jobs.forEach((job) => {
+      const members = items.filter((item) => item.job === job).sort(byName);
+      if (jobs.length > 1) {
+        add('object-job', job || 'No job', members);
+      }
+      members.forEach((item) => {
+        const sameName = members.filter((other) => other.name === item.name);
+        const number = sameName.length > 1 ? ` (${sameName.indexOf(item) + 1})` : '';
+        const { label } = add('object-item', item.name + number, [item]);
+        label.addEventListener('mouseenter', () => onHighlight(item, true));
+        label.addEventListener('mouseleave', () => onHighlight(item, false));
+      });
+    });
+
+    return {
+      element,
+      update(on, hidden) {
+        checks.forEach(({ set, members }) => {
+          set(on ? members.filter((item) => !hidden.has(item.id)).length : 0, members.length);
+        });
+      },
+    };
+  }
+
+  function createTypeRow(type, layer) {
+    const element = document.createElement('div');
+    element.className = 'object-type';
+    element.style.setProperty('--swatch', layer.highlight);
+    const check = createCheckRow('', layer.label, (on) => onToggle(type, on));
+    const expand = document.createElement('button');
+    expand.type = 'button';
+    expand.className = 'object-expand';
+    expand.innerHTML = ICONS.expand;
+    expand.title = 'Choose objects';
+    expand.setAttribute('aria-label', `Choose objects: ${layer.label}`);
+    expand.setAttribute('aria-expanded', 'false');
+    const header = document.createElement('div');
+    header.className = 'object-type-header';
+    header.append(expand, check.label);
+    element.append(header);
+
+    const row = {
+      type, element, checkbox: check.checkbox, text: layer.label.toLowerCase(), details: null,
+      update(enabled, hidden) {
+        const on = enabled.has(type);
+        check.set(on ? layer.items.filter((item) => !hidden.has(item.id)).length : 0, layer.items.length);
+        row.details?.update(on, hidden);
+      },
+    };
+    expand.addEventListener('click', () => {
+      if (!row.details) {
+        row.details = createDetails(type, layer.items);
+        row.details.element.hidden = true;
+        row.update(state.enabled, state.hidden);
+        element.append(row.details.element);
+      }
+      const open = row.details.element.hidden;
+      row.details.element.hidden = !open;
+      expand.setAttribute('aria-expanded', String(open));
+    });
+    return row;
   }
 
   openButton.addEventListener('click', () => {
@@ -83,34 +190,22 @@ export function createObjectPanel(root, { onToggle, onClear, onResize }) {
   setOpen(NARROW_SCREEN.matches ? false : readStoredOpen() ?? true, false);
 
   return {
-    /* layers: { [type]: { label, highlight, group } }, enabled: Set of types,
+    /* layers: { [type]: { label, highlight, items } }, enabled: Set of types,
      * emptyText: shown when there are no layers */
     setLayers(layers, enabled, emptyText = 'No objects mapped yet.') {
       empty.textContent = Object.keys(layers).length ? '' : emptyText;
       rows = Object.entries(layers)
         .sort(([, a], [, b]) => a.label.localeCompare(b.label))
-        .map(([type, layer]) => {
-          const label = document.createElement('label');
-          label.className = 'object-row';
-          label.style.setProperty('--swatch', layer.highlight);
-          label.innerHTML = `<input type="checkbox"><span class="object-swatch" aria-hidden="true"></span>
-            <span class="object-name"></span><span class="object-count"></span>`;
-          label.querySelector('.object-name').textContent = layer.label;
-          label.querySelector('.object-count').textContent = layer.group.getLayers().length;
-          const checkbox = label.querySelector('input');
-          checkbox.addEventListener('change', () => onToggle(type, checkbox.checked));
-          return { type, label, checkbox, text: layer.label.toLowerCase() };
-        });
-      list.replaceChildren(...rows.map((row) => row.label));
+        .map(([type, layer]) => createTypeRow(type, layer));
+      list.replaceChildren(...rows.map((row) => row.element));
       this.setEnabled(enabled);
       applyFilter();
     },
 
-    setEnabled(enabled) {
-      rows.forEach((row) => {
-        row.checkbox.checked = enabled.has(row.type);
-        row.label.classList.toggle('on', row.checkbox.checked);
-      });
+    /* hidden: Set of ids of objects that are off in a type that is on */
+    setEnabled(enabled, hidden = new Set()) {
+      state = { enabled, hidden };
+      rows.forEach((row) => row.update(enabled, hidden));
       const count = rows.filter((row) => row.checkbox.checked).length;
       summary.hidden = !count;
       summary.querySelector('span').textContent = `${count} ${count == 1 ? 'type' : 'types'} shown`;

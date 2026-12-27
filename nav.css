@@ -736,7 +736,7 @@ body.browsing #browse {
 	user-select: none;
 }
 
-.object-row[hidden] {
+.object-type[hidden], .object-details[hidden] {
 	display: none;
 }
 
@@ -752,6 +752,75 @@ body.browsing #browse {
 	position: absolute;
 	opacity: 0;
 	pointer-events: none;
+}
+
+/* a type's row: the arrow that opens its objects, then the toggle */
+.object-type-header {
+	display: flex;
+}
+
+.object-type-header .object-row {
+	flex: 1;
+	min-width: 0;
+	padding-left: 2px;
+}
+
+.object-expand {
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--muted);
+	cursor: default;
+}
+
+.object-expand:hover {
+	background: var(--control);
+	color: var(--fg);
+}
+
+#object-panel .object-expand svg {
+	width: 14px;
+	height: 14px;
+}
+
+.object-expand[aria-expanded="true"] svg {
+	transform: rotate(90deg);
+}
+
+.object-details {
+	padding: 2px 0 6px;
+	border-bottom: 1px solid var(--line-soft);
+}
+
+.object-details .object-row {
+	padding: 3px 10px 3px 40px;
+	font-size: 12px;
+}
+
+.object-details .object-row.on {
+	background: none;
+}
+
+.object-details .object-row:hover {
+	background: var(--control);
+}
+
+.object-details .object-job {
+	padding-left: 26px;
+	font-weight: 600;
+}
+
+.object-details .object-item .object-count {
+	display: none;
+}
+
+.object-row.partial .object-swatch {
+	background: linear-gradient(135deg, var(--swatch) 50%, transparent 50%);
 }
 
 /* the swatch is the checkbox: an outline when off, filled when on */
@@ -795,6 +864,20 @@ body.browsing #browse {
 }
 
 /* --- the map's own controls and popups --------------------------------- */
+
+.popup-hide {
+	height: 22px;
+	padding: 0 8px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--control);
+	color: var(--fg);
+	font-size: 12px;
+}
+
+.popup-hide:hover {
+	background: var(--control-hover);
+}
 
 #map .leaflet-bar {
 	border: 1px solid var(--line);

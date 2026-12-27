@@ -24,8 +24,9 @@ const map = L.map('map', {
 map.addHandler('smoothWheelZoom', SmoothWheelZoom);
 map.smoothWheelZoom.enable();
 
-let current = null;   // { def, projection, base, links, layers, enabled, carried }
+let current = null;   // { def, projection, base, links, layers, enabled, carried, hidden }
 let loadToken = 0;    // ignores data that arrives after the user moved on
+const hiddenObjects = new Map(); // map key -> Set of hidden object ids, for this visit
 let savedView = null; // the map's view while the browse page is shown
 
 const mousePosition = new MousePosition().addTo(map);
@@ -33,6 +34,8 @@ const drawing = setupDrawing(map, () => current.projection);
 new ColorPicker((color) => drawing.setColor(color)).addTo(map);
 const objectPanel = createObjectPanel(document.getElementById('object-panel'), {
   onToggle: toggleLayer,
+  onToggleObjects: toggleObjects,
+  onHighlight: highlightObject,
   onClear: () => setEnabledLayers([]),
   onResize: () => map.invalidateSize(),
 });
@@ -55,6 +58,17 @@ document.getElementById('map').addEventListener('click', (event) => {
   }
 }, true);
 
+// the "Hide this object" button in object popups
+document.getElementById('map').addEventListener('click', (event) => {
+  const button = event.target.closest('.popup-hide');
+  const id = Number(button?.dataset.id);
+  const found = button && Object.entries(current?.layers ?? {})
+    .find(([, layer]) => layer.items.some((item) => item.id === id));
+  if (found) {
+    toggleObjects(found[0], [id], false);
+  }
+});
+
 map.on('mousemove', (event) => {
   if (current?.projection) {
     mousePosition.setPosition(current.projection.toGame(event.latlng));
@@ -66,12 +80,19 @@ function setEnabledLayers(types) {
   current.carried = current.layers ? types.filter((type) => !current.layers[type]) : [];
   Object.entries(current.layers ?? {}).forEach(([type, layer]) => {
     if (current.enabled.has(type)) {
+      layer.items.forEach((item) => {
+        if (current.hidden.has(item.id)) {
+          layer.group.removeLayer(item.layer);
+        } else {
+          layer.group.addLayer(item.layer);
+        }
+      });
       layer.group.addTo(map);
     } else {
       layer.group.remove();
     }
   });
-  objectPanel.setEnabled(current.enabled);
+  objectPanel.setEnabled(current.enabled, current.hidden);
   if (!document.body.classList.contains('browsing')) {
     replaceRoute(current.def.key, [...current.enabled]);
   }
@@ -85,6 +106,33 @@ function toggleLayer(type, on) {
     types.delete(type);
   }
   setEnabledLayers([...types, ...current.carried]);
+}
+
+/* Shows or hides single objects of a type. Showing one while the type is off
+ * turns the type on with only that object; hiding the last one turns it off. */
+function toggleObjects(type, ids, on) {
+  const { hidden, layers } = current;
+  const { items } = layers[type];
+  if (on && !current.enabled.has(type)) {
+    items.forEach((item) => hidden.add(item.id));
+  }
+  ids.forEach((id) => (on ? hidden.delete(id) : hidden.add(id)));
+  const allHidden = items.every((item) => hidden.has(item.id));
+  if (allHidden) {
+    items.forEach((item) => hidden.delete(item.id));
+  }
+  toggleLayer(type, !allHidden);
+}
+
+/* Thicker outline while the pointer is on an object's row in the panel. */
+function highlightObject({ layer }, on) {
+  if (!(layer instanceof L.Path) || layer.options.img) {
+    return;
+  }
+  layer.normalStyle ??= { weight: layer.options.weight, fillOpacity: layer.options.fillOpacity };
+  layer.setStyle(on
+    ? { weight: layer.normalStyle.weight + 4, fillOpacity: Math.min(1, layer.normalStyle.fillOpacity + 0.3) }
+    : layer.normalStyle);
 }
 
 /* Labelled markers that open the maps this one links to. */
@@ -175,7 +223,9 @@ async function showMap(def, layers) {
     layers: null,
     enabled: new Set(layers),
     carried: [],
+    hidden: hiddenObjects.get(def.key) ?? new Set(),
   };
+  hiddenObjects.set(def.key, current.hidden);
   current.links = (projection ? createLinkLayer(def, projection) : L.layerGroup()).addTo(map);
   map.fitBounds(bounds, { animate: false });
   sidebar.setMap(def);

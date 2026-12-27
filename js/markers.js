@@ -105,7 +105,7 @@ function getShape(item, style, projection) {
   return L.polygon(corners.map((corner) => projection.toLatLng(corner)), { color, weight: 1 });
 }
 
-function getPopup(item, label, filename, findMap) {
+function getPopup(item, label, filename, findMap, id) {
   const params = item.parameters ?? {};
   // an object can lead to another map, e.g. a job trigger to the job's map
   const target = params.link && findMap(params.link);
@@ -119,6 +119,7 @@ function getPopup(item, label, filename, findMap) {
   return (
     '<h1>' + (item.name ?? params.jobName ?? label) + '</h1>' +
     link +
+    `<p><button type="button" class="popup-hide" data-id="${id}">Hide this object</button></p>` +
     '<p><span class="emphasize">position:</span> ' + item.position.map(Math.round).join(', ') + '</p>' +
     '<p><span class="emphasize">file:</span> ' + filename + '</p>' +
     model +
@@ -161,11 +162,13 @@ export async function fetchObjects(file) {
   }
 }
 
-/* Returns { [type]: { group, label, highlight } } */
+/* Returns { [type]: { group, label, highlight, items } }. `items` are the
+ * type's objects, { id, name, job, layer }; the group holds the visible ones. */
 export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
   const layers = {};
   const files = await Promise.all(mapDef.data.map(async (file) => [file, await fetchObjects(file)]));
 
+  let nextId = 0;   // same data files, same order: ids stay the same on a revisit
   files.forEach(([file, objects]) => {
     const filename = file.split('/').pop().replace(/\.[^.]+$/, '');
     objects.forEach((item) => {
@@ -176,11 +179,19 @@ export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
       const style = getTypeStyle(markerTypes, type);
       const layer = createObjectLayer(item, style, projection);
 
-      layers[type] ??= { group: L.layerGroup(), label: style.label, highlight: ICON_HIGHLIGHT };
+      layers[type] ??= { group: L.layerGroup(), label: style.label, highlight: ICON_HIGHLIGHT, items: [] };
       if (!layer.options.img) {
         layers[type].highlight = style.color;
       }
-      layer.bindPopup(getPopup(item, style.label, filename, findMap), { maxWidth: 550 })
+      const id = nextId++;
+      const job = item.parameters?.jobName;
+      layers[type].items.push({
+        id,
+        name: String(item.name ?? job ?? style.label),
+        job: job ? [job].flat().join(', ') : '',
+        layer,
+      });
+      layer.bindPopup(getPopup(item, style.label, filename, findMap, id), { maxWidth: 550 })
         .addTo(layers[type].group);
     });
   });

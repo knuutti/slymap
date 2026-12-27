@@ -32,6 +32,10 @@ and open `http://localhost:8000/`. Pages are addressed as:
   searching for an object type, e.g. `treasure`, lists the maps that have it)
 * `#/sly2/paris?layers=Bottle,Job%20Triggers` – a map with object layers on
 
+In the object panel, the arrow next to a type lists its objects by job; each
+object or job can be turned off on its own (also from an object's popup). This
+is remembered until the page is reloaded and is not part of the link.
+
 Old `?map=paris` links are redirected.
 
 ## Project layout

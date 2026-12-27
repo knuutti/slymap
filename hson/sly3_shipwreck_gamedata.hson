@@ -1,0 +1,15 @@
+{
+  "objects": [
+    {"type":"Event Trigger","name":"0xd385","position":[22392,-5580,22034],"parameters":{"plays":["0x101a"],"object":"0xd385","height":[-15304,4145],"vertices":[[-22764,-1663],[-14388,-6892],[13090,-10680],[23601,-4598],[14477,11942],[-14014,11889]]}},
+    {"type":"Dialogue Trigger","name":"0xc619","position":[21320,-9079,14692],"parameters":{"jobName":"Deep Sea Danger","plays":["0x1021"],"object":"0xc619","height":[-12857,-5300],"vertices":[[-12385,-12385],[12385,-12385],[12385,12384],[-12385,12384]]}},
+    {"type":"Dialogue Trigger","name":"t5_dive_collect","position":[17052,1012,5592],"parameters":{"jobName":"Deep Sea Danger","step":["t5_dive_collect (starts)"],"plays":["0x101e"],"object":"0xc895","height":[-181,2205],"vertices":[[-1644,-172],[673,-1509],[1644,173],[-672,1510]]}},
+    {"type":"Entrance","name":"entrance_dive_kill_sharks","position":[15787,8577,-6714],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Entrance","name":"entrance_dive_catch_fish","position":[21211,11595,1461],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Entrance","name":"entrance_dive_collect","position":[16593,4953,934],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Entrance","name":"entrance_dive","position":[29025,-201,3342],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Event Trigger","name":"vb_fail_mission","position":[22144,-8319,20931],"parameters":{"height":[-21093,4456],"vertices":[[-35061,-6315],[-15949,-13524],[15663,-12003],[34973,-6977],[18705,19344],[-18329,19476]]}},
+    {"type":"Level Exit","name":"Exit or warp","position":[29176,-106,3357],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1598,15587,-125],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-26437,-542,-125],"parameters":{}}
+  ]
+}

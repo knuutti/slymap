@@ -1,0 +1,12 @@
+{
+  "objects": [
+    {"type":"Treasures","name":"Treasure","position":[-1603,8158,-378],"parameters":{}},
+    {"type":"Cutscene Trigger","name":"0xe9f9","position":[-6138,581,-4698],"parameters":{"plays":["0xac6"],"object":"0xe9f9","height":[430,733],"vertices":[[-187,-546],[188,-546],[188,546],[-187,546]]}},
+    {"type":"Cutscene Trigger","name":"0xe9f2","position":[-808,581,3102],"parameters":{"plays":["0xac2"],"object":"0xe9f2","height":[430,733],"vertices":[[-187,-546],[187,-546],[187,547],[-187,547]]}},
+    {"type":"Event Trigger","name":"0xe95d","position":[-17414,113,-11512],"parameters":{"plays":["0xfe69"],"object":"0xe95d","height":[-150,376],"vertices":[[-478,-304],[479,-304],[479,303],[-478,303]]}},
+    {"type":"Cutscene Trigger","name":"t5_recon_interior_intro","position":[-16299,26,-11512],"parameters":{"jobName":"Know Your Enemy","step":["t5_recon_enter_tower (completes)","t5_recon_interior_intro (starts)"],"plays":["dialog_e5_recon_interior_intro"],"object":"0xe95b","height":[-484,536],"vertices":[[-639,-697],[639,-697],[639,696],[-639,696]]}},
+    {"type":"Level Exit","name":"exit_hack_to_ext","position":[-8247,-4738,422],"parameters":{}},
+    {"type":"Level Exit","name":"exit_to_neela_chase","position":[0,0,497],"parameters":{}},
+    {"type":"Level Exit","name":"exit_to_recon_ext","position":[-16551,-11354,1628],"parameters":{}}
+  ]
+}

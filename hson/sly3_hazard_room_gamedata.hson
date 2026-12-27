@@ -1,0 +1,13 @@
+{
+  "objects": [
+    {"type":"Objective Marker","name":"npc run by dest","position":[1237,474,13],"parameters":{"jobName":"The Cooper Vault","startsWithStep":"t0_npc_run_by_dest","object":"mission_waypoint","id":"0x27c64"}},
+    {"type":"Job Step Trigger","name":"t0_npc_run_by_escape","position":[1237,262,474],"parameters":{"jobName":"The Cooper Vault","triggeredBy":["Sly"],"step":["t0_npc_run_by_dest (starts)"],"plays":["0x1233"],"object":"0x27c62","height":[-66,590],"vertices":[[-328,-328],[328,-328],[328,328],[-328,328]]}},
+    {"type":"Entrance","name":"entrance_bentley_npc","position":[4926,526,0],"parameters":{}},
+    {"type":"Entrance","name":"entrance_spycam","position":[4926,526,0],"parameters":{}},
+    {"type":"Entrance","name":"entrance_npc","position":[4926,526,0],"parameters":{}},
+    {"type":"Entrance","name":"entrance_murray","position":[5612,424,26],"parameters":{"jobName":"Murray Tutorial"}},
+    {"type":"Event Trigger","name":"vb_exit_warning","position":[5409,232,2563],"parameters":{"refersTo":["seq_trainer_check_exit_available"],"usedBy":["i_macro|seq_trainer_intro"],"height":[-38,503],"vertices":[[-322,-282],[322,-282],[322,282],[-322,282]]}},
+    {"type":"Interaction Point","name":"hb_exit_trainer","position":[5409,2621,131],"parameters":{}},
+    {"type":"Entrance","name":"entrance","position":[5582,734,32],"parameters":{}}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"0x3f80","position":[-2112,748,2122],"parameters":{"plays":["0x11c3"],"object":"0x3f80","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},
+    {"type":"Cutscene Trigger","name":"0x3f7f","position":[2095,748,-2085],"parameters":{"plays":["0x11c2"],"object":"0x3f7f","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},
+    {"type":"Cutscene Trigger","name":"0x3f7e","position":[2104,748,2122],"parameters":{"plays":["0x11c1"],"object":"0x3f7e","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},
+    {"type":"Cutscene Trigger","name":"0x3f7d","position":[-2166,748,-2158],"parameters":{"plays":["0x11c0"],"object":"0x3f7d","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,506]]}},
+    {"type":"Event Trigger","name":"0x3f81","position":[0,458,0],"parameters":{"jobName":"Stand Your Ground","plays":["0x11bf"],"object":"0x3f81","height":[-328,1245],"vertices":[[-2040,-2040],[2040,-2040],[2040,2040],[-2040,2040]]}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-225,280,-44],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-2056,2054,674],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[2038,-2049,678],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[2042,2023,678],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-2118,-2109,678],"parameters":{}},
+    {"type":"Entrance","name":"entrance_vault_intro","position":[0,0,45],"parameters":{"jobName":"Stand Your Ground"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[9151,0,2706],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[9151,0,363],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[18988,-234,35],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1862,1828,749],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[5,12,493],"parameters":{}},
+    {"type":"NPC Route: Dr. M","name":"Dr. M jumps","position":[1581,51,1],"parameters":{"jobName":"Stand Your Ground","step":"t6_vault_face_off_4","actor":"npc_doctor_m","script":"0x11ca","length":2616,"height":[51,381],"points":[[0,0],[2595,9]]}}
+  ]
+}

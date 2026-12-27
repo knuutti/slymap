@@ -1,0 +1,15 @@
+{
+  "objects": [
+    {"type":"Event Trigger","name":"vb_boss_jump","position":[-18869,0,-15072],"parameters":{"jobName":"OP: Tar Be Gone!","refersTo":["floating","jump","sm_jump"],"usedBy":["v_macro|m1_heist"],"height":[-759,759],"vertices":[[-29669,-18777],[-28797,-29170],[-28727,-29382],[-26605,-32551],[-22365,-37121],[-22177,-37242],[17181,-31917],[41480,3768],[46970,12031],[47010,12251],[37920,60505],[37717,60599],[22236,56378],[22075,56224],[-25645,-3722],[-29461,-11550],[-29479,-11773],[-29669,-18553]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_mines_3","position":[-478,0,-42404],"parameters":{"refersTo":["seq_attack_drop_mines"],"height":[-3406,3406],"vertices":[[-3483,150],[3101,-1595],[3484,-149],[-3100,1596]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_idle_4","position":[-36,0,-9644],"parameters":{"refersTo":["seq_attack_idle"],"height":[-3406,3406],"vertices":[[-3406,-1603],[3406,-1603],[3406,1604],[-3406,1604]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_idle_3","position":[-12967,0,-54031],"parameters":{"refersTo":["seq_attack_idle"],"height":[-3406,3406],"vertices":[[-1257,-3406],[1257,-3406],[1257,3406],[-1257,3406]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_shockers_3","position":[-38313,0,-53341],"parameters":{"refersTo":["seq_attack_drop_shockers"],"height":[-3406,3406],"vertices":[[-1624,-3058],[-439,-3434],[1624,3058],[439,3434]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_idle_2","position":[-39234,0,-15524],"parameters":{"refersTo":["seq_attack_idle"],"height":[-3406,3406],"vertices":[[-2240,2707],[673,-3450],[2241,-2708],[-673,3449]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_idle_1","position":[28176,0,2586],"parameters":{"refersTo":["seq_attack_idle"],"height":[-3406,3406],"vertices":[[-3406,-1604],[3405,-1604],[3405,1603],[-3406,1603]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_shockers_2","position":[-2504,0,-13457],"parameters":{"refersTo":["seq_attack_drop_shockers"],"height":[-3406,3406],"vertices":[[-1216,-3406],[1217,-3406],[1217,3406],[-1216,3406]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_mines_2","position":[25661,0,-6888],"parameters":{"refersTo":["seq_attack_drop_mines"],"height":[-3406,3406],"vertices":[[-3707,458],[2113,-3081],[3708,-458],[-2113,3080]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_shockers_1","position":[28488,0,30476],"parameters":{"refersTo":["seq_attack_drop_shockers"],"height":[-3406,3406],"vertices":[[-3406,-1713],[3406,-1713],[3406,1712],[-3406,1712]]}},
+    {"type":"Event Trigger","name":"vb_boss_attack_mines_1","position":[0,0,31341],"parameters":{"refersTo":["seq_attack_drop_mines"],"height":[-3406,3406],"vertices":[[-3406,-1014],[3406,-1014],[3406,1014],[-3406,1014]]}}
+  ]
+}

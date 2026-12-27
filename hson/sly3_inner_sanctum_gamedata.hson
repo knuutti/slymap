@@ -1,0 +1,15 @@
+{
+  "objects": [
+    {"type":"Event Trigger","name":"seq_throw_kick","position":[811,897,1070],"parameters":{"plays":["seq_throw_kick"],"object":"0x2389","height":[-6669,8463],"vertices":[[-811,4280],[-565,-8636],[971,-8636],[971,6496],[-565,6496]]}},
+    {"type":"Event Trigger","name":"vol_in_arena","position":[0,577,0],"parameters":{"usedBy":["boss_group|boss_group|npc_doctor_m"],"height":[-199,1354],"vertices":[[-1484,0],[-1049,-1049],[0,-1484],[1049,-1049],[1484,0],[1049,1049],[0,1484],[-1049,1049]]}},
+    {"type":"Event Trigger","name":"vb_jt_lasers","position":[0,577,0],"parameters":{"refersTo":["cv_boss_lasers"],"height":[-199,1354],"vertices":[[-1113,0],[-787,-787],[0,-1113],[787,-787],[1113,0],[787,787],[0,1113],[-787,787]]}},
+    {"type":"Entrance","name":"entrance_boss_carmelita","position":[-810,-433,86],"parameters":{"jobName":"Final Legacy"}},
+    {"type":"Entrance","name":"entrance_boss_intro","position":[-1051,580,13],"parameters":{"jobName":"Final Legacy"}},
+    {"type":"Level Exit","name":"warp_arena","position":[-72,-796,935],"parameters":{}},
+    {"type":"Level Exit","name":"warp_vehicle_pit2","position":[-965,-740,-159],"parameters":{}},
+    {"type":"Level Exit","name":"warp_vehicle_pit1","position":[942,-758,-159],"parameters":{}},
+    {"type":"Level Exit","name":"warp_vehicle_pit","position":[-51,751,-159],"parameters":{}},
+    {"type":"NPC Route: Carmelita","name":"Carmelita jumps","position":[-244,60,1045],"parameters":{"jobName":"Final Legacy","step":"t6_boss","actor":"carmelita_playable","script":"0x11e2","length":1511,"height":[60,1294],"points":[[0,0],[128,863]]}},
+    {"type":"NPC Route: Carmelita","name":"Carmelita walks","position":[-116,1294,1908],"parameters":{"jobName":"Final Legacy","step":"t6_boss","actor":"carmelita_playable","script":"0x11e2","length":203,"height":[1282,1294],"points":[[0,0],[201,-32]]}}
+  ]
+}

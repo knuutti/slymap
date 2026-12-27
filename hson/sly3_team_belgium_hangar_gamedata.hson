@@ -1,0 +1,10 @@
+{
+  "objects": [
+    {"type":"Objective Marker","name":"frame a plant item","position":[-621,-515,262],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_plant_item","object":"mission_interior_waypoint","id":"0x16f34"}},
+    {"type":"Objective Marker","name":"frame a sabotage bomb4","position":[-1447,276,250],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_sabotage_bomb4","object":"mission_interior_waypoint","id":"0x16f2e"}},
+    {"type":"Objective Marker","name":"frame a sabotage bomb3","position":[734,249,250],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_sabotage_bomb3","object":"mission_interior_waypoint","id":"0x16f2d"}},
+    {"type":"Objective Marker","name":"frame a sabotage bomb2","position":[734,-1016,250],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_sabotage_bomb2","object":"mission_interior_waypoint","id":"0x16f2c"}},
+    {"type":"Objective Marker","name":"frame a sabotage bomb1","position":[-1447,-1016,250],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_sabotage_bomb1","object":"mission_interior_waypoint","id":"0x16f2b"}},
+    {"type":"Entrance","name":"entrance_frame_a_hangar_from_ext","position":[337,671,0],"parameters":{"jobName":"Frame Team Iceland"}}
+  ]
+}

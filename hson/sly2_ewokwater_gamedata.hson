@@ -1,0 +1,7 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"vb_guard_completion_test","position":[-25207,301,-7211],"parameters":{"plays":["seq_ewokwater_complete"],"object":"0xe5ca","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[-28,630],"vertices":[[-1174,-674],[-326,-1572],[328,-1572],[1166,-674],[1167,291],[412,1951],[-401,1954],[-1170,294]]}},
+    {"type":"Level Exit","name":"exit_to_ext","position":[-25227,-3991,28],"parameters":{}},
+    {"type":"Job Step Trigger","name":"vb_start","position":[-25276,38,-7460],"parameters":{"jobName":"Mojo Trap Action","event":"on entering","refersTo":["m5_ewok_trap"],"script":"EWOK_TRAP_MISSION|vb_start","height":[-1435,1512],"vertices":[[-1473,-1473],[1474,-1473],[1474,1474],[-1473,1474]]}}
+  ]
+}

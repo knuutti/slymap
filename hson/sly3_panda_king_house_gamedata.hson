@@ -1,0 +1,7 @@
+{
+  "objects": [
+    {"type":"Level Exit","name":"warp_reflected_apartment","position":[-2620,0,0],"parameters":{}},
+    {"type":"Level Exit","name":"warp_center_apartment","position":[520,0,30],"parameters":{}},
+    {"type":"Entrance","name":"entrance_zombies_dialog","position":[-36,552,20000],"parameters":{"jobName":"Vampiric Demise"}}
+  ]
+}

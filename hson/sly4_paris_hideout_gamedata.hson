@@ -1,0 +1,8 @@
+{
+"type": "Locations",
+"game": "sly4",
+"objects": [
+{"type": "Event Trigger", "name": "Defeat Penelope", "position": [0.0, 1.0, 10.0], "parameters": {"trigger": "Trigger_Goal_DefeatPenelope", "note": "Not named in any job or level script, maybe a leftover", "height": [-0.0, 2.0], "vertices": [[-1.0, -1.0], [1.0, -1.0], [1.0, 1.0], [-1.0, 1.0]]}},
+{"type": "Entrance", "name": "A", "position": [-3.06, -4.56, -0.01], "parameters": {"spawn": "Spawn_PlayerA"}},
+{"type": "Entrance", "name": "B", "position": [3.91, -7.1, 0.03], "parameters": {"spawn": "Spawn_PlayerB"}}
+]}

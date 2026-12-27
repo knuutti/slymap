@@ -1,0 +1,14 @@
+{
+  "objects": [
+    {"type":"Dialogue Trigger","name":"t2_cave_a_lipflap","position":[4864,1178,-94],"parameters":{"jobName":"Dark Caves","triggeredBy":["Sly"],"step":["t2_cave_a_lipflap (starts)"],"plays":["0xb1b"],"object":"0x1d836","height":[-3559,5916],"vertices":[[-5922,-9582],[5921,-9582],[5921,9581],[-5922,9581]]}},
+    {"type":"Cutscene Trigger","name":"vb_cave_to_ext","position":[-10453,208,451],"parameters":{"jobName":"Dark Caves","plays":["0xb16"],"object":"0x1d599","height":[-192,608],"vertices":[[-400,-400],[400,-400],[400,400],[-400,400]]}},
+    {"type":"Entrance","name":"entrance_cave_run","position":[6645,107,1054],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Entrance","name":"entrance_cave_start","position":[-9340,328,-51],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Entrance","name":"entrance_cave_lock","position":[6530,190,1084],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1593,3010,1316],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[6538,174,1148],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[2201,-1644,1048],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-3378,-2651,-827],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-9321,330,53],"parameters":{}}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "objects": [
+    {"type":"Job Object","name":"Padlock","position":[7459,5085,721],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x1de88"}},
+    {"type":"Job Object","name":"Padlock","position":[7459,5125,721],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x1de87"}},
+    {"type":"Job Object","name":"Padlock","position":[7462,5085,765],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x4354"}},
+    {"type":"Job Object","name":"Padlock","position":[7462,5125,765],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x4301"}},
+    {"type":"Job Object","name":"Padlock","position":[7464,5085,804],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x4300"}},
+    {"type":"Job Object","name":"Padlock","position":[7464,5125,804],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"keyhole_padlock","id":"0x42ff"}},
+    {"type":"Objective Marker","name":"moulin complete","position":[2439,6074,1851],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_complete","object":"mission_interior_waypoint","id":"0x1de90"}},
+    {"type":"Objective Marker","name":"moulin shut off fans","position":[7383,5152,1050],"parameters":{"jobName":"Theater Pickpocketing","startsWithStep":"t1_moulin_shut_off_fans","object":"mission_interior_waypoint","id":"0x1de86"}},
+    {"type":"Cutscene Trigger","name":"t1_moulin_intro","position":[-67,1006,4257],"parameters":{"jobName":"Theater Pickpocketing","step":["t1_moulin_intro (starts)"],"plays":["dialog_f_moulin_intro"],"object":"0x1de84","height":[606,1406],"vertices":[[-417,194],[145,-406],[345,-406],[345,309],[-416,309]]}},
+    {"type":"Interaction Point","name":"t1_moulin_complete","position":[2439,6074,1597],"parameters":{"jobName":"Theater Pickpocketing","completesOrStarts":["t1_moulin_complete"],"startsCutscene":["sequence_e1_moulin_complete"]}},
+    {"type":"Interaction Point","name":"t1_moulin_shut_off_fans","position":[7426,5148,769],"parameters":{"jobName":"Theater Pickpocketing","completesOrStarts":["t1_moulin_shut_off_fans"],"startsCutscene":["seq_moulin_shut_off_fans"]}},
+    {"type":"Interaction Point","name":"hb_door_transition_4","position":[-304,4178,982],"parameters":{}}
+  ]
+}

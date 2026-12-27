@@ -1,0 +1,19 @@
+{
+  "objects": [
+    {"type":"Entrance","name":"entrance_disguise_apt3_goal","position":[-3118,5000,-30],"parameters":{"jobName":"Guard Duty"}},
+    {"type":"Entrance","name":"entrance_disguise_apt2_goal","position":[-1601,0,51],"parameters":{"jobName":"Guard Duty"}},
+    {"type":"Entrance","name":"entrance_disguise_apt1_goal","position":[-1302,-5000,56],"parameters":{"jobName":"Guard Duty"}},
+    {"type":"Interaction Point","name":"hb_apt3_door","position":[1244,5053,142],"parameters":{}},
+    {"type":"Entrance","name":"entrance_apt3","position":[1300,5000,50],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_apt2_door","position":[1244,53,142],"parameters":{}},
+    {"type":"Entrance","name":"entrance_apt2","position":[1300,0,50],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_apt1_door","position":[1244,-4947,142],"parameters":{}},
+    {"type":"Entrance","name":"entrance_apt1","position":[1586,-5000,50],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1300,5000,75],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1300,0,75],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1300,-5000,75],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[649,5000,50],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[705,191,54],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[707,-5000,75],"parameters":{}}
+  ]
+}

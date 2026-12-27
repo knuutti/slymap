@@ -1,0 +1,32 @@
+{
+  "objects": [
+    {"type":"Job Start Marker","name":"Crusher from the Depths","position":[-286916,176593,699],"parameters":{"jobName":"Crusher from the Depths","jobType":"sailboat","startsStep":"t5_squid_intro","task":4091}},
+    {"type":"Job Start Marker","name":"X Marks the Spot","position":[96743,-54624,556],"parameters":{"jobName":"X Marks the Spot","jobType":"sailboat","startsStep":"t5_treasure_battle_intro","task":4032}},
+    {"type":"Job Start Marker","name":"X Marks the Spot","position":[103255,-56424,556],"parameters":{"jobName":"X Marks the Spot","jobType":"sailboat","startsStep":"t5_treasure_get_to_island","task":4038}},
+    {"type":"Job Start Marker","name":"OP: Reverse Double-Cross","position":[-307410,-224998,0],"parameters":{"jobName":"OP: Reverse Double-Cross","jobType":"sailboat","startsStep":"t5_heist_intro","task":4162}},
+    {"type":"Job Start Marker","name":"Deep Sea Danger","position":[383104,-282411,0],"parameters":{"jobName":"Deep Sea Danger","jobType":"sailboat","startsStep":"t5_dive_intro","task":4118}},
+    {"type":"Job Start Marker","name":"Battle on the High Seas","position":[111970,299962,0],"parameters":{"jobName":"Battle on the High Seas","jobType":"sailboat","startsStep":"t5_battle_intro","task":4137}},
+    {"type":"Dialogue Trigger","name":"0xc665","position":[307678,0,160298],"parameters":{"plays":["0x1037"],"object":"0xc665","height":[-22690,22690],"vertices":[[-34093,-34093],[34093,-34093],[34093,34093],[-34093,34093]]}},
+    {"type":"Dialogue Trigger","name":"0xc65f","position":[170698,0,209084],"parameters":{"plays":["0x102f"],"object":"0xc65f","height":[-22690,22690],"vertices":[[-34094,-34093],[34093,-34093],[34093,34093],[-34094,34093]]}},
+    {"type":"Level Exit","name":"warp_squid_intro","position":[-258300,173357,199],"parameters":{"jobName":"Crusher from the Depths"}},
+    {"type":"Entrance","name":"entrance_squid_fight","position":[-287171,176755,194],"parameters":{"jobName":"Crusher from the Depths"}},
+    {"type":"Entrance","name":"entrance_squid_find","position":[-287171,176755,194],"parameters":{"jobName":"Crusher from the Depths"}},
+    {"type":"Entrance","name":"entrance_battle_multi","position":[-89779,-73819,4809],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_treasure_battle_intro","position":[97853,-80375,556],"parameters":{"jobName":"X Marks the Spot"}},
+    {"type":"Entrance","name":"entrance_treasure_get_to_island","position":[-285252,-199063,1343],"parameters":{"jobName":"X Marks the Spot"}},
+    {"type":"Entrance","name":"entrance_treasure_from_ext","position":[-285252,-199063,1343],"parameters":{"jobName":"X Marks the Spot"}},
+    {"type":"Level Exit","name":"warp_approaching_bloodbath_bay","position":[-274896,-197705,0],"parameters":{}},
+    {"type":"Entrance","name":"entrance_dive_after","position":[383104,-282411,0],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Entrance","name":"entrance_dive_get_to_island","position":[380688,-273574,706],"parameters":{"jobName":"Deep Sea Danger"}},
+    {"type":"Level Exit","name":"warp_ship_approaching_dive_beach","position":[360069,-304724,0],"parameters":{}},
+    {"type":"Entrance","name":"entrance_battle_fight_3_intro","position":[307678,160298,0],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_battle_sail_3_intro","position":[170698,209084,0],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_battle_fight_2_intro","position":[170698,209084,0],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_battle_intro","position":[111970,299962,0],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_battle_sail_2_intro","position":[112979,296526,0],"parameters":{"jobName":"Battle on the High Seas"}},
+    {"type":"Entrance","name":"entrance_harbor_from_ext","position":[-293803,-196621,-18],"parameters":{}},
+    {"type":"Event Trigger","name":"vol_in_harbor","position":[-316596,0,-233620],"parameters":{"usedBy":["POST_HEIST_GROUP|rig_in_harbor"],"height":[-42317,42317],"vertices":[[-39923,13604],[-35566,-23267],[-10718,-38631],[18460,-44762],[46792,-12617],[36098,22901],[9911,42106],[-25051,40669]]}},
+    {"type":"Entrance","name":"entrance","position":[92581,-31378,0],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[381727,-278610,1373],"parameters":{}}
+  ]
+}

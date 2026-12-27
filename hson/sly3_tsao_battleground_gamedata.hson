@@ -1,0 +1,11 @@
+{
+  "objects": [
+    {"type":"Event Trigger","name":"0x13c33","position":[-182,848,31334],"parameters":{"jobName":"Laptop Retrieval","triggeredBy":["Sly"],"plays":["0xe3d"],"object":"0x13c33","height":[-586,2282],"vertices":[[-9382,4698],[-7727,-6130],[6339,-11453],[8776,-147],[4139,6202],[-2145,6830]]}},
+    {"type":"Entrance","name":"entrance_stealing_thiefnet_ground_intro","position":[-1056,30000,1381],"parameters":{"jobName":"Laptop Retrieval"}},
+    {"type":"Event Trigger","name":"vb_chi_ammo_catcher","position":[0,-1220,0],"parameters":{"height":[-2977,538],"vertices":[[-4431,0],[-3133,-3133],[0,-4431],[3133,-3133],[4431,0],[3133,3133],[0,4431],[-3133,3133]]}},
+    {"type":"Level Exit","name":"Exit or warp","position":[0,3396,759],"parameters":{}},
+    {"type":"Entrance","name":"entrance_stealing_thiefnet_treetop_intro","position":[0,2810,774],"parameters":{"jobName":"Laptop Retrieval"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[5094,28994,-130],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-2777,34174,1],"parameters":{}}
+  ]
+}

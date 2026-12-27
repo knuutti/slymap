@@ -1,0 +1,5 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"0x19918","position":[1516,1101,4385],"parameters":{"plays":["0x19916"],"object":"0x19918","height":[836,1367],"vertices":[[-230,-236],[230,-236],[230,236],[-230,236]]}}
+  ]
+}

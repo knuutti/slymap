@@ -1,0 +1,8 @@
+{
+  "objects": [
+    {"type":"Dialogue Trigger","name":"vb_barn_flythrough","position":[-65,940,-253],"parameters":{"jobName":"ACES Semi-finals","plays":["seq_semifinals_fly_through_barn"],"object":"0x16c6e","height":[215,1666],"vertices":[[-1110,-305],[821,-808],[1110,305],[-821,807]]}},
+    {"type":"Entrance","name":"entrance_default","position":[-1930,382,870],"parameters":{}},
+    {"type":"Entrance","name":"entrance_dogfight_from_ext","position":[-1930,382,870],"parameters":{}},
+    {"type":"Entrance","name":"entrance_biplane_multi","position":[0,0,9679],"parameters":{}}
+  ]
+}

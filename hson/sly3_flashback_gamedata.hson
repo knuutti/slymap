@@ -1,0 +1,6 @@
+{
+  "objects": [
+    {"type":"Entrance","name":"entrance_recon_flashback","position":[-2513,0,-278],"parameters":{"jobName":"King of Fire"}},
+    {"type":"Job Step Trigger","name":"vb_melee_inner","position":[0,340,0],"parameters":{"jobName":"King of Fire","refersTo":["m4_recon"],"usedBy":["c_macro|m4_recon"],"height":[-386,1066],"vertices":[[-1016,0],[-967,-314],[-822,-597],[-597,-822],[-314,-967],[0,-1016],[314,-967],[597,-822],[822,-597],[967,-314],[1016,0],[967,314],[822,597],[597,822],[314,967],[0,1016],[-314,967],[-597,822],[-822,597],[-967,314]]}}
+  ]
+}

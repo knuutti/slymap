@@ -1,0 +1,6 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"t1_dimitri_boss_start","position":[0,1121,551],"parameters":{"step":["t1_dimitri_boss_intro (completes)"],"plays":["seq_dimitri_intro","seq_dimitri_intro_short"],"object":"0x1d8b3","height":[621,1621],"vertices":[[-2500,-1000],[2500,-1000],[2500,1000],[-2500,1000]]}},
+    {"type":"Dialogue Trigger","name":"t1_recon_teach_spycam","position":[-1102,1601,3983],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_spycam (starts)"],"plays":["seq_recon_teach_spycam_start"],"object":"0x1d9b7","height":[1367,1836],"vertices":[[-514,97],[-460,-122],[-454,-126],[497,-161],[468,153],[462,157]]}}
+  ]
+}

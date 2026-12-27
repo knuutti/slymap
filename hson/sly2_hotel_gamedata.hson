@@ -1,0 +1,18 @@
+{
+  "objects": [
+    {"type":"Job Step Trigger","name":"vb_jc_enter_diaog","position":[7944,105,-586],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_sneak_attack_reminder (starts)"],"object":"0x19c79","height":[-1395,1605],"vertices":[[-1877,-1177],[-1555,-1563],[934,-2214],[3331,131],[597,3213],[-1432,1609]]}},
+    {"type":"Job Step Trigger","name":"vb_arpeggio_enter_dialog","position":[-8102,105,-219],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_sneak_attack_reminder (starts)"],"object":"0x19c78","height":[-1395,1605],"vertices":[[-3204,-361],[-1052,-2154],[1680,-1949],[1994,-1544],[2156,1175],[-143,2932],[-1433,1904]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_hall_pa","position":[0,0,140],"parameters":{"jobName":"Steal a Tuxedo","triggeredBy":["Sly"],"step":["t2_steal_tuxedo_hall_pa (starts)"],"object":"0x19d34","height":[-739,739],"vertices":[[-739,-618],[739,-618],[739,618],[-739,618]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_piece_jc","position":[7944,105,-586],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_piece_jc (starts)"],"object":"0x19d36","height":[-1395,1605],"vertices":[[-1877,-1177],[-1555,-1563],[934,-2214],[3331,131],[597,3213],[-1432,1609]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_piece_countessa","position":[3916,105,2596],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_piece_countessa (starts)"],"object":"0x19d47","height":[-1395,1605],"vertices":[[-2388,-264],[-836,-2730],[-383,-2785],[2051,-1580],[2370,1392],[843,1790],[178,1928],[-1837,2251]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_piece_carmelita","position":[-3732,105,2671],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_piece_carmelita (starts)"],"object":"0x19d43","height":[-1395,1605],"vertices":[[-2501,1489],[-2099,-1124],[162,-2867],[597,-2764],[2472,-821],[1752,2231],[145,1984],[-524,1871]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_piece_arpeggio","position":[-8102,105,-219],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_piece_arpeggio (starts)"],"object":"0x19d3a","height":[-1395,1605],"vertices":[[-3204,-361],[-1052,-2154],[1680,-1949],[1994,-1544],[2156,1175],[-143,2932],[-1433,1904]]}},
+    {"type":"Job Step Trigger","name":"t2_steal_tuxedo_piece_rajan","position":[46,0,-3718],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_piece_rajan (starts)"],"object":"0x19d3e","height":[-1500,1500],"vertices":[[-2513,-1270],[-383,-1888],[466,-1888],[2544,-1225],[2356,747],[1102,2435],[-1194,2435],[-2376,656]]}},
+    {"type":"Event Trigger","name":"vb_rajan_bentley_dialog","position":[46,0,-3718],"parameters":{"event":"on entering","refersTo":[],"script":"STEAL_TUXEDO_MISSION|vb_rajan_bentley_dialog","height":[-1500,1500],"vertices":[[-2513,-1270],[-383,-1888],[466,-1888],[2544,-1225],[2356,747],[1102,2435],[-1194,2435],[-2376,656]]}},
+    {"type":"Interaction Point","name":"hb_door_return_5","position":[10052,830,49],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_door_return_4","position":[4404,4454,-232],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_door_return_3","position":[-3930,4563,-230],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_door_return_2","position":[-9737,1265,48],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_door_return_1","position":[23,-5514,218],"parameters":{}}
+  ]
+}

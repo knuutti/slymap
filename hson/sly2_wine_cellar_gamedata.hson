@@ -1,0 +1,18 @@
+{
+  "objects": [
+    {"type":"Job Step Trigger","name":"t1_recon_checkpoint1","position":[9398,182,-4308],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_checkpoint1 (starts)"],"object":"0x20ddb","height":[-389,754],"vertices":[[-421,464],[-41,-624],[421,-463],[41,625]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_vent2","position":[-40,287,-868],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_vent2 (starts)"],"object":"0x20de3","height":[-33,608],"vertices":[[-775,-213],[774,-213],[774,214],[-775,214]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_swarmer_battle","position":[27,303,2460],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_swarmer_battle (starts)"],"object":"0x20de5","height":[42,564],"vertices":[[-661,-174],[661,-174],[661,174],[-661,174]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_juggle_2","position":[4224,279,3240],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_juggle_2 (starts)"],"object":"0x20de7","height":[2,556],"vertices":[[-450,-851],[451,-851],[451,851],[-450,851]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_juggle_1","position":[6740,278,2246],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_juggle_1 (starts)"],"object":"0x20de9","height":[-293,850],"vertices":[[-960,-70],[-483,-833],[960,70],[483,833]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_checkpoint2","position":[7359,149,1398],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_checkpoint2 (starts)"],"object":"0x20deb","height":[-422,721],"vertices":[[-856,-227],[-605,-647],[856,228],[605,648]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_crawlvent","position":[7677,-11,301],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_crawlvent (starts)"],"object":"0x20ded","height":[-216,194],"vertices":[[-719,20],[482,-694],[742,291],[-506,382]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_smartguard","position":[4784,-98,-4789],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_smartguard (starts)"],"object":"0x20def","height":[-669,474],"vertices":[[-850,-247],[-594,-657],[849,247],[593,656]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_teach_crawltable","position":[8647,18,-4722],"parameters":{"jobName":"Breaking and Entering","step":["t1_recon_teach_crawltable (starts)"],"object":"0x20df1","height":[-553,590],"vertices":[[-508,726],[45,-884],[507,-726],[-45,885]]}},
+    {"type":"Cutscene Trigger","name":"t1_recon_lift","position":[12764,410,-5714],"parameters":{"jobName":"Breaking and Entering","triggeredBy":["Sly"],"step":["t1_recon_lift (starts)"],"plays":["seq_recon_lift"],"object":"0x1de47","height":[-90,910],"vertices":[[-3535,38],[-38,-3536],[3536,-39],[39,3535]]}},
+    {"type":"Event Trigger","name":"vb_crawl_brief3","position":[4852,-366,-3783],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief3","height":[-509,-222],"vertices":[[-248,58],[-198,-161],[248,-58],[198,160]]}},
+    {"type":"Event Trigger","name":"vb_crawl_brief2","position":[6621,-366,-5498],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief2","height":[-509,-222],"vertices":[[-189,192],[-89,-255],[189,-192],[89,254]]}},
+    {"type":"Event Trigger","name":"vb_crawl_brief1","position":[7837,-347,-4758],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief1","height":[-490,-203],"vertices":[[-189,192],[-89,-254],[189,-192],[89,255]]}},
+    {"type":"Interaction Point","name":"hb_door_transition_1","position":[14843,-6876,566],"parameters":{}}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+"type": "Locations",
+"game": "sly4",
+"objects": [
+{"type": "Event Trigger", "name": "Track Laser Valid", "position": [0.0, 2.0, 42.0], "parameters": {"trigger": "Trigger_TrackLaser_Valid", "note": "Not named in any job or level script, maybe a leftover", "height": [-0.0, 4.0], "vertices": [[-62.5, -50.0], [62.5, -50.0], [62.5, 50.0], [-62.5, 50.0]]}},
+{"type": "Water / Cliff Area", "name": "Cliff 01", "position": [0.0, -2.95, -6.0], "parameters": {"trigger": "TriggerCliff_01", "height": [-3.95, -1.95], "vertices": [[-87.51, -25.0], [87.51, -25.0], [87.51, 25.0], [-87.51, 25.0]]}},
+{"type": "Event Trigger", "name": "Wind1 GO", "position": [0.0, -22.0, 64.93], "parameters": {"trigger": "TriggerWind1_GO", "height": [-34.0, -10.0], "vertices": [[-2.0, -2.0], [2.0, -2.0], [2.0, 2.0], [-2.0, 2.0]]}},
+{"type": "Entrance", "name": "Shake Right", "position": [-38.0, 52.0, 0.0], "parameters": {"spawn": "Spawn_Player_Shake_Right"}},
+{"type": "Entrance", "name": "Default", "position": [0.0, 50.0, 16.0], "parameters": {"spawn": "Spawn_Player_Default", "checkpointFor": "Operation: Mousetrap", "goals": ["IGC Lose Cane", "IGC Mega Knight Defeated", "Fight"]}},
+{"type": "Entrance", "name": "Sly2", "position": [0.0, 53.5, 0.0], "parameters": {"spawn": "Spawn_Player_Sly2"}},
+{"type": "Entrance", "name": "Sly3", "position": [-9.07, 72.03, 0.0], "parameters": {"spawn": "Spawn_Player_Sly3"}},
+{"type": "Entrance", "name": "Sly4", "position": [0.0, 68.0, 0.0], "parameters": {"spawn": "Spawn_Player_Sly4", "checkpointFor": "Operation: Mousetrap", "goals": ["BOSS: Mega Knight Phase2"]}},
+{"type": "Entrance", "name": "Shake Left", "position": [38.0, 52.0, 0.0], "parameters": {"spawn": "Spawn_Player_Shake_Left"}},
+{"type": "Entrance", "name": "Murray", "position": [2.9, 82.64, 0.0], "parameters": {"spawn": "Spawn_Player_Murray"}},
+{"type": "Entrance", "name": "Arm Left", "position": [30.0, 50.0, 0.0], "parameters": {"spawn": "Spawn_Player_Arm_Left"}},
+{"type": "Entrance", "name": "Arm Right", "position": [-30.0, 50.0, 0.0], "parameters": {"spawn": "Spawn_Player_Arm_Right"}},
+{"type": "Entrance", "name": "Shake Center", "position": [0.0, 66.0, 0.0], "parameters": {"spawn": "Spawn_Player_Shake_Center"}},
+{"type": "Entrance", "name": "Carmelita", "position": [-1.04, 82.64, 0.0], "parameters": {"spawn": "Spawn_Player_Carmelita"}},
+{"type": "Entrance", "name": "Penelope", "position": [0.0, 39.5, 0.0], "parameters": {"spawn": "Spawn_Player_Penelope"}},
+{"type": "Entrance", "name": "Sly", "position": [-20.0, 60.0, 0.0], "parameters": {"spawn": "Spawn_Player_Sly", "checkpointFor": "Operation: Mousetrap", "goals": ["BOSS: Mega Knight Phase1"]}},
+{"type": "Entrance", "name": "Bentley", "position": [0.0, 67.5, 0.0], "parameters": {"spawn": "Spawn_Player_Bentley", "checkpointFor": "Operation: Mousetrap", "goals": ["BOSS: Penelope", "Job Complete"]}},
+{"type": "Entrance", "name": "Galleth", "position": [0.65, 83.25, 0.0], "parameters": {"spawn": "Spawn_Player_Galleth"}},
+{"type": "Guard Spot", "name": "Bentley Mech", "position": [0.0, 5.0, 0.0], "parameters": {"guard": "None", "spawner": "SAISpawner_BentleyMech", "spawnedBy": "script"}},
+{"type": "Guard Spot", "name": "Penelope Mech", "position": [0.0, 5.0, 0.0], "parameters": {"guard": "None", "spawner": "SAISpawner_PenelopeMech", "spawnedBy": "script"}}
+]}

@@ -1,0 +1,7 @@
+{
+  "objects": [
+    {"type":"Dialogue Trigger","name":"t7_laser_burn_pa","position":[11,1948,19712],"parameters":{"jobName":"Laser Redirection","triggeredBy":["Sly"],"step":["t7_laser_burn_pa (starts)"],"plays":["seq_laser_burn_pa"],"object":"0x82db","height":[1548,2348],"vertices":[[-750,-350],[750,-350],[750,350],[-750,350]]}},
+    {"type":"Cutscene Trigger","name":"vb_exit_to_ext_roof","position":[-1396,1921,21652],"parameters":{"triggeredBy":["the player"],"plays":["0x92e6"],"object":"0x92ea","height":[1541,2301],"vertices":[[-137,-109],[136,-109],[136,110],[-137,110]]}},
+    {"type":"Interaction Point","name":"t7_laser_turn_on","position":[674,22631,1237],"parameters":{"jobName":"Laser Redirection","completesOrStarts":["t7_laser_turn_on"],"startsCutscene":["seq_laser_turn_on"]}}
+  ]
+}

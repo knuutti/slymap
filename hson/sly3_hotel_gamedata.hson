@@ -1,0 +1,22 @@
+{
+  "objects": [
+    {"type":"Objective Marker","name":"frame a steal item","position":[904,2590,757],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_steal_item","object":"mission_interior_waypoint","id":"0x16f23"}},
+    {"type":"Objective Marker","name":"frame b distract","position":[-350,17,147],"parameters":{"jobName":"Frame Team Belgium","startsWithStep":"t3_frame_b_distract","object":"mission_interior_waypoint","id":"0x16f17"}},
+    {"type":"Cutscene Trigger","name":"t3_muggshot_hotel_dialog_tree","position":[-1344,-22,2058],"parameters":{"jobName":"Beauty and the Beast","step":["t3_muggshot_hotel_dialog_tree (starts)"],"plays":["0xcb7"],"object":"0x16f50","height":[-444,401],"vertices":[[-560,-369],[443,-552],[515,380],[-397,543]]}},
+    {"type":"Dialogue Trigger","name":"0x16f22","position":[-1756,710,2838],"parameters":{"plays":["0xc17"],"object":"0x16f22","height":[382,1039],"vertices":[[-448,-126],[126,-447],[447,127],[-127,448]]}},
+    {"type":"Cutscene Trigger","name":"t3_frame_a_hotel_to_sewer","position":[-4082,465,2695],"parameters":{"jobName":"Frame Team Iceland","step":["t3_frame_a_traverse_hotel_to_sewer (completes)"],"plays":["0xc1d"],"object":"0x16f24","height":[340,590],"vertices":[[-159,-14],[48,-153],[158,14],[-49,154]]}},
+    {"type":"Cutscene Trigger","name":"0x16efe","position":[1710,198,1558],"parameters":{"plays":["0xbc9"],"object":"0x16efe","height":[-2,398],"vertices":[[-268,91],[-90,-268],[268,-90],[91,268]]}},
+    {"type":"Entrance","name":"entrance_muggshot_hotel_dialog_tree","position":[8,-3664,-228],"parameters":{"jobName":"Beauty and the Beast"}},
+    {"type":"Entrance","name":"entrance_frame_a_hotel_from_sewer","position":[-3859,2006,547],"parameters":{"jobName":"Frame Team Iceland"}},
+    {"type":"Interaction Point","name":"t3_frame_b_distract","position":[-350,17,25],"parameters":{"jobName":"Frame Team Belgium","completesOrStarts":["t3_frame_b_distract"],"startsCutscene":["0xbf1"]}},
+    {"type":"Entrance","name":"entrance_frame_b_grab_hanky","position":[396,1685,-3],"parameters":{"jobName":"Frame Team Belgium"}},
+    {"type":"Entrance","name":"entrance_frame_b_distract","position":[31,-5760,-595],"parameters":{"jobName":"Frame Team Belgium"}},
+    {"type":"Entrance","name":"entrance_roster","position":[2282,-127,566],"parameters":{"jobName":"Hidden Flight Roster"}},
+    {"type":"Interaction Point","name":"hb_door_hotel_to_safehouse","position":[2876,1232,612],"parameters":{}},
+    {"type":"Entrance","name":"entrance_from_ext","position":[-2,-5738,-630],"parameters":{}},
+    {"type":"Interaction Point","name":"hb_door_hotel_to_ext","position":[-3,-5934,-459],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-21,-2149,314],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-3916,1773,618],"parameters":{}},
+    {"type":"NPC Route: Black Baron","name":"Black Baron route","position":[28,187,-2147],"parameters":{"jobName":"Hidden Flight Roster","step":"t3_roster_talk_to_dimitri","actor":"npc_baron_roster","script":"0xbc7","length":1663,"height":[-225,187],"points":[[0,0],[12,28],[14,39],[14,77],[4,105],[-10,118],[-32,128],[-46,130],[-62,130],[-80,127],[-98,118],[-114,104],[-127,84],[-133,68],[-137,51],[-142,25],[-143,-3],[-141,-52],[-133,-100],[-121,-147],[-105,-195],[-98,-215],[-92,-239],[-85,-272],[-79,-311],[-73,-352],[-66,-399],[-59,-446],[-52,-492],[-45,-538],[-39,-584],[-34,-629],[-29,-675],[-26,-722],[-23,-770],[-21,-819],[-20,-871],[-20,-904],[-20,-941],[-20,-987],[-20,-1044],[-20,-1116],[-20,-1208]]}}
+  ]
+}

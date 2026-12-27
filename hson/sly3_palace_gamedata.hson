@@ -1,0 +1,18 @@
+{
+  "objects": [
+    {"type":"Job Object","name":"Hack station","position":[-2373,1661,-3],"parameters":{"jobName":"Laptop Retrieval","startsWithStep":"t4_stealing_thiefnet_hack_pedestal","object":"hack_station","id":"0x10be2"}},
+    {"type":"Dialogue Trigger","name":"0x10bf5","position":[17,25450,-12],"parameters":{"jobName":"Laptop Retrieval","plays":["0xe1e"],"object":"0x10bf5","note":"Interior kept high above the map; the spot shown is not where the entrance is","height":[24950,25950],"vertices":[[-1877,-1945],[1818,-1945],[1825,1942],[-1766,1947]]}},
+    {"type":"Cutscene Trigger","name":"t4_get_job_talk_to_prince_2_dt","position":[1161,43,-29],"parameters":{"jobName":"Get a Job","step":["t4_get_job_talk_to_prince_2_dt_intro (completes)"],"plays":["0xdc6"],"object":"0x110d5","height":[-207,293],"vertices":[[-425,0],[-301,-301],[0,-425],[300,-301],[425,0],[300,300],[0,425],[-301,300]]}},
+    {"type":"Cutscene Trigger","name":"t4_get_job_talk_to_prince_1_dt","position":[410,218,1540],"parameters":{"jobName":"Get a Job","step":["t4_get_job_talk_to_prince_1_intro (completes)"],"plays":["0xd97"],"object":"0x110c0","height":[-32,468],"vertices":[[-425,0],[-300,-301],[0,-425],[301,-301],[425,0],[301,300],[0,425],[-300,300]]}},
+    {"type":"Dialogue Trigger","name":"t4_get_job_take_picture_of_prince_1","position":[1021,649,0],"parameters":{"jobName":"Get a Job","triggeredBy":["Sly"],"step":["t4_get_job_take_picture_of_prince_1_intro (starts)"],"plays":["0xdbc"],"object":"0x110d2","height":[-1332,2630],"vertices":[[-2878,-2366],[2878,-2366],[2878,2366],[-2878,2366]]}},
+    {"type":"Entrance","name":"entrance_hack_board","position":[0,-7571,25000],"parameters":{}},
+    {"type":"Entrance","name":"entrance_stealing_thiefnet_hall_intro","position":[-2298,0,0],"parameters":{"jobName":"Laptop Retrieval"}},
+    {"type":"Entrance","name":"entrance_get_job_from_ext","position":[-5825,-10,-181],"parameters":{"jobName":"Get a Job"}},
+    {"type":"Entrance","name":"entrance_heist_stabilize_intro","position":[-5827,-10,-202],"parameters":{"jobName":"OP: Wedding Crasher"}},
+    {"type":"NPC Route: Others","name":"NPC walks","position":[-4063,-208,-2],"parameters":{"jobName":"OP: Wedding Crasher","step":"t4_heist_steal_bride","script":"0xeda","length":2006,"height":[-208,-3],"points":[[0,0],[1996,0]]}},
+    {"type":"NPC Route: Others","name":"NPC walks","position":[455,-12,-1022],"parameters":{"jobName":"OP: Wedding Crasher","step":"t4_heist_steal_bride","script":"0xedc","length":663,"height":[-12,63],"points":[[0,0],[-14,-659]]}},
+    {"type":"NPC Route: Others","name":"NPC walks","position":[2061,-99,747],"parameters":{"jobName":"OP: Wedding Crasher","step":"t4_heist_steal_bride","script":"0xedd","length":425,"height":[-99,-99],"points":[[0,0],[-425,14]]}},
+    {"type":"NPC Route: Others","name":"NPC walks","position":[1636,-99,761],"parameters":{"jobName":"OP: Wedding Crasher","step":"t4_heist_steal_bride","script":"0xedd","length":364,"height":[-101,-99],"points":[[0,0],[-325,-164]]}},
+    {"type":"Crew Walk (scripted)","name":"Bentley walks","position":[-5624,-194,-9],"parameters":{"jobName":"Get a Job","step":"t4_get_job_talk_to_prince_1_intro","length":968,"height":[-194,-194],"points":[[0,0],[53,11],[105,25],[157,43],[211,69],[262,100],[309,135],[355,176],[396,217],[436,255],[479,290],[516,314],[562,334],[621,348],[698,352],[730,350],[780,344],[862,332]]}}
+  ]
+}

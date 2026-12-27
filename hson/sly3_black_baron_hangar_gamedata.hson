@@ -1,0 +1,6 @@
+{
+  "objects": [
+    {"type":"Entrance","name":"entrance_roster_from_ext","position":[6,346,36],"parameters":{"jobName":"Hidden Flight Roster"}},
+    {"type":"Entrance","name":"entrance_hangar_b_from_ext","position":[6,857,33],"parameters":{}}
+  ]
+}

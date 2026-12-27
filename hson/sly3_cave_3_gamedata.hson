@@ -1,0 +1,19 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"vb_bridge_boss_outside","position":[-766,132,-8669],"parameters":{"jobName":"Spelunking","plays":["seq_bridge_cave_miniboss"],"object":"0x1ce61","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[-687,952],"vertices":[[-3552,-968],[1570,-3330],[3552,967],[-1570,3330]]}},
+    {"type":"Cutscene Trigger","name":"t2_bridge_cave_miniboss_intro","position":[-1652,277,-8106],"parameters":{"jobName":"Spelunking","step":["t2_bridge_cave_miniboss_intro (starts)"],"plays":["0xa51"],"object":"0x1cf77","height":[15,539],"vertices":[[-441,-313],[32,-539],[440,313],[-33,540]]}},
+    {"type":"Job Step Trigger","name":"t2_bridge_cave_pound_2_intro","position":[-1935,161,-6738],"parameters":{"jobName":"Spelunking","step":["t2_bridge_cave_pound_2_intro (starts)"],"plays":["0xa4d"],"object":"0x1cfa2","height":[-597,920],"vertices":[[-625,326],[-89,-698],[624,-325],[89,699]]}},
+    {"type":"Cutscene Trigger","name":"t2_bridge_cave_pound_1_intro","position":[5166,85,-1195],"parameters":{"jobName":"Spelunking","step":["t2_bridge_cave_pound_1_intro (starts)"],"plays":["0xa49"],"object":"0x1cfb2","height":[-673,844],"vertices":[[-576,56],[303,-518],[575,-56],[-304,518]]}},
+    {"type":"Cutscene Trigger","name":"0x1cfc2","position":[-11313,-916,-510],"parameters":{"plays":["0xa47"],"object":"0x1cfc2","height":[-1157,-674],"vertices":[[-345,-29],[98,-332],[346,30],[-98,333]]}},
+    {"type":"Interaction Point","name":"t2_bridge_cave_leave","position":[22,-10301,-248],"parameters":{"jobName":"Spelunking","completesOrStarts":["t2_bridge_cave_leave"]}},
+    {"type":"Entrance","name":"entrance_bridge_cave_miniboss_intro","position":[-2141,-7799,53],"parameters":{"jobName":"Spelunking"}},
+    {"type":"Entrance","name":"entrance_bridge_cave_pound_2_intro","position":[-1919,-6587,-571],"parameters":{"jobName":"Spelunking"}},
+    {"type":"Entrance","name":"entrance_bridge_cave_pound_1_intro","position":[5285,-1117,-636],"parameters":{"jobName":"Spelunking"}},
+    {"type":"Entrance","name":"entrance_bridge_cave_interior_intro","position":[-11360,-448,-1106],"parameters":{"jobName":"Spelunking"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-1975,-7989,136],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[2576,-6258,-861],"parameters":{}},
+    {"type":"NPC Route: Others","name":"NPC jumps","position":[-471,-429,-8625],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":695,"height":[-429,14],"points":[[0,0],[-477,245]]}},
+    {"type":"NPC Route: Others","name":"NPC walks","position":[-948,14,-8380],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":1341,"height":[14,72],"points":[[0,0],[-1196,602]]}},
+    {"type":"NPC Route: Others","name":"NPC jumps","position":[-2144,72,-7778],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":862,"height":[-695,72],"points":[[0,0],[-326,223]]}}
+  ]
+}

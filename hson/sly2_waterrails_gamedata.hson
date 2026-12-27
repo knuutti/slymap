@@ -1,0 +1,6 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"0xe9d5","position":[-25128,397,-9387],"parameters":{"triggeredBy":["Sly"],"plays":["0xaac"],"object":"0xe9d5","height":[-177,972],"vertices":[[-789,-407],[788,-407],[788,407],[-789,407]]}},
+    {"type":"Level Exit","name":"exit_to_ext","position":[-25227,1200,28],"parameters":{}}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "objects": [
+    {"type":"Job Object","name":"Hack station","position":[1371,-1475,646],"parameters":{"jobName":"Grapple-Cam Break-in","startsWithStep":"t4_webcam_hack_pedestal","object":"hack_station","id":"0x10be2"}},
+    {"type":"Objective Marker","name":"webcam lower lasers","position":[1196,727,938],"parameters":{"jobName":"Grapple-Cam Break-in","startsWithStep":"t4_webcam_lower_lasers","object":"mission_interior_waypoint","id":"0x10bdb"}},
+    {"type":"Objective Marker","name":"webcam open door","position":[1289,-3,514],"parameters":{"jobName":"Grapple-Cam Break-in","startsWithStep":"t4_webcam_open_door","object":"mission_interior_waypoint","id":"0x10bd6"}},
+    {"type":"Event Trigger","name":"vb_webcam_on_plate_upper","position":[1196,938,727],"parameters":{"jobName":"Grapple-Cam Break-in","plays":["0xe09"],"object":"0x10bdc","height":[642,1234],"vertices":[[-232,-334],[231,-334],[231,334],[-232,334]]}},
+    {"type":"Event Trigger","name":"vb_webcam_on_plate_lower","position":[1314,303,0],"parameters":{"jobName":"Grapple-Cam Break-in","plays":["0xe04"],"object":"0x110f0","height":[-21,627],"vertices":[[-218,-265],[217,-265],[217,266],[-218,266]]}},
+    {"type":"Entrance","name":"entrance_hack_board","position":[13,-7801,25000],"parameters":{}},
+    {"type":"Event Trigger","name":"vb_webcam_move_to_plate_upper","position":[930,936,1196],"parameters":{"jobName":"Grapple-Cam Break-in","refersTo":["gs_webcam_move_to_plate_upper"],"height":[599,1274],"vertices":[[-530,804],[-445,14],[-29,-776],[559,-776],[447,736]]}},
+    {"type":"Event Trigger","name":"vb_webcam_found_guard","position":[-867,941,-1306],"parameters":{"jobName":"Grapple-Cam Break-in","refersTo":["npc_tiger_guard_webcam_upper"],"height":[642,1240],"vertices":[[-1731,-677],[2223,-677],[2223,198],[-984,578],[-1731,578]]}},
+    {"type":"Event Trigger","name":"vb_webcam_move_to_plate_lower","position":[1505,340,2],"parameters":{"jobName":"Grapple-Cam Break-in","refersTo":["gs_webcam_move_to_plate_lower"],"height":[12,669],"vertices":[[-443,-364],[174,-240],[270,-2],[270,11],[174,240],[-443,352]]}},
+    {"type":"Entrance","name":"entrance_webcam_enter_hall","position":[-2934,0,-46],"parameters":{"jobName":"Grapple-Cam Break-in"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-3264,0,-53],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[1131,1477,709],"parameters":{}}
+  ]
+}

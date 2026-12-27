@@ -1,0 +1,22 @@
+{
+  "objects": [
+    {"type":"Job Object","name":"Padlock","position":[-412,7400,195],"parameters":{"jobName":"Police HQ","startsWithStep":"t1_recon_open_cell","object":"keyhole_padlock_recon_cell","id":"0x217fe"}},
+    {"type":"Objective Marker","name":"recon get to cell","position":[-188,7145,296],"parameters":{"jobName":"Police HQ","startsWithStep":"t1_recon_get_to_cell","object":"mission_interior_waypoint","id":"0x2180c"}},
+    {"type":"Objective Marker","name":"recon go to key","position":[-563,3155,464],"parameters":{"jobName":"Police HQ","startsWithStep":"t1_recon_go_to_key","object":"mission_interior_waypoint","id":"0x2180f"}},
+    {"type":"Dialogue Trigger","name":"seq_recon_carmelita_talk","position":[-1070,558,4811],"parameters":{"jobName":"Police HQ","triggeredBy":["Sly"],"plays":["seq_recon_carmelita_talk"],"object":"0x217e7","height":[-230,1347],"vertices":[[-2680,-920],[-952,-1985],[1178,-2020],[2678,-920],[2457,1521],[-1,2352],[-2680,1969]]}},
+    {"type":"Job Step Trigger","name":"t1_recon_get_to_cell","position":[-189,263,7286],"parameters":{"jobName":"Police HQ","triggeredBy":["Sly"],"step":["t1_recon_get_to_cell (starts)"],"plays":["0x85e"],"object":"0x21802","height":[6,521],"vertices":[[-410,-141],[256,-350],[411,141],[-256,351]]}},
+    {"type":"Interaction Point","name":"t1_recon_open_cell_intro","position":[-383,7395,254],"parameters":{"jobName":"Police HQ","completesOrStarts":["t1_recon_open_cell_intro"],"startsCutscene":["0x861"]}},
+    {"type":"Event Trigger","name":"vb_recon_light_danger","position":[-1070,558,4811],"parameters":{"jobName":"Police HQ","usedBy":["v_macro|seq_recon_lights_flicker"],"height":[-230,1347],"vertices":[[-2680,-920],[-952,-1985],[1178,-2020],[2678,-920],[2457,1521],[-1,2352],[-2680,1969]]}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-166,7280,45],"parameters":{}},
+    {"type":"Entrance","name":"entrance_recon_cell","position":[-213,7404,50],"parameters":{"jobName":"Police HQ"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-861,3612,49],"parameters":{}},
+    {"type":"Entrance","name":"entrance_recon_key","position":[-756,3401,51],"parameters":{"jobName":"Police HQ"}},
+    {"type":"Interaction Point","name":"t1_recon_go_to_key","position":[-563,3155,149],"parameters":{"jobName":"Police HQ","completesOrStarts":["t1_recon_go_to_key"],"startsCutscene":["0x85b"]}},
+    {"type":"Event Trigger","name":"vol_discover","position":[896,418,4996],"parameters":{"usedBy":["v_macro|seq_recon_check_lights"],"height":[-52,889],"vertices":[[-666,0],[-463,-374],[16,-548],[451,-374],[654,0],[451,374],[16,548],[-463,374]]}},
+    {"type":"Event Trigger","name":"vol_projector","position":[-2805,398,4996],"parameters":{"usedBy":["v_macro|seq_recon_check_lights"],"height":[-127,923],"vertices":[[-774,-884],[-641,-884],[1416,-2],[1416,-1],[-641,885],[-774,885]]}},
+    {"type":"Entrance","name":"entrance_recon_vent","position":[-59,7599,58],"parameters":{"jobName":"Police HQ"}},
+    {"type":"NPC Route: Carmelita","name":"Carmelita route","position":[-1991,54,4546],"parameters":{"jobName":"Police HQ","step":"t1_recon_escape","actor":"carmelita","script":"0x867","length":1732,"height":[54,54],"points":[[0,0],[35,24],[72,57],[111,99],[151,146],[191,197],[232,250],[271,303],[310,353],[346,398],[403,462],[455,508],[503,540],[548,558],[593,566],[639,564],[682,556],[728,545],[777,531],[832,518],[891,507],[939,501],[990,498],[1043,498],[1099,501],[1156,509],[1215,521],[1259,533],[1304,549],[1350,572],[1397,603],[1445,644]]}},
+    {"type":"NPC Route: Carmelita","name":"Carmelita walks","position":[-118,52,5730],"parameters":{"jobName":"Police HQ","step":"t1_recon_escape","actor":"carmelita","script":"0x869","length":1495,"height":[52,52],"points":[[0,0],[1307,-727]]}},
+    {"type":"NPC Route: Carmelita","name":"Carmelita walks","position":[1189,52,5003],"parameters":{"jobName":"Police HQ","step":"t1_recon_escape","actor":"carmelita","script":"0x869","length":334,"height":[48,52],"points":[[0,0],[334,-3]]}}
+  ]
+}

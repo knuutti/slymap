@@ -1,0 +1,11 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"vb_cave_to_ext","position":[-9786,-1675,454],"parameters":{"jobName":"Dark Caves","plays":["0xb26"],"object":"0x1d599","height":[-2075,-1275],"vertices":[[-400,-400],[400,-400],[400,400],[-400,400]]}},
+    {"type":"Entrance","name":"entrance_cave_start","position":[-8911,377,-1934],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Entrance","name":"entrance_cave_run","position":[85,-4945,-683],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Entrance","name":"entrance_cave_lock","position":[-250,-5009,-684],"parameters":{"jobName":"Dark Caves"}},
+    {"type":"Level Exit","name":"Exit or warp","position":[8,-4974,-598],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[2778,2161,-666],"parameters":{}},
+    {"type":"Level Exit","name":"Exit or warp","position":[-8826,342,-1854],"parameters":{}}
+  ]
+}

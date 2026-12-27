@@ -1,0 +1,8 @@
+{
+  "objects": [
+    {"type":"Cutscene Trigger","name":"t6_train_blue_complete","position":[-5,328,21388],"parameters":{"jobName":"Theft on the Rails","step":["t6_train_blue_interior (completes)","t6_train_blue_complete (starts)"],"plays":["seq_train_blue_complete"],"object":"0xc0a1","height":[-29,685],"vertices":[[-475,-432],[475,-432],[475,432],[-475,432]]}},
+    {"type":"Event Trigger","name":"vb_train_blue_dt_2","position":[-16,370,8829],"parameters":{"event":"on entering","refersTo":[],"script":"TRAIN_BLUE_MISSION|vb_train_blue_dt_2","height":[13,727],"vertices":[[-675,-432],[674,-432],[674,432],[-675,432]]}},
+    {"type":"Event Trigger","name":"vb_train_blue_dt_1","position":[-106,1088,1091],"parameters":{"event":"on entering","refersTo":[],"script":"TRAIN_BLUE_MISSION|vb_train_blue_dt_1","height":[731,1445],"vertices":[[-675,-432],[674,-432],[674,432],[-675,432]]}},
+    {"type":"Event Trigger","name":"vb_add_guards","position":[9,86,18234],"parameters":{"event":"on entering","refersTo":["npc_moose_guard12","npc_moose_guard13","npc_moose_guard14"],"script":"NPC_GROUP|synchronized_guards|vb_add_guards","height":[-1914,2086],"vertices":[[-2000,-8000],[2000,-8000],[2000,8000],[-2000,8000]]}}
+  ]
+}

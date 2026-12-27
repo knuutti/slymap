@@ -3,6 +3,7 @@
     {"type":"Objective Marker","name":"ghost free them all","position":[2824,-6268,-890],"parameters":{"jobName":"Ghost Capture","startsWithStep":"t5_ghost_free_them_all","object":"mission_interior_waypoint","id":"0xe966"}},
     {"type":"Cutscene Trigger","name":"0x85d4","position":[2602,-224,-11639],"parameters":{"triggeredBy":["the player"],"plays":["0x85d2"],"object":"0x85d4","height":[-411,-37],"vertices":[[-234,-187],[234,-187],[234,187],[-234,187]]}},
     {"type":"Job Step Trigger","name":"vb_dialog_release_ghosts","position":[4490,-1059,-6291],"parameters":{"jobName":"Ghost Capture","step":["t5_ghost_free_them_all (starts)"],"object":"0xe967","height":[-1387,-731],"vertices":[[-204,-242],[205,-242],[205,242],[-204,242]]}},
-    {"type":"Level Exit","name":"exit_to_ext","position":[1522,-11639,-224],"parameters":{}}
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[1522,-224,-11639],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":62643,"how":"touch the box","object":"0x85cf","link":"prague2","height":[-411,-37],"vertices":[[-175,-187],[174,-187],[174,187],[-175,187]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[2602,-224,-11639],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":62643,"how":"enter the area","object":"0x85d4","link":"prague2","triggeredBy":["the player"],"height":[-411,-37],"vertices":[[-234,-187],[234,-187],[234,187],[-234,187]]}}
   ]
 }

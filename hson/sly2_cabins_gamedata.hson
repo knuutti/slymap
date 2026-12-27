@@ -3,6 +3,12 @@
     {"type":"Objective Marker","name":"recon get blueprint 3","position":[8409,9174,729],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_3","object":"mission_interior_waypoint","id":"0xc057"}},
     {"type":"Objective Marker","name":"recon get blueprint 2","position":[8396,-5614,721],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_2","object":"mission_interior_waypoint","id":"0xc050"}},
     {"type":"Objective Marker","name":"recon get blueprint 1","position":[-8855,-5635,724],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_1","object":"mission_interior_waypoint","id":"0xc04c"}},
-    {"type":"Vault","name":"Vault","position":[9034,-5634,2],"parameters":{"object":"vault","id":"0x4746"}}
+    {"type":"Vault","name":"Vault","position":[9034,-5634,2],"parameters":{"object":"vault","id":"0x4746"}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[0,0,0],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49245,"how":"touch the box","object":"0xcbfa","link":"canada1","height":[-100,100],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[0,0,0],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49238,"how":"touch the box","object":"0xcc05","link":"canada1","height":[-100,100],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[0,0,0],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49231,"how":"touch the box","object":"0xcc10","link":"canada1","height":[-100,100],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[8429,5901,149],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49245,"how":"press the button (door or job spot)","object":"0xcc02","link":"canada1"}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[8433,-8873,138],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49238,"how":"press the button (door or job spot)","object":"0xcc0d","link":"canada1"}},
+    {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[-8795,-8875,139],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49231,"how":"press the button (door or job spot)","object":"0xcc18","link":"canada1"}}
   ]
 }

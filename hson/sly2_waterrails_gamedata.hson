@@ -1,6 +1,7 @@
 {
   "objects": [
     {"type":"Cutscene Trigger","name":"0xe9d5","position":[-25128,397,-9387],"parameters":{"triggeredBy":["Sly"],"plays":["0xaac"],"object":"0xe9d5","height":[-177,972],"vertices":[[-789,-407],[788,-407],[788,407],[-789,407]]}},
-    {"type":"Level Exit","name":"exit_to_ext","position":[-25227,1200,28],"parameters":{}}
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[-25227,28,1200],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":66244,"how":"touch the box","object":"0x85cf","link":"prague2","height":[-72,128],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[-25128,397,-9387],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":66244,"how":"enter the area","object":"0xe9d5","link":"prague2","triggeredBy":["Sly"],"height":[-177,972],"vertices":[[-789,-407],[788,-407],[788,407],[-789,407]]}}
   ]
 }

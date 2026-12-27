@@ -27,8 +27,8 @@
     {"type":"Entrance","name":"entrance_dive_collect","position":[16593,4953,934],"parameters":{"jobName":"Deep Sea Danger"}},
     {"type":"Entrance","name":"entrance_dive","position":[29025,-201,3342],"parameters":{"jobName":"Deep Sea Danger"}},
     {"type":"Event Trigger","name":"vb_fail_mission","position":[22144,-8319,20931],"parameters":{"height":[-21093,4456],"vertices":[[-35061,-6315],[-15949,-13524],[15663,-12003],[34973,-6977],[18705,19344],[-18329,19476]]}},
-    {"type":"Level Exit","name":"Exit or warp","position":[29176,-106,3357],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-1598,15587,-125],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-26437,-542,-125],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[29176,-106,3357],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-1598,15587,-125],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-26437,-542,-125],"parameters":{}}
   ]
 }

@@ -5,7 +5,8 @@
     {"type":"Job Object","name":"Mojo trap control","position":[2576,-6273,-1261],"parameters":{"jobName":"Mojo Trap Action","object":"p_ewok_controller","id":"0xe598"}},
     {"type":"Job Object","name":"Mojo trap control","position":[3133,-7318,-1387],"parameters":{"jobName":"Mojo Trap Action","object":"p_ewok_controller","id":"0xe59a"}},
     {"type":"Cutscene Trigger","name":"vb_guard_completion_test","position":[3031,-1046,-6278],"parameters":{"plays":["seq_ewoktomb_complete"],"object":"0xe5ca","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[-1375,-717],"vertices":[[-1606,-327],[-662,-1166],[303,-1167],[1962,-412],[1965,402],[306,1171],[-662,1174],[-1606,326]]}},
-    {"type":"Job Step Trigger","name":"vb_start","position":[3025,-1261,-6273],"parameters":{"jobName":"Mojo Trap Action","event":"on entering","refersTo":["m5_ewok_trap"],"script":"EWOK_TRAP_MISSION|vb_start","height":[-2735,213],"vertices":[[-1474,-1474],[1474,-1474],[1474,1474],[-1474,1474]]}},
-    {"type":"Level Exit","name":"exit_to_ext","position":[6335,-6264,-1346],"parameters":{}}
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[6335,-1346,-6264],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":59818,"how":"touch the box","object":"0x85cf","link":"prague2","height":[-1446,-1246],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[3031,-1046,-6278],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":59818,"how":"enter the area","object":"0xe5ca","link":"prague2","height":[-1375,-717],"vertices":[[-1606,-327],[-662,-1166],[303,-1167],[1962,-412],[1965,402],[306,1171],[-662,1174],[-1606,326]]}},
+    {"type":"Job Step Trigger","name":"vb_start","position":[3025,-1261,-6273],"parameters":{"jobName":"Mojo Trap Action","event":"on entering","refersTo":["m5_ewok_trap"],"script":"EWOK_TRAP_MISSION|vb_start","height":[-2735,213],"vertices":[[-1474,-1474],[1474,-1474],[1474,1474],[-1474,1474]]}}
   ]
 }

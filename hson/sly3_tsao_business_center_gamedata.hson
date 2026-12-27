@@ -10,7 +10,7 @@
     {"type":"Event Trigger","name":"vb_webcam_found_guard","position":[-867,941,-1306],"parameters":{"jobName":"Grapple-Cam Break-in","refersTo":["npc_tiger_guard_webcam_upper"],"height":[642,1240],"vertices":[[-1731,-677],[2223,-677],[2223,198],[-984,578],[-1731,578]]}},
     {"type":"Event Trigger","name":"vb_webcam_move_to_plate_lower","position":[1505,340,2],"parameters":{"jobName":"Grapple-Cam Break-in","refersTo":["gs_webcam_move_to_plate_lower"],"height":[12,669],"vertices":[[-443,-364],[174,-240],[270,-2],[270,11],[174,240],[-443,352]]}},
     {"type":"Entrance","name":"entrance_webcam_enter_hall","position":[-2934,0,-46],"parameters":{"jobName":"Grapple-Cam Break-in"}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-3264,0,-53],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[1131,1477,709],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[-3264,0,-53],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[1131,1477,709],"parameters":{}}
   ]
 }

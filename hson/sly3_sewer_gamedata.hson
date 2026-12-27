@@ -47,15 +47,17 @@
     {"type":"Cutscene Trigger","name":"t3_frame_a_sewer_to_hotel","position":[7107,125,9827],"parameters":{"jobName":"Frame Team Iceland","step":["t3_frame_a_sewer_platform_to_hotel (completes)"],"plays":["0xc15"],"object":"0x16f21","height":[-891,1141],"vertices":[[-897,-480],[-343,-957],[897,480],[343,958]]}},
     {"type":"Cutscene Trigger","name":"t3_frame_a_traverse_sewer_to_ext","position":[16665,125,7224],"parameters":{"jobName":"Frame Team Iceland","step":["t3_frame_a_sewer_platform_from_hotel (completes)"],"plays":["0xc21"],"object":"0x16f25","height":[-809,1059],"vertices":[[-762,282],[369,-711],[763,-281],[-369,711]]}},
     {"type":"Cutscene Trigger","name":"t3_frame_a_sewer_platform_to_hotel","position":[17066,125,7574],"parameters":{"jobName":"Frame Team Iceland","step":["t3_frame_a_traverse_sewer_to_hotel (completes)"],"plays":["0xc13"],"object":"0x16f1e","height":[-891,1141],"vertices":[[-747,375],[499,-670],[747,-375],[-499,670]]}},
-    {"type":"Level Exit","name":"Exit or warp","position":[8185,8856,171],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[7334,-11303,200],"parameters":{}},
+    {"type":"Area Load Trigger","name":"Loads: Holland Hub","position":[7717,125,-12216],"parameters":{"loads":"Holland Hub","targetLevel":"h_ext","spawn":93098,"how":"enter the area (as part of the job step)","object":"0x16f27","link":"holland","jobName":"Frame Team Iceland","step":"t3_frame_a_traverse_sewer_to_ext","height":[-891,1141],"vertices":[[-904,-337],[-728,-632],[904,337],[729,633]]}},
+    {"type":"Area Load Trigger","name":"Loads: Hotel","position":[7107,125,9827],"parameters":{"loads":"Hotel","targetLevel":"h_hotel","spawn":93070,"how":"enter the area (as part of the job step)","object":"0x16f21","link":"sly3-hotel","jobName":"Frame Team Iceland","step":"t3_frame_a_sewer_platform_to_hotel","height":[-891,1141],"vertices":[[-897,-480],[-343,-957],[897,480],[343,958]]}},
+    {"type":"Warp Point","name":"Warp point","position":[8185,8856,171],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[7334,-11303,200],"parameters":{}},
     {"type":"Entrance","name":"entrance_frame_a_sewer_from_hotel","position":[7426,9511,150],"parameters":{"jobName":"Frame Team Iceland"}},
     {"type":"Entrance","name":"entrance_frame_a_traverse_sewer_to_ext","position":[15622,8125,139],"parameters":{"jobName":"Frame Team Iceland"}},
     {"type":"Entrance","name":"entrance_frame_a_sewer_platform","position":[16402,7469,175],"parameters":{"jobName":"Frame Team Iceland"}},
-    {"type":"Level Exit","name":"Exit or warp","position":[17953,9126,103],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[17953,9126,103],"parameters":{}},
     {"type":"Entrance","name":"entrance_frame_a_sewer_from_ext","position":[20578,-10913,230],"parameters":{"jobName":"Frame Team Iceland"}},
-    {"type":"Level Exit","name":"Exit or warp","position":[20516,-10808,192],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[16572,7336,453],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[9317,-6652,287],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[20516,-10808,192],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[16572,7336,453],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[9317,-6652,287],"parameters":{}}
   ]
 }

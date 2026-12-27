@@ -23,15 +23,15 @@
     {"type":"Entrance","name":"entrance_gauntlet_section1","position":[-28285,21802,-2276],"parameters":{"jobName":"The Ancestors' Gauntlet"}},
     {"type":"Interaction Point","name":"Pedestal 1","position":[-28107,21861,-2167],"parameters":{"jobName":"The Ancestors' Gauntlet","completesOrStarts":["t6_gauntlet_section0"]}},
     {"type":"Entrance","name":"entrance_gauntlet","position":[-28687,21667,-1968],"parameters":{"jobName":"The Ancestors' Gauntlet"}},
-    {"type":"Level Exit","name":"Exit or warp","position":[7276,5623,132],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-1585,2520,-66],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[9350,2124,-2222],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[1288,12813,-2204],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-10575,13132,156],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-20992,19734,-139],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-15805,24294,-2272],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-13888,11712,-2206],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-25065,14791,-2254],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-28687,21668,-1977],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[7276,5623,132],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-1585,2520,-66],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[9350,2124,-2222],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[1288,12813,-2204],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-10575,13132,156],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-20992,19734,-139],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-15805,24294,-2272],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-13888,11712,-2206],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-25065,14791,-2254],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-28687,21668,-1977],"parameters":{}}
   ]
 }

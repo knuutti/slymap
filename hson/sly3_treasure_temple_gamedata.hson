@@ -38,6 +38,7 @@
     {"type":"Dialogue Trigger","name":"0x10f82","position":[1714,-205,628],"parameters":{"plays":["0xec5"],"object":"0x10f82","height":[-555,145],"vertices":[[-176,144],[-174,-201],[120,-201],[177,-144],[174,200],[-120,200]]}},
     {"type":"Cutscene Trigger","name":"seq_heist_trapdoor","position":[2406,-211,0],"parameters":{"jobName":"OP: Wedding Crasher","plays":["seq_heist_trapdoor"],"object":"0x11137","height":[-1149,728],"vertices":[[-1420,1232],[-1400,-1356],[1297,-1356],[1421,-1232],[1401,1356],[-1296,1356]]}},
     {"type":"Event Trigger","name":"vb_heist_maze_computer_brief","position":[3002,-251,-510],"parameters":{"jobName":"OP: Wedding Crasher","plays":["seq_heist_maze_waypoints"],"object":"0x11134","height":[-871,370],"vertices":[[-1032,-621],[1032,-621],[1032,620],[-1032,620]]}},
+    {"type":"Area Load Trigger","name":"Loads: China Hub","position":[2406,-211,0],"parameters":{"loads":"China Hub","targetLevel":"c_ext","spawn":69503,"how":"enter the area","object":"0x11137","link":"china","height":[-1149,728],"vertices":[[-1420,1232],[-1400,-1356],[1297,-1356],[1421,-1232],[1401,1356],[-1296,1356]]}},
     {"type":"Interaction Point","name":"hb_safehouse","position":[-6755,-17,467],"parameters":{}},
     {"type":"Interaction Point","name":"t4_heist_open_door","position":[-6755,-17,467],"parameters":{"jobName":"OP: Wedding Crasher","completesOrStarts":["t4_heist_open_door"],"startsCutscene":["0xe9b"]}},
     {"type":"Entrance","name":"entrance_heist_trapdoor","position":[-4659,-168,193],"parameters":{"jobName":"OP: Wedding Crasher"}},

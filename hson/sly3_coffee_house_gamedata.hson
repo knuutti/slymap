@@ -6,6 +6,9 @@
     {"type":"Job Object","name":"Blueprint","position":[-2036,10,136],"parameters":{"jobName":"Guard Duty","object":"v_blueprint","id":"0x21ed2"}},
     {"type":"Job Object","name":"Safe 1","position":[-2093,-5000,216],"parameters":{"jobName":"Guard Duty","object":"h_wall_safe_1","id":"0x16ab8"}},
     {"type":"Job Object","name":"Blueprint","position":[-2036,-4998,143],"parameters":{"jobName":"Guard Duty","object":"v_blueprint","id":"0x21e9a"}},
+    {"type":"Area Load Trigger","name":"Loads: Venice Hub","position":[1244,5053,142],"parameters":{"loads":"Venice Hub","targetLevel":"v_ext","spawn":139057,"how":"press the button (door or job spot)","object":"0x21e78","link":"venice"}},
+    {"type":"Area Load Trigger","name":"Loads: Venice Hub","position":[1244,53,142],"parameters":{"loads":"Venice Hub","targetLevel":"v_ext","spawn":138972,"how":"press the button (door or job spot)","object":"0x21e77","link":"venice"}},
+    {"type":"Area Load Trigger","name":"Loads: Venice Hub","position":[1244,-4947,142],"parameters":{"loads":"Venice Hub","targetLevel":"v_ext","spawn":138915,"how":"press the button (door or job spot)","object":"0x21e76","link":"venice"}},
     {"type":"Entrance","name":"entrance_disguise_apt3_goal","position":[-3118,5000,-30],"parameters":{"jobName":"Guard Duty"}},
     {"type":"Entrance","name":"entrance_disguise_apt2_goal","position":[-1601,0,51],"parameters":{"jobName":"Guard Duty"}},
     {"type":"Entrance","name":"entrance_disguise_apt1_goal","position":[-1302,-5000,56],"parameters":{"jobName":"Guard Duty"}},
@@ -15,11 +18,11 @@
     {"type":"Entrance","name":"entrance_apt2","position":[1300,0,50],"parameters":{}},
     {"type":"Interaction Point","name":"hb_apt1_door","position":[1244,-4947,142],"parameters":{}},
     {"type":"Entrance","name":"entrance_apt1","position":[1586,-5000,50],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-1300,5000,75],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-1300,0,75],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[-1300,-5000,75],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[649,5000,50],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[705,191,54],"parameters":{}},
-    {"type":"Level Exit","name":"Exit or warp","position":[707,-5000,75],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[-1300,5000,75],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-1300,0,75],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[-1300,-5000,75],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[649,5000,50],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[705,191,54],"parameters":{}},
+    {"type":"Warp Point","name":"Warp point","position":[707,-5000,75],"parameters":{}}
   ]
 }

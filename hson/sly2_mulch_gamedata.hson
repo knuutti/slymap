@@ -1,5 +1,6 @@
 {
   "objects": [
+    {"type":"Area Load Trigger","name":"Loads: Lumber Camp","position":[19963,-2884,1178],"parameters":{"loads":"Lumber Camp","targetLevel":"c_sawmill_ext","how":"press the button (door or job spot)","object":"0x81a1","link":"canada2"}},
     {"type":"Interaction Point","name":"hb_sawmill_door","position":[19963,-2884,1178],"parameters":{}}
   ]
 }

@@ -12,8 +12,9 @@
     {"type":"Cutscene Trigger","name":"0xe9f2","position":[-808,581,3102],"parameters":{"plays":["0xac2"],"object":"0xe9f2","height":[430,733],"vertices":[[-187,-546],[187,-546],[187,547],[-187,547]]}},
     {"type":"Event Trigger","name":"0xe95d","position":[-17414,113,-11512],"parameters":{"plays":["0xfe69"],"object":"0xe95d","height":[-150,376],"vertices":[[-478,-304],[479,-304],[479,303],[-478,303]]}},
     {"type":"Cutscene Trigger","name":"t5_recon_interior_intro","position":[-16299,26,-11512],"parameters":{"jobName":"Know Your Enemy","step":["t5_recon_enter_tower (completes)","t5_recon_interior_intro (starts)"],"plays":["dialog_e5_recon_interior_intro"],"object":"0xe95b","height":[-484,536],"vertices":[[-639,-697],[639,-697],[639,696],[-639,696]]}},
-    {"type":"Level Exit","name":"exit_hack_to_ext","position":[-8247,-4738,422],"parameters":{}},
-    {"type":"Level Exit","name":"exit_to_neela_chase","position":[0,0,497],"parameters":{}},
-    {"type":"Level Exit","name":"exit_to_recon_ext","position":[-16551,-11354,1628],"parameters":{}}
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[-8247,422,-4738],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":59616,"how":"touch the box","object":"0xfe5d","link":"prague2","height":[322,522],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[0,497,0],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":59983,"how":"touch the box","object":"0xe91d","link":"prague2","height":[477,517],"vertices":[[-20,-20],[20,-20],[20,20],[-20,20]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[-16551,1628,-11354],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":65697,"how":"touch the box","object":"0xfe6d","link":"prague2","height":[1528,1728],"vertices":[[-100,-100],[100,-100],[100,100],[-100,100]]}},
+    {"type":"Area Load Trigger","name":"Loads: Contessa's Castle","position":[-17414,113,-11512],"parameters":{"loads":"Contessa's Castle","targetLevel":"p_castle_ext","spawn":65697,"how":"enter the area","object":"0xe95d","link":"prague2","height":[-150,376],"vertices":[[-478,-304],[479,-304],[479,303],[-478,303]]}}
   ]
 }

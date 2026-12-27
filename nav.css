@@ -701,10 +701,6 @@ body.browsing #browse {
 	font-size: 12px;
 }
 
-.object-panel-summary[hidden] {
-	display: none;
-}
-
 .object-panel-clear {
 	height: 22px;
 	padding: 0 8px;
@@ -716,8 +712,12 @@ body.browsing #browse {
 	cursor: default;
 }
 
-.object-panel-clear:hover {
+.object-panel-clear:hover:enabled {
 	background: var(--control-hover);
+}
+
+.object-panel-clear:disabled {
+	opacity: 0.5;
 }
 
 .object-list {
@@ -727,7 +727,10 @@ body.browsing #browse {
 	border-top: 1px solid var(--line-soft);
 }
 
+/* positioned to hold its invisible checkbox: otherwise the checkboxes of rows
+ * scrolled out of the list make the whole page taller than the window */
 .object-row {
+	position: relative;
 	display: flex;
 	align-items: center;
 	gap: 8px;

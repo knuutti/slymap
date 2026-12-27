@@ -44,9 +44,9 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
         <button class="icon-button object-panel-close" type="button" title="Hide objects" aria-label="Hide objects">${ICONS.close}</button>
       </div>
       <input class="search" type="search" placeholder="Filter object types" aria-label="Filter object types" autocomplete="off">
-      <div class="object-panel-summary" hidden>
-        <span></span>
-        <button type="button" class="object-panel-clear">Clear all</button>
+      <div class="object-panel-summary">
+        <span>No layers selected</span>
+        <button type="button" class="object-panel-clear" disabled>Clear all</button>
       </div>
       <div class="object-list" role="group" aria-label="Object types"></div>
       <p class="empty"></p>
@@ -56,6 +56,7 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
   const badge = root.querySelector('.object-panel-badge');
   const filter = root.querySelector('.search');
   const summary = root.querySelector('.object-panel-summary');
+  const clearButton = root.querySelector('.object-panel-clear');
   const list = root.querySelector('.object-list');
   const empty = root.querySelector('.empty');
   let rows = [];
@@ -184,7 +185,7 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
     filter.focus();
   });
   root.querySelector('.object-panel-close').addEventListener('click', () => setOpen(false));
-  root.querySelector('.object-panel-clear').addEventListener('click', () => onClear());
+  clearButton.addEventListener('click', () => onClear());
   filter.addEventListener('input', applyFilter);
 
   setOpen(NARROW_SCREEN.matches ? false : readStoredOpen() ?? true, false);
@@ -207,8 +208,10 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
       state = { enabled, hidden };
       rows.forEach((row) => row.update(enabled, hidden));
       const count = rows.filter((row) => row.checkbox.checked).length;
-      summary.hidden = !count;
-      summary.querySelector('span').textContent = `${count} ${count == 1 ? 'type' : 'types'} shown`;
+      // always in place, so the rows below don't move when a type is switched
+      summary.querySelector('span').textContent =
+        count ? `${count} ${count == 1 ? 'type' : 'types'} shown` : 'No layers selected';
+      clearButton.disabled = !count;
       badge.textContent = count || '';
     },
   };

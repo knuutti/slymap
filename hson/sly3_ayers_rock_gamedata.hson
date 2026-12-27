@@ -1,8 +1,12 @@
 {
   "objects": [
+    {"type":"Dialogue Trigger","name":"seq_dumptruck_complete","position":[3018,171,13500],"parameters":{"jobName":"Big Truck","triggeredBy":["o_truck_player"],"plays":["seq_dumptruck_complete"],"object":"0x1d7e9","height":[-485,827],"vertices":[[-909,-189],[189,-908],[908,190],[-190,909]]}},
+    {"type":"Event Trigger","name":"0x1d7e1","position":[-8292,1621,4901],"parameters":{"jobName":"Big Truck","triggeredBy":["o_truck_player"],"plays":["0xaaf"],"object":"0x1d7e1","height":[-920,4163],"vertices":[[-3224,-1588],[1589,-3224],[3224,1589],[-1588,3224]]}},
+    {"type":"Cutscene Trigger","name":"0x1d7e2","position":[276,0,1261],"parameters":{"jobName":"Big Truck","triggeredBy":["o_truck_player"],"plays":["0xaaf"],"object":"0x1d7e2","height":[-877,877],"vertices":[[-1108,-555],[556,-1108],[1108,556],[-555,1108]]}},
+    {"type":"Event Trigger","name":"vb_carm_hit","position":[-301,1000,-92],"parameters":{"jobName":"OP: Moon Crash","plays":["seq_heist_boss_b"],"object":"0x1d6ed","height":[250,1750],"vertices":[[-330,-644],[330,-387],[330,388],[-330,643]]}},
     {"type":"Entrance","name":"entrance_dumptruck_tower_2","position":[311,-171,184],"parameters":{"jobName":"Big Truck"}},
     {"type":"Entrance","name":"entrance_dumptruck_tower_1","position":[91,1204,178],"parameters":{"jobName":"Big Truck"}},
-    {"type":"Interaction Point","name":"t2_dumptruck_tower_2","position":[281,59,2221],"parameters":{"jobName":"Big Truck","completesOrStarts":["t2_dumptruck_tower_2"]}},
+    {"type":"Interaction Point","name":"t2_dumptruck_tower_2","position":[281,59,2221],"parameters":{"jobName":"Big Truck","completesOrStarts":["t2_dumptruck_tower_2"],"startsCutscene":["0xaba"]}},
     {"type":"Job Step Trigger","name":"vb_tower_1_guards","position":[0,401,508],"parameters":{"jobName":"Big Truck","refersTo":["jt","t2_dumptruck_tower_1"],"height":[-108,910],"vertices":[[-1102,-1260],[1102,-1260],[1102,1261],[-1102,1261]]}},
     {"type":"Entrance","name":"entrance_dumptruck_scorpions_2","position":[339,55,2115],"parameters":{"jobName":"Big Truck"}},
     {"type":"Event Trigger","name":"vb_aim3","position":[10789,0,-5958],"parameters":{"refersTo":["xfm_bomb_target"],"height":[-4257,4257],"vertices":[[-7019,-4757],[649,-8454],[7019,4758],[-649,8455]]}},

@@ -1,0 +1,6 @@
+{
+  "objects": [
+    {"type":"Dialogue Trigger","name":"seq_gauntlet_laser_lipflap","position":[13634,328,2168],"parameters":{"jobName":"The Cooper Vault","plays":["seq_gauntlet_laser_lipflap"],"object":"0x40ae","height":[-295,951],"vertices":[[-795,-441],[88,-904],[794,440],[-89,904]]}},
+    {"type":"Cutscene Trigger","name":"t6_gauntlet_complete","position":[16846,300,-2426],"parameters":{"jobName":"The Cooper Vault","step":["t6_gauntlet_section10 (completes)"],"plays":["0x937"],"object":"0x40ad","height":[-254,855],"vertices":[[-728,-410],[-73,-833],[728,409],[72,832]]}}
+  ]
+}

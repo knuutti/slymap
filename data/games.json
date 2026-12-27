@@ -218,7 +218,7 @@
             { "id": "cairo", "name": "Cairo", "location": "Egypt", "kind": "level",
               "image": "base_img/Sly2_Cairo.png", "calib": { "origin": [6820.2, 10539.9], "scale": 0.24004, "flip": "y", "rotate": 90 },
               "size": [19040, 13640],
-              "data": ["hson/cairo.hson"] }
+              "data": ["hson/cairo.hson", "hson/sly2_cairo_gamedata.hson"] }
           ]
         },
         {
@@ -366,7 +366,7 @@
               { "id": "sly3-gauntlet", "name": "Gauntlet", "kind": "level",
               "image": "base_img/Sly3_Gauntlet.png", "calib": { "origin": [3099.1, 9180.2], "scale": 0.23998, "flip": "y", "rotate": 90 },
               "size": [14960, 11160],
-              "data": [] }
+              "data": ["hson/sly3_gauntlet_gamedata.hson"] }
           ]
         }
       ]

@@ -1,5 +1,6 @@
 {
   "objects": [
+    {"type":"Vault","name":"Vault","position":[-12185,-11972,-293],"parameters":{"object":"vault","id":"0x4746"}},
     {"type":"Cutscene Trigger","name":"0xe9ba","position":[-16956,-191,-11515],"parameters":{"triggeredBy":["the player"],"plays":["0xf709"],"object":"0xe9ba","height":[-480,99],"vertices":[[-851,-537],[851,-537],[851,537],[-851,537]]}},
     {"type":"Cutscene Trigger","name":"0xe9c6","position":[-14390,730,585],"parameters":{"triggeredBy":["the player"],"plays":["0xf72d"],"object":"0xe9c6","height":[440,1020],"vertices":[[-811,-592],[811,-592],[811,592],[-811,592]]}},
     {"type":"Level Exit","name":"exit_guardbreak_to_ext","position":[-18015,-11515,-427],"parameters":{}},

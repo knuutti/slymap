@@ -1,5 +1,8 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Lever 1","position":[-693,-1311,42],"parameters":{"jobName":"Lemon Rage","object":"o_bar_lever1","id":"0x1d51c"}},
+    {"type":"Job Object","name":"Lever 2","position":[811,1284,42],"parameters":{"jobName":"Lemon Rage","object":"o_bar_lever2","id":"0x1d51f"}},
+    {"type":"Job Object","name":"Trap button","position":[-2007,205,150],"parameters":{"jobName":"Lemon Rage","object":"deathtrap_button","id":"0xf2d7"}},
     {"type":"Dialogue Trigger","name":"0x1d53d","position":[-1363,0,-817],"parameters":{"jobName":"Lemon Rage","plays":["0xaf1"],"object":"0x1d53d","height":[-1041,1041],"vertices":[[-1034,115],[172,-1012],[1034,-114],[-172,1012]]}},
     {"type":"Dialogue Trigger","name":"vb_bar_boss_mine_trigger","position":[3,0,0],"parameters":{"jobName":"Lemon Rage","plays":["seq_bar_brawl_boss"],"object":"0x1d539","height":[-235,235],"vertices":[[-207,-100],[-51,-224],[143,-179],[230,0],[143,179],[-51,224],[-207,100]]}},
     {"type":"Dialogue Trigger","name":"seq_bar_brawl_boss","position":[-1003,364,-1218],"parameters":{"jobName":"Lemon Rage","plays":["seq_bar_brawl_boss"],"object":"0x1d526","height":[19,710],"vertices":[[-875,-404],[-230,-936],[588,-764],[964,-17],[614,743],[-198,943],[-861,432]]}},

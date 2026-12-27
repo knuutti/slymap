@@ -1,5 +1,8 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Flight roster","position":[-37,-2939,525],"parameters":{"jobName":"Hidden Flight Roster","object":"h_roster","id":"0x16a37"}},
+    {"type":"Job Object","name":"Safe 2","position":[-1765,-1725,174],"parameters":{"jobName":"Hidden Flight Roster","object":"h_wall_safe_2","id":"0x16ad2"}},
+    {"type":"Job Object","name":"Safe 1","position":[1069,-1729,183],"parameters":{"jobName":"Hidden Flight Roster","object":"h_wall_safe_1","id":"0x16ab8"}},
     {"type":"Entrance","name":"entrance_roster_from_ext","position":[6,346,36],"parameters":{"jobName":"Hidden Flight Roster"}},
     {"type":"Entrance","name":"entrance_hangar_b_from_ext","position":[6,857,33],"parameters":{}}
   ]

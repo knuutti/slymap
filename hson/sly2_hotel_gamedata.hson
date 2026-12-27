@@ -1,5 +1,10 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Tuxedo shoes","position":[1115,-1768,415],"parameters":{"jobName":"Steal a Tuxedo","object":"i_tuxedo_shoes","id":"0x19d41"}},
+    {"type":"Job Object","name":"Tuxedo jacket","position":[8451,252,200],"parameters":{"jobName":"Steal a Tuxedo","object":"i_tuxedo_jacket","id":"0x19d38"}},
+    {"type":"Job Object","name":"Tuxedo shirt","position":[3458,2092,-54],"parameters":{"jobName":"Steal a Tuxedo","object":"i_tuxedo_shirt","id":"0x19d49"}},
+    {"type":"Job Object","name":"Tuxedo gloves","position":[-5426,1771,-14],"parameters":{"jobName":"Steal a Tuxedo","object":"i_tuxedo_gloves","id":"0x19d45"}},
+    {"type":"Job Object","name":"Tuxedo bow tie","position":[-9091,-584,213],"parameters":{"jobName":"Steal a Tuxedo","object":"i_tuxedo_bowtie","id":"0x19d3c"}},
     {"type":"Job Step Trigger","name":"vb_jc_enter_diaog","position":[7944,105,-586],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_sneak_attack_reminder (starts)"],"object":"0x19c79","height":[-1395,1605],"vertices":[[-1877,-1177],[-1555,-1563],[934,-2214],[3331,131],[597,3213],[-1432,1609]]}},
     {"type":"Job Step Trigger","name":"vb_arpeggio_enter_dialog","position":[-8102,105,-219],"parameters":{"jobName":"Steal a Tuxedo","step":["t2_steal_tuxedo_sneak_attack_reminder (starts)"],"object":"0x19c78","height":[-1395,1605],"vertices":[[-3204,-361],[-1052,-2154],[1680,-1949],[1994,-1544],[2156,1175],[-143,2932],[-1433,1904]]}},
     {"type":"Job Step Trigger","name":"t2_steal_tuxedo_hall_pa","position":[0,0,140],"parameters":{"jobName":"Steal a Tuxedo","triggeredBy":["Sly"],"step":["t2_steal_tuxedo_hall_pa (starts)"],"object":"0x19d34","height":[-739,739],"vertices":[[-739,-618],[739,-618],[739,618],[-739,618]]}},

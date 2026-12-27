@@ -1,5 +1,18 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Missile launcher 16","position":[548,18043,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_16","id":"0xc7c8"}},
+    {"type":"Job Object","name":"Missile launcher 15","position":[-502,18043,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_15","id":"0xc7e5"}},
+    {"type":"Job Object","name":"Missile launcher","position":[548,11027,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher","id":"0xc7e7"}},
+    {"type":"Job Object","name":"Missile launcher","position":[-502,11027,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher","id":"0xc7e9"}},
+    {"type":"Job Object","name":"Missile launcher 12","position":[548,10153,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_12","id":"0xc7eb"}},
+    {"type":"Job Object","name":"Missile launcher 11","position":[-502,10153,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_11","id":"0xc7ed"}},
+    {"type":"Job Object","name":"Missile launcher 8","position":[548,3161,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_8","id":"0xc7ef"}},
+    {"type":"Job Object","name":"Missile launcher 7","position":[-502,3161,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_7","id":"0xc7f1"}},
+    {"type":"Job Object","name":"Missile launcher 6","position":[548,1965,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_6","id":"0xc7f3"}},
+    {"type":"Job Object","name":"Missile launcher 5","position":[-502,1965,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_5","id":"0xc7f5"}},
+    {"type":"Job Object","name":"Missile launcher 2","position":[548,-4958,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_2","id":"0xc7f7"}},
+    {"type":"Job Object","name":"Missile launcher 1","position":[-502,-4958,562],"parameters":{"jobName":"Theft on the Rails","object":"c_train_missile_launcher_1","id":"0xc7f9"}},
+    {"type":"Job Object","name":"Clockwerk lung","position":[18,22005,245],"parameters":{"jobName":"Theft on the Rails","object":"c_lung","id":"0xbb19"}},
     {"type":"Cutscene Trigger","name":"t6_train_blue_complete","position":[-5,328,21388],"parameters":{"jobName":"Theft on the Rails","step":["t6_train_blue_interior (completes)","t6_train_blue_complete (starts)"],"plays":["seq_train_blue_complete"],"object":"0xc0a1","height":[-29,685],"vertices":[[-475,-432],[475,-432],[475,432],[-475,432]]}},
     {"type":"Event Trigger","name":"vb_train_blue_dt_2","position":[-16,370,8829],"parameters":{"event":"on entering","refersTo":[],"script":"TRAIN_BLUE_MISSION|vb_train_blue_dt_2","height":[13,727],"vertices":[[-675,-432],[674,-432],[674,432],[-675,432]]}},
     {"type":"Event Trigger","name":"vb_train_blue_dt_1","position":[-106,1088,1091],"parameters":{"event":"on entering","refersTo":[],"script":"TRAIN_BLUE_MISSION|vb_train_blue_dt_1","height":[731,1445],"vertices":[[-675,-432],[674,-432],[674,432],[-675,432]]}},

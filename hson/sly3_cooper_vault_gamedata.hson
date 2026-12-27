@@ -1,5 +1,9 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Laser 4","position":[1695,-1705,409],"parameters":{"jobName":"Stand Your Ground","object":"m_laser_zap_4","id":"0x3f4c"}},
+    {"type":"Job Object","name":"Laser 3","position":[1705,1695,409],"parameters":{"jobName":"Stand Your Ground","object":"m_laser_zap_3","id":"0x3f4b"}},
+    {"type":"Job Object","name":"Laser 2","position":[-1705,-1695,409],"parameters":{"jobName":"Stand Your Ground","object":"m_laser_zap_2","id":"0x3f4a"}},
+    {"type":"Job Object","name":"Laser 1","position":[-1695,1705,409],"parameters":{"jobName":"Stand Your Ground","object":"m_laser_zap_1","id":"0x3f49"}},
     {"type":"Cutscene Trigger","name":"0x3f80","position":[-2112,748,2122],"parameters":{"plays":["0x11c3"],"object":"0x3f80","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},
     {"type":"Cutscene Trigger","name":"0x3f7f","position":[2095,748,-2085],"parameters":{"plays":["0x11c2"],"object":"0x3f7f","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},
     {"type":"Cutscene Trigger","name":"0x3f7e","position":[2104,748,2122],"parameters":{"plays":["0x11c1"],"object":"0x3f7e","height":[391,1106],"vertices":[[-505,0],[0,-505],[505,0],[0,505]]}},

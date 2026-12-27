@@ -1,5 +1,17 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Energy box","position":[-1201,692,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box","id":"0x4347"}},
+    {"type":"Job Object","name":"Energy box 1","position":[-2,1384,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box1","id":"0x4348"}},
+    {"type":"Job Object","name":"Energy box 2","position":[-1201,-692,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box2","id":"0x4349"}},
+    {"type":"Job Object","name":"Energy box 3","position":[1196,692,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box3","id":"0x434a"}},
+    {"type":"Job Object","name":"Energy box 4","position":[-446,-769,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box4","id":"0x434b"}},
+    {"type":"Job Object","name":"Energy box 5","position":[441,768,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box5","id":"0x434c"}},
+    {"type":"Job Object","name":"Energy box 6","position":[441,-769,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box6","id":"0x434d"}},
+    {"type":"Job Object","name":"Energy box 7","position":[-446,768,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box7","id":"0x434e"}},
+    {"type":"Job Object","name":"Energy box 8","position":[1196,-692,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box8","id":"0x434f"}},
+    {"type":"Job Object","name":"Energy box 9","position":[-890,0,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box9","id":"0x4350"}},
+    {"type":"Job Object","name":"Energy box 10","position":[885,0,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box10","id":"0x4351"}},
+    {"type":"Job Object","name":"Energy box 11","position":[-2,-1385,529],"parameters":{"jobName":"Sly/Bentley Conspire","object":"a_energy_box11","id":"0x4352"}},
     {"type":"Cutscene Trigger","name":"0x4915","position":[-2157,117,904],"parameters":{"triggeredBy":["the player"],"plays":["0x4917"],"object":"0x4915","height":[-33,267],"vertices":[[-168,-130],[130,-168],[168,130],[-130,167]]}},
     {"type":"Job Step Trigger","name":"t8_engine_room_bentley_boxes","position":[2239,986,0],"parameters":{"jobName":"Sly/Bentley Conspire","triggeredBy":["Bentley"],"step":["t8_engine_room_bentley_boxes (starts)"],"object":"0x4436","height":[586,1386],"vertices":[[-600,-1500],[600,-1500],[600,1500],[-600,1500]]}}
   ]

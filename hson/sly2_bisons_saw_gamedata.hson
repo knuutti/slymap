@@ -1,0 +1,17 @@
+{
+  "objects": [
+    {"type":"Job Object","name":"Saw trap","position":[-283,1627,0],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw","id":"0x7e54"}},
+    {"type":"Job Object","name":"Fire trap 3","position":[677,-585,7],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_fire_pad_3","id":"0x7e71"}},
+    {"type":"Job Object","name":"Fire trap 2","position":[-1416,-585,12],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_fire_pad_2","id":"0x7eaf"}},
+    {"type":"Job Object","name":"Fire trap 1","position":[20,962,19],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_fire_pad_1","id":"0x7eb1"}},
+    {"type":"Job Object","name":"Saw trap 6","position":[-501,-358,-3],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw_6","id":"0x7eb3"}},
+    {"type":"Job Object","name":"Saw trap 5","position":[1335,1030,7],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw_5","id":"0x7eb5"}},
+    {"type":"Job Object","name":"Saw trap 4","position":[-835,848,7],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw_4","id":"0x7eb7"}},
+    {"type":"Job Object","name":"Saw trap 3","position":[-523,-1102,-10],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw_3","id":"0x7eb9"}},
+    {"type":"Job Object","name":"Saw trap 1","position":[1139,1045,11],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_circular_saw_1","id":"0x7ebd"}},
+    {"type":"Job Object","name":"Log trap 3","position":[1272,-685,0],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_log_3","id":"0x7ebf"}},
+    {"type":"Job Object","name":"Log trap 2","position":[-1219,1179,0],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_log_2","id":"0x7eeb"}},
+    {"type":"Job Object","name":"Log trap 1","position":[291,254,0],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_log_1","id":"0x7eed"}},
+    {"type":"Job Object","name":"Log trap","position":[-452,-2269,-164],"parameters":{"jobName":"Operation: Canada Games","object":"c_ewok_trap_log","id":"0x7ef0"}}
+  ]
+}

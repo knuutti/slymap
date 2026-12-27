@@ -1,6 +1,9 @@
 {
   "objects": [
     {"type":"Treasures","name":"Treasure","position":[-16074,-11520,-455],"parameters":{}},
+    {"type":"Job Object","name":"Mojo trap control","position":[-15209,-11908,-453],"parameters":{"jobName":"Mojo Trap Action","object":"p_ewok_controller","id":"0xe596"}},
+    {"type":"Job Object","name":"Mojo trap control","position":[-15214,-11063,-453],"parameters":{"jobName":"Mojo Trap Action","object":"p_ewok_controller","id":"0xe598"}},
+    {"type":"Job Object","name":"Mojo trap control","position":[-15317,-11513,-453],"parameters":{"jobName":"Mojo Trap Action","object":"p_ewok_controller","id":"0xe59a"}},
     {"type":"Cutscene Trigger","name":"vb_guard_completion_test","position":[-14649,-139,-11492],"parameters":{"plays":["seq_ewoktrainer_complete"],"object":"0xe5ca","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[-467,190],"vertices":[[-1993,-402],[-333,-1171],[635,-1175],[1689,-326],[1689,327],[635,1166],[-330,1167],[-1990,412]]}},
     {"type":"Level Exit","name":"exit_to_ext","position":[-18015,-11515,-427],"parameters":{}}
   ]

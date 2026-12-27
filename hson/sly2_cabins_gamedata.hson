@@ -2,6 +2,7 @@
   "objects": [
     {"type":"Objective Marker","name":"recon get blueprint 3","position":[8409,9174,729],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_3","object":"mission_interior_waypoint","id":"0xc057"}},
     {"type":"Objective Marker","name":"recon get blueprint 2","position":[8396,-5614,721],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_2","object":"mission_interior_waypoint","id":"0xc050"}},
-    {"type":"Objective Marker","name":"recon get blueprint 1","position":[-8855,-5635,724],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_1","object":"mission_interior_waypoint","id":"0xc04c"}}
+    {"type":"Objective Marker","name":"recon get blueprint 1","position":[-8855,-5635,724],"parameters":{"jobName":"Cabin Crimes","startsWithStep":"t6_recon_get_blueprint_1","object":"mission_interior_waypoint","id":"0xc04c"}},
+    {"type":"Vault","name":"Vault","position":[9034,-5634,2],"parameters":{"object":"vault","id":"0x4746"}}
   ]
 }

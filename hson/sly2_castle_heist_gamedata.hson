@@ -1,6 +1,13 @@
 {
   "objects": [
     {"type":"Treasures","name":"Treasure","position":[-1603,8158,-378],"parameters":{}},
+    {"type":"Job Object","name":"Battery receptacle","position":[-6197,-4307,393],"parameters":{"jobName":"Operation: High Road","object":"p_hack_battery_receptacle","id":"0xe9fa"}},
+    {"type":"Job Object","name":"Battery receptacle","position":[-775,2809,400],"parameters":{"jobName":"Operation: High Road","object":"p_hack_battery_receptacle","id":"0xe9f4"}},
+    {"type":"Job Object","name":"Battery receptacle","position":[-1533,8469,-378],"parameters":{"jobName":"Operation: High Road","object":"p_hack_battery_receptacle","id":"0xe9ed"}},
+    {"type":"Job Object","name":"Hack station","position":[-16019,-11045,-117],"parameters":{"jobName":"Operation: High Road","object":"p_hack_station_heist","id":"0xe9ef"}},
+    {"type":"Job Object","name":"Hypnotron","position":[-14379,-11604,752],"parameters":{"jobName":"Operation: High Road","object":"p_hypnotron","id":"0xfba9"}},
+    {"type":"Job Object","name":"Hypnotron control","position":[-15150,-11907,-420],"parameters":{"jobName":"Operation: High Road","object":"p_hypnotron_control","id":"0xfbe8"}},
+    {"type":"Job Object","name":"Hypnotron power","position":[-13635,-12361,-457],"parameters":{"jobName":"Operation: High Road","object":"p_hypnotron_power","id":"0xfbee"}},
     {"type":"Cutscene Trigger","name":"0xe9f9","position":[-6138,581,-4698],"parameters":{"plays":["0xac6"],"object":"0xe9f9","height":[430,733],"vertices":[[-187,-546],[188,-546],[188,546],[-187,546]]}},
     {"type":"Cutscene Trigger","name":"0xe9f2","position":[-808,581,3102],"parameters":{"plays":["0xac2"],"object":"0xe9f2","height":[430,733],"vertices":[[-187,-546],[187,-546],[187,547],[-187,547]]}},
     {"type":"Event Trigger","name":"0xe95d","position":[-17414,113,-11512],"parameters":{"plays":["0xfe69"],"object":"0xe95d","height":[-150,376],"vertices":[[-478,-304],[479,-304],[479,303],[-478,303]]}},

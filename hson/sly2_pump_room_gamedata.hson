@@ -1,5 +1,7 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Power box 2","position":[-12111,3704,-349],"parameters":{"jobName":"Waterpump Destruction","object":"f_powerbox_laser2","id":"0x1ddf8"}},
+    {"type":"Job Object","name":"Power box 1","position":[-11671,5501,-225],"parameters":{"jobName":"Waterpump Destruction","object":"f_powerbox_laser1","id":"0x1ddf7"}},
     {"type":"Job Step Trigger","name":"t1_waterpump_guard","position":[-11332,-40,3494],"parameters":{"jobName":"Waterpump Destruction","step":["t1_waterpump_guard (starts)"],"object":"0x1deb2","height":[-460,380],"vertices":[[-626,-421],[-391,-645],[625,421],[391,645]]}},
     {"type":"Cutscene Trigger","name":"t1_waterpump_murray_teach","position":[-12652,75,6362],"parameters":{"jobName":"Waterpump Destruction","step":["t1_waterpump_murray_teach (starts)"],"plays":["dialog_f_waterpump_murray_teach"],"object":"0x1deaf","height":[-345,495],"vertices":[[-460,-597],[-166,-735],[461,598],[167,736]]}},
     {"type":"Interaction Point","name":"hb_door_transition_3","position":[-13473,6730,-113],"parameters":{}}

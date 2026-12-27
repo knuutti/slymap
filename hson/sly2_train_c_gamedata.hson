@@ -1,5 +1,6 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Clockwerk lung","position":[6,25878,266],"parameters":{"jobName":"Ride the Iron Horse","object":"c_lung","id":"0xbb19"}},
     {"type":"Cutscene Trigger","name":"t6_train_red_complete","position":[30,362,25224],"parameters":{"jobName":"Ride the Iron Horse","step":["t6_train_red_interior (completes)","t6_train_red_complete (starts)"],"plays":["seq_train_red_complete"],"object":"0xbbbe","height":[13,712],"vertices":[[-480,-440],[480,-440],[480,440],[-480,440]]}},
     {"type":"Cutscene Trigger","name":"vb_exit_to_ext","position":[-315,769,25224],"parameters":{"plays":["seq_exit_to_ext"],"object":"0x85d4","height":[643,895],"vertices":[[-144,-132],[144,-132],[144,132],[-144,132]]}},
     {"type":"Level Exit","name":"exit_to_ext","position":[-315,25224,-3131],"parameters":{}}

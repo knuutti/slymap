@@ -1,5 +1,6 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Clockwerk stomach","position":[4,25929,273],"parameters":{"jobName":"Operation: Choo-Choo","object":"c_stomach","id":"0xc0eb"}},
     {"type":"Cutscene Trigger","name":"t6_heist_rc_chopper_2_intro","position":[6,369,25728],"parameters":{"jobName":"Operation: Choo-Choo","triggeredBy":["Sly"],"step":["t6_heist_train_2 (completes)","t6_heist_rc_chopper_2_intro (starts)"],"plays":["seq_heist_rc_chopper_2_intro"],"object":"0xc0e3","height":[35,703],"vertices":[[-449,-149],[449,-149],[449,150],[-449,150]]}},
     {"type":"Cutscene Trigger","name":"t6_heist_rc_chopper_1_intro","position":[0,390,4618],"parameters":{"jobName":"Operation: Choo-Choo","triggeredBy":["Sly"],"step":["t6_heist_train_1 (completes)","t6_heist_rc_chopper_1_intro (starts)"],"plays":["seq_heist_rc_chopper_1_intro"],"object":"0xc0d3","height":[56,724],"vertices":[[-515,-306],[515,-306],[515,306],[-515,306]]}},
     {"type":"Dialogue Trigger","name":"t6_heist_train_1","position":[0,674,1176],"parameters":{"jobName":"Operation: Choo-Choo","triggeredBy":["Sly"],"step":["t6_heist_train_1 (starts)"],"plays":["seq_heist_train_1_bison_sneak"],"object":"0xc0d2","height":[120,1228],"vertices":[[-840,-306],[840,-306],[840,305],[-840,305]]}},

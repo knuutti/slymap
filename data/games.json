@@ -256,7 +256,8 @@
           "title": "A Starry Eyed Encounter",
           "maps": [
             { "id": "india1", "name": "Rajan's Palace", "location": "Rajan's palace, India", "kind": "hub",
-              "image": "base_img/india1.png", "calib": { "origin": [1973, 1528], "scale": 0.1269, "flip": "y", "rotate": 90 },
+              "image": "base_img/Sly2_Rajans_Palace.png", "calib": { "origin": [5580, 3740], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [10880, 12400],
               "data": ["hson/india1.hson", "hson/sly2_india1_gamedata.hson"] },
             { "id": "sly2-hotel", "name": "Hotel", "kind": "level",
               "image": "base_img/Sly2_Hotel.png", "calib": { "origin": [4340, 5780], "scale": 0.48, "flip": "y", "rotate": 90 },
@@ -395,7 +396,7 @@
             { "id": "sly2-bisons-saw", "name": "Bison's Saw", "kind": "level",
               "image": "base_img/Sly2_Bisons_Saw.png", "calib": { "origin": [3100, 3060], "scale": 0.48, "flip": "y", "rotate": 90 },
               "size": [6120, 6200],
-              "data": [] }
+              "data": ["hson/sly2_bisons_saw_gamedata.hson"] }
           ]
         },
         {
@@ -439,8 +440,12 @@
           "id": "e1", "number": 1,
           "title": "An Opera of Fear",
           "maps": [
-            { "id": "venice", "name": "Venice Hub", "location": "Venice, Italy", "kind": "hub",
+            { "id": "venice", "name": "Venice Hub (night)", "location": "Venice, Italy", "kind": "hub",
               "image": "base_img/venice.png", "calib": { "origin": [1487, 2044], "scale": 0.144, "flip": "y", "rotate": 90 },
+              "data": ["hson/sly3_venice_gamedata.hson"] },
+            { "id": "sly3-venice-hub-day", "name": "Venice Hub (day)", "location": "Venice, Italy", "kind": "hub",
+              "image": "base_img/Sly3_Venice_Hub_day.png", "calib": { "origin": [4340, 5100], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [10880, 11160],
               "data": ["hson/sly3_venice_gamedata.hson"] },
             { "id": "sly3-hazard-room", "name": "Hazard Room", "kind": "level",
               "image": "base_img/Sly3_Hazard_Room.png", "calib": { "origin": [1860, -340], "scale": 0.48, "flip": "y", "rotate": 90 },
@@ -468,8 +473,12 @@
           "id": "e2", "number": 2,
           "title": "Rumble Down Under",
           "maps": [
-            { "id": "outback", "name": "Outback Hub", "location": "Yuendumu, Australia", "kind": "hub",
+            { "id": "outback", "name": "Outback Hub (night)", "location": "Yuendumu, Australia", "kind": "hub",
               "image": "base_img/outback.png", "calib": { "origin": [2159, 1793], "scale": 0.162, "flip": "y", "rotate": 90 },
+              "data": ["hson/sly3_outback_gamedata.hson"] },
+            { "id": "sly3-outback-hub-day", "name": "Outback Hub (day)", "location": "Yuendumu, Australia", "kind": "hub",
+              "image": "base_img/Sly3_Outback_Hub_day.png", "calib": { "origin": [5580, 4420], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [10200, 9920],
               "data": ["hson/sly3_outback_gamedata.hson"] },
               { "id": "sly3-ayers-rock", "name": "Ayer's Rock", "kind": "level",
               "image": "base_img/Sly3_Ayers_Rock.png", "calib": { "origin": [3876.3, 3486.2], "scale": 0.18001, "flip": "y", "rotate": 90 },
@@ -501,8 +510,12 @@
           "id": "e3", "number": 3,
           "title": "Flight of Fancy",
           "maps": [
-            { "id": "holland", "name": "Holland Hub", "location": "Kinderdijk, Netherlands", "kind": "hub",
+            { "id": "holland", "name": "Holland Hub (day)", "location": "Kinderdijk, Netherlands", "kind": "hub",
               "image": "base_img/holland.png", "calib": { "origin": [2309, 1725], "scale": 0.156, "flip": "y", "rotate": 90 },
+              "data": ["hson/sly3_holland_gamedata.hson"] },
+            { "id": "sly3-holland-hub-night", "name": "Holland Hub (night)", "location": "Kinderdijk, Netherlands", "kind": "hub",
+              "image": "base_img/Sly3_Holland_Hub_night.png", "calib": { "origin": [5580, 4420], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [10200, 9920],
               "data": ["hson/sly3_holland_gamedata.hson"] },
             { "id": "sly3-hotel", "name": "Hotel", "kind": "level",
               "image": "base_img/Sly3_Hotel.png", "calib": { "origin": [3100, 2380], "scale": 0.48, "flip": "y", "rotate": 90 },

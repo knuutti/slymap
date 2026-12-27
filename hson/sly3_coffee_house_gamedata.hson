@@ -1,5 +1,11 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Safe 3","position":[-3564,4995,146],"parameters":{"jobName":"Guard Duty","object":"h_wall_safe_3","id":"0x21f1a"}},
+    {"type":"Job Object","name":"Blueprint","position":[-3508,5009,74],"parameters":{"jobName":"Guard Duty","object":"v_blueprint","id":"0x21f24"}},
+    {"type":"Job Object","name":"Safe 2","position":[-2093,-10,211],"parameters":{"jobName":"Guard Duty","object":"h_wall_safe_2","id":"0x16ad2"}},
+    {"type":"Job Object","name":"Blueprint","position":[-2036,10,136],"parameters":{"jobName":"Guard Duty","object":"v_blueprint","id":"0x21ed2"}},
+    {"type":"Job Object","name":"Safe 1","position":[-2093,-5000,216],"parameters":{"jobName":"Guard Duty","object":"h_wall_safe_1","id":"0x16ab8"}},
+    {"type":"Job Object","name":"Blueprint","position":[-2036,-4998,143],"parameters":{"jobName":"Guard Duty","object":"v_blueprint","id":"0x21e9a"}},
     {"type":"Entrance","name":"entrance_disguise_apt3_goal","position":[-3118,5000,-30],"parameters":{"jobName":"Guard Duty"}},
     {"type":"Entrance","name":"entrance_disguise_apt2_goal","position":[-1601,0,51],"parameters":{"jobName":"Guard Duty"}},
     {"type":"Entrance","name":"entrance_disguise_apt1_goal","position":[-1302,-5000,56],"parameters":{"jobName":"Guard Duty"}},

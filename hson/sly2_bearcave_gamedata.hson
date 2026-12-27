@@ -1,5 +1,6 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Radio transmitter","position":[-2105,4435,-697],"parameters":{"jobName":"Bearcave Bugging","object":"c_radio_transmitter","id":"0x8554"}},
     {"type":"Cutscene Trigger","name":"vb_exit_to_ext","position":[-3326,14,2120],"parameters":{"triggeredBy":["the player"],"plays":["0x85d2"],"object":"0x85d4","height":[-46,74],"vertices":[[-184,23],[55,-177],[184,-23],[-54,177]]}}
   ]
 }

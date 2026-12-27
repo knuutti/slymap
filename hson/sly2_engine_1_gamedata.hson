@@ -1,5 +1,13 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Lift switch 7","position":[-1004,-1004,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch7","id":"0x4369"}},
+    {"type":"Job Object","name":"Lift switch 6","position":[-1012,1012,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch6","id":"0x4368"}},
+    {"type":"Job Object","name":"Lift switch 5","position":[1008,1008,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch5","id":"0x4367"}},
+    {"type":"Job Object","name":"Lift switch 4","position":[1004,-1004,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch4","id":"0x4366"}},
+    {"type":"Job Object","name":"Lift switch 3","position":[-761,199,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch3","id":"0x4365"}},
+    {"type":"Job Object","name":"Lift switch 2","position":[-211,768,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch2","id":"0x4364"}},
+    {"type":"Job Object","name":"Lift switch 1","position":[767,206,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch1","id":"0x4363"}},
+    {"type":"Job Object","name":"Lift switch","position":[-204,-767,-172],"parameters":{"jobName":"Bentley/Murray Team Up","object":"a_engine_lift_switch","id":"0x421d"}},
     {"type":"Cutscene Trigger","name":"0x4915","position":[-2157,117,904],"parameters":{"triggeredBy":["the player"],"plays":["0x4917"],"object":"0x4915","height":[-33,267],"vertices":[[-168,-130],[130,-168],[168,130],[-130,167]]}}
   ]
 }

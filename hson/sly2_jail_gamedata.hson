@@ -1,5 +1,13 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Wolf spawner 6","position":[5846,-681,-370],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown6","id":"0x12b43"}},
+    {"type":"Job Object","name":"Wolf spawner 5","position":[2872,-673,-370],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown5","id":"0x12b42"}},
+    {"type":"Job Object","name":"Wolf spawner 4","position":[4318,-3422,-370],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown4","id":"0x12b41"}},
+    {"type":"Job Object","name":"Wolf spawner 3","position":[7309,-3376,-370],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown3","id":"0x12b40"}},
+    {"type":"Job Object","name":"Wolf spawner 2","position":[4346,-528,-370],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown2","id":"0x12b3f"}},
+    {"type":"Job Object","name":"Wolf spawner 1","position":[5733,-637,430],"parameters":{"jobName":"Big House Brawl","object":"p_spawner_wolf_lockdown1","id":"0x12b3e"}},
+    {"type":"Job Object","name":"Hack station","position":[-1671,-134,-622],"parameters":{"object":"p_hack_station","id":"0x6ce7"}},
+    {"type":"Job Object","name":"Security console","position":[31,-971,179],"parameters":{"object":"p_security_console_useable","id":"0x12c0e"}},
     {"type":"Job Step Trigger","name":"t4_heist4_get_to_keypad3","position":[-4588,577,1108],"parameters":{"jobName":"Operation: Trojan Tank","triggeredBy":["Sly"],"step":["t4_heist4_get_to_keypad3 (starts)"],"plays":["seq_heist4_get_to_keypad3_complete"],"object":"0x12c24","height":[387,768],"vertices":[[-216,288],[-187,-307],[216,-287],[188,308]]}},
     {"type":"Job Step Trigger","name":"t4_heist4_get_to_keypad2","position":[604,373,2024],"parameters":{"jobName":"Operation: Trojan Tank","triggeredBy":["Sly"],"step":["t4_heist4_get_to_keypad2 (starts)"],"plays":["seq_heist4_get_to_keypad2_complete"],"object":"0x12c20","height":[182,564],"vertices":[[-379,65],[-140,-358],[378,-64],[139,358]]}},
     {"type":"Job Step Trigger","name":"t4_heist4_get_to_keypad1","position":[-4582,577,2895],"parameters":{"jobName":"Operation: Trojan Tank","triggeredBy":["Sly"],"step":["t4_heist4_get_to_keypad1 (starts)"],"plays":["seq_heist4_get_to_keypad1_complete"],"object":"0x12c19","height":[387,768],"vertices":[[-238,287],[-209,-309],[237,-287],[208,308]]}},

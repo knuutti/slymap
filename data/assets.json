@@ -1044,16 +1044,16 @@
     "preview": "previews/sly2/canada2-e1166e120d.webp"
   },
   "sly2/india1": {
-    "hash": "e422ec9959",
+    "hash": "851d5be7bc",
     "size": [
-      4096,
-      4096
+      10880,
+      12400
     ],
-    "tiles": "tiles/sly2/india1/e422ec9959/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/india1/851d5be7bc/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
-    "levels": 4,
-    "preview": "previews/sly2/india1-e422ec9959.webp"
+    "levels": 6,
+    "preview": "previews/sly2/india1-851d5be7bc.webp"
   },
   "sly2/india2": {
     "hash": "5f3bbcb5b3",
@@ -1739,6 +1739,18 @@
     "levels": 4,
     "preview": "previews/sly3/sly3-hazard-room-fb8bdc1616.webp"
   },
+  "sly3/sly3-holland-hub-night": {
+    "hash": "0d302528d3",
+    "size": [
+      10200,
+      9920
+    ],
+    "tiles": "tiles/sly3/sly3-holland-hub-night/0d302528d3/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-holland-hub-night-0d302528d3.webp"
+  },
   "sly3/sly3-hotel": {
     "hash": "666ea7b8b2",
     "size": [
@@ -1810,6 +1822,18 @@
     "overlap": 2,
     "levels": 6,
     "preview": "previews/sly3/sly3-opera-house-2c329e5e39.webp"
+  },
+  "sly3/sly3-outback-hub-day": {
+    "hash": "b9903fb663",
+    "size": [
+      10200,
+      9920
+    ],
+    "tiles": "tiles/sly3/sly3-outback-hub-day/b9903fb663/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-outback-hub-day-b9903fb663.webp"
   },
   "sly3/sly3-palace": {
     "hash": "8586867b01",
@@ -1930,6 +1954,18 @@
     "overlap": 2,
     "levels": 6,
     "preview": "previews/sly3/sly3-underwater-shipwreck-b647de4dfb.webp"
+  },
+  "sly3/sly3-venice-hub-day": {
+    "hash": "9a93e3d9ef",
+    "size": [
+      10880,
+      11160
+    ],
+    "tiles": "tiles/sly3/sly3-venice-hub-day/9a93e3d9ef/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly3/sly3-venice-hub-day-9a93e3d9ef.webp"
   },
   "sly3/venice": {
     "hash": "a327fc13ce",

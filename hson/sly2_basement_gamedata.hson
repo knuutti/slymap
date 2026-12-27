@@ -1,5 +1,9 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Computer","position":[323,-850,933],"parameters":{"jobName":"Boardroom Brawl","object":"i_computer_brawl_left","id":"0x19c63"}},
+    {"type":"Job Object","name":"Computer","position":[1954,-1060,927],"parameters":{"jobName":"Boardroom Brawl","object":"i_computer_brawl_right","id":"0x19c65"}},
+    {"type":"Job Object","name":"Lever","position":[3015,484,422],"parameters":{"jobName":"Boardroom Brawl","object":"i_lever_vault","id":"0x19d12"}},
+    {"type":"Vault","name":"Vault","position":[2858,-4,310],"parameters":{"object":"vault","id":"0x4746"}},
     {"type":"Cutscene Trigger","name":"t2_boardroom_brawl_intro","position":[2054,95,-1696],"parameters":{"jobName":"Boardroom Brawl","step":["t2_boardroom_brawl_intro (starts)"],"plays":["seq_boardroom_brawl_enter_basement","dialog_e2_boardroom_brawl_intro"],"object":"0x19d05","height":[-143,334],"vertices":[[-488,-921],[108,-1036],[488,920],[-108,1036]]}},
     {"type":"Event Trigger","name":"vb_brawl_victory_guards","position":[584,1196,15],"parameters":{"jobName":"Boardroom Brawl","plays":["seq_brawl_control"],"object":"0x19d23","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[872,1520],"vertices":[[-2605,-509],[112,-1603],[2507,-1105],[2507,1112],[81,1580],[-2600,525]]}},
     {"type":"Interaction Point","name":"t2_boardroom_brawl_vault_lever","position":[3031,479,218],"parameters":{"jobName":"Boardroom Brawl","completesOrStarts":["t2_boardroom_brawl_vault_lever"],"startsCutscene":["seq_boardroom_brawl_vault_lever"]}},

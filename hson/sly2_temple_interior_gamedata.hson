@@ -3,6 +3,8 @@
     {"type":"Job Object","name":"Padlock","position":[-12323,11801,1614],"parameters":{"jobName":"Neyla's Secret","startsWithStep":"t3_heartneela_drop_heart","object":"keyhole_padlock","id":"0x17387"}},
     {"type":"Job Object","name":"Padlock","position":[-12331,11816,1688],"parameters":{"jobName":"Neyla's Secret","startsWithStep":"t3_heartneela_drop_heart","object":"keyhole_padlock","id":"0x17389"}},
     {"type":"Objective Marker","name":"recon spy entrance","position":[-10554,11560,431],"parameters":{"jobName":"Spice Room Recon","startsWithStep":"t3_recon_spy_entrance","object":"mission_interior_waypoint","id":"0x17213"}},
+    {"type":"Job Object","name":"Spice grinder","position":[-7701,-4158,-1778],"parameters":{"jobName":"Spice Grinder Destruction","object":"i_grinder_vault","id":"0x162b0"}},
+    {"type":"Vault","name":"Vault","position":[2082,9884,2043],"parameters":{"object":"vault","id":"0x4746"}},
     {"type":"Cutscene Trigger","name":"0x170a5","position":[5841,2300,11202],"parameters":{"plays":["0x170a7"],"object":"0x170a5","height":[2068,2533],"vertices":[[-251,-249],[249,-251],[251,249],[-249,251]]}},
     {"type":"Event Trigger","name":"vb_return_4_camera","position":[-5742,-646,2174],"parameters":{"triggeredBy":["the player"],"plays":["seq_e3_int_return_4_in_cam"],"object":"0x170b1","height":[-1351,59],"vertices":[[-432,-156],[-208,-410],[110,-129],[433,158],[209,412],[-115,125]]}},
     {"type":"Cutscene Trigger","name":"0x170d1","position":[-9082,1865,9965],"parameters":{"plays":["0x170c9"],"object":"0x170d1","height":[1385,2346],"vertices":[[-416,203],[-369,-290],[436,-203],[349,290]]}},

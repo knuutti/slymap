@@ -2,6 +2,7 @@
   "objects": [
     {"type":"Objective Marker","name":"frame a steal item","position":[904,2590,757],"parameters":{"jobName":"Frame Team Iceland","startsWithStep":"t3_frame_a_steal_item","object":"mission_interior_waypoint","id":"0x16f23"}},
     {"type":"Objective Marker","name":"frame b distract","position":[-350,17,147],"parameters":{"jobName":"Frame Team Belgium","startsWithStep":"t3_frame_b_distract","object":"mission_interior_waypoint","id":"0x16f17"}},
+    {"type":"Job Object","name":"Handkerchief","position":[389,579,-8],"parameters":{"jobName":"Frame Team Belgium","object":"h_hanky","id":"0x19f17"}},
     {"type":"Cutscene Trigger","name":"t3_muggshot_hotel_dialog_tree","position":[-1344,-22,2058],"parameters":{"jobName":"Beauty and the Beast","step":["t3_muggshot_hotel_dialog_tree (starts)"],"plays":["0xcb7"],"object":"0x16f50","height":[-444,401],"vertices":[[-560,-369],[443,-552],[515,380],[-397,543]]}},
     {"type":"Dialogue Trigger","name":"0x16f22","position":[-1756,710,2838],"parameters":{"plays":["0xc17"],"object":"0x16f22","height":[382,1039],"vertices":[[-448,-126],[126,-447],[447,127],[-127,448]]}},
     {"type":"Cutscene Trigger","name":"t3_frame_a_hotel_to_sewer","position":[-4082,465,2695],"parameters":{"jobName":"Frame Team Iceland","step":["t3_frame_a_traverse_hotel_to_sewer (completes)"],"plays":["0xc1d"],"object":"0x16f24","height":[340,590],"vertices":[[-159,-14],[48,-153],[158,14],[-49,154]]}},

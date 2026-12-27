@@ -1,6 +1,7 @@
 {
   "objects": [
     {"type":"Objective Marker","name":"recon switch slowdown","position":[375,2664,323],"parameters":{"jobName":"Blimp HQ Recon","startsWithStep":"t8_recon_switch_slowdown","object":"mission_interior_waypoint","id":"0x43ea"}},
+    {"type":"Job Object","name":"Slowdown console","position":[320,2732,19],"parameters":{"jobName":"Blimp HQ Recon","object":"a_switch_slowdown_console","id":"0x4302"}},
     {"type":"Cutscene Trigger","name":"vb_spytarget_nla_arp","position":[4205,229,62],"parameters":{"jobName":"Blimp HQ Recon","triggeredBy":["Sly"],"step":["t8_recon_spycam_spot_neyla (starts)"],"plays":["seq_recon_spot_neyla"],"object":"0x43e4","height":[-271,730],"vertices":[[-278,-561],[278,-561],[278,562],[-278,562]]}},
     {"type":"Interaction Point","name":"t8_recon_switch_slowdown","position":[375,2664,183],"parameters":{"jobName":"Blimp HQ Recon","completesOrStarts":["t8_recon_switch_slowdown"],"startsCutscene":["seq_recon_switch_slowdown"]}}
   ]

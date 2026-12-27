@@ -1,5 +1,7 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Pillar to pound 3","position":[-3807,-7384,-1324],"parameters":{"jobName":"Spelunking","startsWithStep":"t2_bridge_cave_pound_2","object":"o_pillar_pound_3","id":"0x1cf8a"}},
+    {"type":"Job Object","name":"Pillar to pound","position":[2476,-1269,-1761],"parameters":{"jobName":"Spelunking","object":"o_pillar_pound_single","id":"0x1cfb0"}},
     {"type":"Cutscene Trigger","name":"vb_bridge_boss_outside","position":[-766,132,-8669],"parameters":{"jobName":"Spelunking","plays":["seq_bridge_cave_miniboss"],"object":"0x1ce61","note":"Reacts to what is inside the area (guards or thrown items), not just to walking in","height":[-687,952],"vertices":[[-3552,-968],[1570,-3330],[3552,967],[-1570,3330]]}},
     {"type":"Cutscene Trigger","name":"t2_bridge_cave_miniboss_intro","position":[-1652,277,-8106],"parameters":{"jobName":"Spelunking","step":["t2_bridge_cave_miniboss_intro (starts)"],"plays":["0xa51"],"object":"0x1cf77","height":[15,539],"vertices":[[-441,-313],[32,-539],[440,313],[-33,540]]}},
     {"type":"Job Step Trigger","name":"t2_bridge_cave_pound_2_intro","position":[-1935,161,-6738],"parameters":{"jobName":"Spelunking","step":["t2_bridge_cave_pound_2_intro (starts)"],"plays":["0xa4d"],"object":"0x1cfa2","height":[-597,920],"vertices":[[-625,326],[-89,-698],[624,-325],[89,699]]}},

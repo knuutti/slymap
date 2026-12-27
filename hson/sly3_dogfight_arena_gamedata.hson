@@ -1,5 +1,12 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Power-up 3","position":[13754,-2144,-146],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_powerup_dispenser3","id":"0x16e98"}},
+    {"type":"Job Object","name":"Power-up 2","position":[-12949,-1581,-146],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_powerup_dispenser2","id":"0x16e97"}},
+    {"type":"Job Object","name":"Power-up 1","position":[747,1631,619],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_powerup_dispenser1","id":"0x16e96"}},
+    {"type":"Job Object","name":"Ammo crate 4","position":[-12,-230,1155],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_ammo_crate4","id":"0x3e5b"}},
+    {"type":"Job Object","name":"Ammo crate 3","position":[-15,-10938,140],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_ammo_crate3","id":"0x3e5a"}},
+    {"type":"Job Object","name":"Ammo crate 2","position":[-3133,12404,80],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_ammo_crate2","id":"0x3e59"}},
+    {"type":"Job Object","name":"Ammo crate 1","position":[8112,10028,77],"parameters":{"jobName":"ACES Semi-finals","object":"h_biplane_ammo_crate1","id":"0x3e58"}},
     {"type":"Dialogue Trigger","name":"vb_barn_flythrough","position":[-65,940,-253],"parameters":{"jobName":"ACES Semi-finals","plays":["seq_semifinals_fly_through_barn"],"object":"0x16c6e","height":[215,1666],"vertices":[[-1110,-305],[821,-808],[1110,305],[-821,807]]}},
     {"type":"Entrance","name":"entrance_default","position":[-1930,382,870],"parameters":{}},
     {"type":"Entrance","name":"entrance_dogfight_from_ext","position":[-1930,382,870],"parameters":{}},

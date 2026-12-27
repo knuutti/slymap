@@ -1,5 +1,7 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Generator","position":[-867,560,5765],"parameters":{"object":"c_generator_lighthouse","id":"0x81da"}},
+    {"type":"Job Object","name":"Hack station","position":[1545,102,951],"parameters":{"object":"p_hack_station","id":"0x6ce7"}},
     {"type":"Cutscene Trigger","name":"0x8b12","position":[1160,1006,1794],"parameters":{"triggeredBy":["the player"],"plays":["0x8b10"],"object":"0x8b12","height":[930,1083],"vertices":[[-288,-203],[-68,-346],[289,204],[69,346]]}},
     {"type":"Dialogue Trigger","name":"t7_lighthouse_bison_pa","position":[-17,4545,18],"parameters":{"jobName":"Lighthouse Break In","step":["t7_lighthouse_bison_pa (starts)"],"plays":["seq_lighthouse_bison_pa"],"object":"0x8313","height":[3445,5645],"vertices":[[-1100,-1100],[1100,-1100],[1100,1100],[-1100,1100]]}},
     {"type":"Cutscene Trigger","name":"vb_hatch_exit","position":[-56,6387,65],"parameters":{"triggeredBy":["the player"],"plays":["0x8c2c"],"object":"0x8c30","height":[6200,6574],"vertices":[[-165,11],[-12,-165],[165,-12],[11,165]]}},

@@ -1,5 +1,7 @@
 {
   "objects": [
+    {"type":"Job Object","name":"Treasure chest","position":[5569,-5048,46],"parameters":{"jobName":"X Marks the Spot","object":"p_chest_island","id":"0xb9f0"}},
+    {"type":"Job Object","name":"Statue","position":[12396,3016,606],"parameters":{"jobName":"X Marks the Spot","object":"p_statue_island_map","id":"0xb3ff"}},
     {"type":"Job Step Trigger","name":"t5_treasure_map_close","position":[12540,934,2731],"parameters":{"jobName":"X Marks the Spot","triggeredBy":["Sly"],"step":["t5_treasure_map_close (starts)"],"plays":["0xfcb"],"object":"0xb667","height":[451,1417],"vertices":[[-966,0],[-683,-684],[0,-967],[683,-684],[966,0],[683,683],[0,966],[-683,683]]}},
     {"type":"Event Trigger","name":"vb_treasure_correct_pacing","position":[10943,839,1681],"parameters":{"jobName":"X Marks the Spot","triggeredBy":["Sly"],"plays":["seq_treasure_map_lipflap"],"object":"0xb669","height":[-616,2295],"vertices":[[-1065,-86],[-183,-1053],[644,548],[605,591]]}},
     {"type":"Event Trigger","name":"seq_treasure_map_lipflap","position":[4879,2381,3950],"parameters":{"jobName":"X Marks the Spot","plays":["seq_treasure_map_lipflap"],"object":"0xb66b","height":[-1039,5802],"vertices":[[-13257,6153],[-6153,-13256],[13257,-6153],[6153,13257]]}},

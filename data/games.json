@@ -656,7 +656,7 @@
               "image": "base_img/Sly4_Paris_Sewers.png", 
               "calib": { "origin": [5578.7, 3742.7], "scale": 23.984, "rotate": 90 },
               "size": [6800, 8680],
-              "data": ["hson/sly4_paris_sewers.hson"] 
+              "data": ["hson/sly4_paris_sewers.hson", "hson/sly4_paris_sewers_gamedata.hson"] 
             },
             { 
               "id": "sly4-paris-blimp", "name": "Paris Blimp","kind": "level",

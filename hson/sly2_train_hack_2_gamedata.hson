@@ -1,0 +1,102 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    533,
+    1888,
+    25000
+   ],
+   "parameters": {
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    853,
+    2162,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x15875",
+    "yaw": 45
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    1923,
+    2348,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x15877",
+    "yaw": -135
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2786,
+    1346,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x137bd",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    1521,
+    1632,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x137bf",
+    "yaw": -45
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    1035,
+    1632,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x137c1",
+    "yaw": -135
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    146,
+    884,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6ca2",
+    "yaw": -103
+   }
+  }
+ ]
+}

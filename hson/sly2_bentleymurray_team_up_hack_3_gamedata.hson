@@ -1,0 +1,106 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    591,
+    25000,
+    5143
+   ],
+   "parameters": {
+    "length": 702,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -703,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    591,
+    25000,
+    5028
+   ],
+   "parameters": {
+    "length": 702,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -703,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mega gunship spawner",
+   "position": [
+    1679,
+    9660,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_gunship_generator",
+    "id": "0x6c4e",
+    "yaw": -180,
+    "spawns": "Mega gunship"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mega gunship spawner",
+   "position": [
+    1679,
+    9458,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_gunship_generator",
+    "id": "0x6c67",
+    "yaw": -180,
+    "spawns": "Mega gunship"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    264,
+    4594,
+    25000
+   ],
+   "parameters": {
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    440,
+    9908,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6c6b",
+    "yaw": 90
+   }
+  }
+ ]
+}

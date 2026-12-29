@@ -1,0 +1,429 @@
+{
+ "type": "Locations",
+ "game": "sly3",
+ "objects": [
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -702,
+    -600,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x130c7",
+    "yaw": 0,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -702,
+    600,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x130d3",
+    "yaw": 0,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Carrier",
+   "position": [
+    0,
+    595,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_carrier",
+    "id": "0x1c08b",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Carrier",
+   "position": [
+    0,
+    -516,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_carrier",
+    "id": "0x1c08e",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Force Field",
+   "name": "Force field",
+   "position": [
+    -613,
+    1,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_gate",
+    "id": "0x1c090",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    -370,
+    1000,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c092",
+    "yaw": -45,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    -370,
+    -1000,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c094",
+    "yaw": 45,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    -799,
+    0,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x12052",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    3536,
+    805,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x1c096",
+    "yaw": -90,
+    "spawns": "Gunship"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    3536,
+    -805,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x1c098",
+    "yaw": 90,
+    "spawns": "Gunship"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2960,
+    780,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1c09a",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2960,
+    -776,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1c09c",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Dreadnought",
+   "position": [
+    3121,
+    0,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_dreadnought",
+    "id": "0x1c09e",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2656,
+    25000,
+    309
+   ],
+   "parameters": {
+    "length": 710,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      23,
+      -23
+     ],
+     [
+      46,
+      -47
+     ],
+     [
+      68,
+      -73
+     ],
+     [
+      88,
+      -102
+     ],
+     [
+      106,
+      -134
+     ],
+     [
+      121,
+      -171
+     ],
+     [
+      131,
+      -206
+     ],
+     [
+      138,
+      -244
+     ],
+     [
+      143,
+      -283
+     ],
+     [
+      144,
+      -323
+     ],
+     [
+      143,
+      -362
+     ],
+     [
+      138,
+      -400
+     ],
+     [
+      130,
+      -436
+     ],
+     [
+      117,
+      -473
+     ],
+     [
+      99,
+      -507
+     ],
+     [
+      78,
+      -537
+     ],
+     [
+      54,
+      -566
+     ],
+     [
+      27,
+      -594
+     ],
+     [
+      -1,
+      -621
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2598,
+    25000,
+    176
+   ],
+   "parameters": {
+    "length": 404,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      26,
+      -27
+     ],
+     [
+      50,
+      -58
+     ],
+     [
+      69,
+      -97
+     ],
+     [
+      78,
+      -133
+     ],
+     [
+      82,
+      -172
+     ],
+     [
+      81,
+      -212
+     ],
+     [
+      74,
+      -248
+     ],
+     [
+      62,
+      -279
+     ],
+     [
+      45,
+      -306
+     ],
+     [
+      23,
+      -330
+     ],
+     [
+      0,
+      -353
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2508,
+    25000,
+    178
+   ],
+   "parameters": {
+    "length": 422,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      -21
+     ],
+     [
+      47,
+      -44
+     ],
+     [
+      67,
+      -70
+     ],
+     [
+      83,
+      -100
+     ],
+     [
+      93,
+      -136
+     ],
+     [
+      98,
+      -175
+     ],
+     [
+      96,
+      -215
+     ],
+     [
+      88,
+      -251
+     ],
+     [
+      73,
+      -282
+     ],
+     [
+      52,
+      -308
+     ],
+     [
+      28,
+      -332
+     ],
+     [
+      0,
+      -354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    5306,
+    0,
+    25000
+   ],
+   "parameters": {
+    "object": "entrance_windmill_hack_board",
+    "id": "0x16ca1"
+   }
+  }
+ ]
+}

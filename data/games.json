@@ -302,7 +302,43 @@
             { "id": "sly2-prison-vault", "name": "Prison Vault", "kind": "level",
               "image": "base_img/Sly2_Prison_Vault.png", "calib": { "origin": [1860, 1020], "scale": 0.48, "flip": "y", "rotate": 90 },
               "size": [2040, 3720],
-              "data": ["hson/sly2_prison_vault_gamedata.hson"] }
+              "data": ["hson/sly2_prison_vault_gamedata.hson"] },
+            { "id": "sly2-train-hack-1", "name": "Train Hack 1", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_1.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_1_gamedata.hson"] },
+            { "id": "sly2-train-hack-2", "name": "Train Hack 2", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_2.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_2_gamedata.hson"] },
+            { "id": "sly2-train-hack-3", "name": "Train Hack 3", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_3.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_3_gamedata.hson"] },
+            { "id": "sly2-train-hack-4", "name": "Train Hack 4", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_4.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_4_gamedata.hson"] },
+            { "id": "sly2-train-hack-5", "name": "Train Hack 5", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_5.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_5_gamedata.hson"] },
+            { "id": "sly2-train-hack-6", "name": "Train Hack 6", "kind": "hack",
+              "image": "base_img/Sly2_Train_Hack_6.png", "calib": { "origin": [5580, 3740], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [7480, 9920],
+              "data": ["hson/sly2_train_hack_6_gamedata.hson"] },
+            { "id": "sly2-operation-trojan-tank-hack-1", "name": "Operation: Trojan Tank Hack 1", "kind": "hack",
+              "image": "base_img/Sly2_Operation_Trojan_Tank_Hack_1.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [5440, 6200],
+              "data": ["hson/sly2_operation_trojan_tank_hack_1_gamedata.hson"] },
+            { "id": "sly2-operation-trojan-tank-hack-2", "name": "Operation: Trojan Tank Hack 2", "kind": "hack",
+              "image": "base_img/Sly2_Operation_Trojan_Tank_Hack_2.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [5440, 6200],
+              "data": ["hson/sly2_operation_trojan_tank_hack_2_gamedata.hson"] },
+            { "id": "sly2-operation-trojan-tank-hack-3", "name": "Operation: Trojan Tank Hack 3", "kind": "hack",
+              "image": "base_img/Sly2_Operation_Trojan_Tank_Hack_3.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [5440, 6200],
+              "data": ["hson/sly2_operation_trojan_tank_hack_3_gamedata.hson"] }
           ]
         },
         {
@@ -344,7 +380,23 @@
             { "id": "sly2-mojo-crypt-4", "name": "Mojo Crypt 4", "kind": "level",
               "image": "base_img/Sly2_Mojo_Crypt_4.png", "calib": { "origin": [5580, 13260], "scale": 0.48, "flip": "y", "rotate": 90 },
               "size": [2040, 3720],
-              "data": ["hson/sly2_ewokwater_gamedata.hson"] }
+              "data": ["hson/sly2_ewokwater_gamedata.hson"] },
+            { "id": "sly2-crypt-hack-1", "name": "Crypt Hack 1", "kind": "hack",
+              "image": "base_img/Sly2_Crypt_Hack_1.png", "calib": { "origin": [6820, 7820], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [8840, 7440],
+              "data": ["hson/sly2_crypt_hack_1_gamedata.hson"] },
+            { "id": "sly2-crypt-hack-2", "name": "Crypt Hack 2", "kind": "hack",
+              "image": "base_img/Sly2_Crypt_Hack_2.png", "calib": { "origin": [6820, 7820], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [8840, 7440],
+              "data": ["hson/sly2_crypt_hack_2_gamedata.hson"] },
+            { "id": "sly2-crypt-hack-3", "name": "Crypt Hack 3", "kind": "hack",
+              "image": "base_img/Sly2_Crypt_Hack_3.png", "calib": { "origin": [6820, 7820], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [8840, 7440],
+              "data": ["hson/sly2_crypt_hack_3_gamedata.hson"] },
+            { "id": "sly2-operation-high-road-hack", "name": "Operation: High Road Hack", "kind": "hack",
+              "image": "base_img/Sly2_Operation_High_Road_Hack.png", "calib": { "origin": [-620, 5780], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [5440, 6200],
+              "data": ["hson/sly2_operation_high_road_hack_gamedata.hson"] }
           ]
         },
         {
@@ -400,7 +452,19 @@
             { "id": "sly2-bisons-saw", "name": "Bison's Saw", "kind": "level",
               "image": "base_img/Sly2_Bisons_Saw.png", "calib": { "origin": [3100, 3060], "scale": 0.48, "flip": "y", "rotate": 90 },
               "size": [6120, 6200],
-              "data": ["hson/sly2_bisons_saw_gamedata.hson"] }
+              "data": ["hson/sly2_bisons_saw_gamedata.hson"] },
+            { "id": "sly2-boat-hack-1", "name": "Boat Hack 1", "kind": "hack",
+              "image": "base_img/Sly2_Boat_Hack_1.png", "calib": { "origin": [6820, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [4760, 8680],
+              "data": ["hson/sly2_boat_hack_1_gamedata.hson"] },
+            { "id": "sly2-boat-hack-2", "name": "Boat Hack 2", "kind": "hack",
+              "image": "base_img/Sly2_Boat_Hack_2.png", "calib": { "origin": [6820, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [4760, 8680],
+              "data": ["hson/sly2_boat_hack_2_gamedata.hson"] },
+            { "id": "sly2-boat-hack-3", "name": "Boat Hack 3", "kind": "hack",
+              "image": "base_img/Sly2_Boat_Hack_3.png", "calib": { "origin": [6820, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [4760, 8680],
+              "data": ["hson/sly2_boat_hack_3_gamedata.hson"] }
           ]
         },
         {
@@ -430,7 +494,19 @@
             { "id": "sly2-clockla", "name": "Clock-La", "kind": "level",
               "image": "base_img/Sly2_ClockLa.png", "calib": { "origin": [3100, 3060], "scale": 0.24, "flip": "y", "rotate": 90 },
               "size": [6120, 6200],
-              "data": [] }
+              "data": [] },
+            { "id": "sly2-bentleymurray-team-up-hack-1", "name": "Bentley/Murray Team Up Hack 1", "kind": "hack",
+              "image": "base_img/Sly2_BentleyMurray_Team_Up_Hack_1.png", "calib": { "origin": [1860, 3060], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6120, 11160],
+              "data": ["hson/sly2_bentleymurray_team_up_hack_1_gamedata.hson"] },
+            { "id": "sly2-bentleymurray-team-up-hack-2", "name": "Bentley/Murray Team Up Hack 2", "kind": "hack",
+              "image": "base_img/Sly2_BentleyMurray_Team_Up_Hack_2.png", "calib": { "origin": [1860, 3060], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6120, 11160],
+              "data": ["hson/sly2_bentleymurray_team_up_hack_2_gamedata.hson"] },
+            { "id": "sly2-bentleymurray-team-up-hack-3", "name": "Bentley/Murray Team Up Hack 3", "kind": "hack",
+              "image": "base_img/Sly2_BentleyMurray_Team_Up_Hack_3.png", "calib": { "origin": [1860, 3060], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6120, 11160],
+              "data": ["hson/sly2_bentleymurray_team_up_hack_3_gamedata.hson"] }
           ]
         }
       ]
@@ -545,7 +621,23 @@
             { "id": "sly3-dogfight-arena", "name": "Dogfight Arena", "kind": "level",
               "image": "base_img/Sly3_Dogfight_Arena.png", "calib": { "origin": [8060, 5780], "scale": 0.16, "flip": "y", "rotate": 90 },
               "size": [11560, 14880],
-              "data": ["hson/sly3_dogfight_arena_gamedata.hson"] }
+              "data": ["hson/sly3_dogfight_arena_gamedata.hson"] },
+            { "id": "sly3-windmill-hack-1", "name": "Windmill Hack 1", "kind": "hack",
+              "image": "base_img/Sly3_Windmill_Hack_1.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_windmill_hack_1_gamedata.hson"] },
+            { "id": "sly3-windmill-hack-2", "name": "Windmill Hack 2", "kind": "hack",
+              "image": "base_img/Sly3_Windmill_Hack_2.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_windmill_hack_2_gamedata.hson"] },
+            { "id": "sly3-windmill-hack-3", "name": "Windmill Hack 3", "kind": "hack",
+              "image": "base_img/Sly3_Windmill_Hack_3.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_windmill_hack_3_gamedata.hson"] },
+            { "id": "sly3-windmill-hack-4", "name": "Windmill Hack 4", "kind": "hack",
+              "image": "base_img/Sly3_Windmill_Hack_4.png", "calib": { "origin": [3100, 2380], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6800, 6200],
+              "data": ["hson/sly3_windmill_hack_4_gamedata.hson"] }
           ]
         },
         {
@@ -583,7 +675,15 @@
             { "id": "sly3-treasure-temple", "name": "Treasure Temple", "kind": "level",
               "image": "base_img/Sly3_Treasure_Temple.png", "calib": { "origin": [1860, 3740], "scale": 0.36, "flip": "y", "rotate": 90 },
               "size": [6120, 3720],
-              "data": ["hson/sly3_treasure_temple_gamedata.hson"] }
+              "data": ["hson/sly3_treasure_temple_gamedata.hson"] },
+            { "id": "sly3-grapple-cam-break-in-hack", "name": "Grapple-Cam Break-in Hack", "kind": "hack",
+              "image": "base_img/Sly3_Grapple-Cam_Break-in_Hack.png", "calib": { "origin": [6820, 3060], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6120, 9920],
+              "data": ["hson/sly3_grapple_cam_break_in_hack_gamedata.hson"] },
+            { "id": "sly3-laptop-retrieval-hack", "name": "Laptop Retrieval Hack", "kind": "hack",
+              "image": "base_img/Sly3_Laptop_Retrieval_Hack.png", "calib": { "origin": [6820, 3060], "scale": 0.6, "flip": "y", "rotate": 90 },
+              "size": [6120, 9920],
+              "data": ["hson/sly3_laptop_retrieval_hack_gamedata.hson"] }
           ]
         },
         {
@@ -632,6 +732,36 @@
               "image": "base_img/Sly3_Underwater.png", "calib": { "origin": [15500, 3060], "scale": 0.18, "flip": "y", "rotate": 90 },
               "size": [18360, 27280],
               "data": ["hson/sly3_underwater_gamedata.hson"] }
+          ]
+        },
+        {
+          "id": "hackathon",
+          "title": "Hackathon",
+          "maps": [
+            { "id": "sly3-hackathon-board-1", "name": "Hackathon Board 1", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Board_1.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_board_1_gamedata.hson"] },
+            { "id": "sly3-hackathon-board-2", "name": "Hackathon Board 2", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Board_2.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_board_2_gamedata.hson"] },
+            { "id": "sly3-hackathon-board-3", "name": "Hackathon Board 3", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Board_3.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_board_3_gamedata.hson"] },
+            { "id": "sly3-hackathon-board-4", "name": "Hackathon Board 4", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Board_4.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_board_4_gamedata.hson"] },
+            { "id": "sly3-hackathon-board-5", "name": "Hackathon Board 5", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Board_5.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_board_5_gamedata.hson"] },
+            { "id": "sly3-hackathon-boss-arena", "name": "Hackathon Boss Arena", "kind": "hack",
+              "image": "base_img/Sly3_Hackathon_Boss_Arena.png", "calib": { "origin": [3100, 2380], "scale": 0.9, "flip": "y", "rotate": 90 },
+              "size": [4760, 6200],
+              "data": ["hson/sly3_hackathon_boss_arena_gamedata.hson"] }
           ]
         }
       ]

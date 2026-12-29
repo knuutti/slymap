@@ -1,0 +1,284 @@
+{
+ "type": "Locations",
+ "game": "sly3",
+ "objects": [
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    699,
+    973,
+    25007
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x12047",
+    "yaw": -120
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -690,
+    974,
+    25007
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1204c",
+    "yaw": -60
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -1414,
+    -256,
+    25007
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1204e",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    1411,
+    -254,
+    25007
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x12050",
+    "yaw": 180
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    0,
+    1567,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x12052",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Force Field",
+   "name": "Force field",
+   "position": [
+    1,
+    1236,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_gate",
+    "id": "0x1205a",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Yellow lock",
+   "position": [
+    1262,
+    485,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1206d",
+    "yaw": -150,
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Yellow lock",
+   "position": [
+    -1255,
+    504,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1207a",
+    "yaw": -30,
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Yellow key",
+   "position": [
+    1198,
+    -1794,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x1207c",
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Yellow key",
+   "position": [
+    -1202,
+    -1794,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x12086",
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Boss with rotating shields",
+   "position": [
+    -3,
+    -259,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_prince",
+    "id": "0x10bf4",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    301,
+    25006,
+    -6652
+   ],
+   "parameters": {
+    "length": 604,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -604,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Spinner",
+   "position": [
+    1006,
+    -5574,
+    25013
+   ],
+   "parameters": {
+    "object": "hack_spinner",
+    "id": "0x120d9",
+    "yaw": 30
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Spinner",
+   "position": [
+    -1009,
+    -5575,
+    25013
+   ],
+   "parameters": {
+    "object": "hack_spinner",
+    "id": "0x120de",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Spinner",
+   "position": [
+    -9,
+    -5930,
+    25013
+   ],
+   "parameters": {
+    "object": "hack_spinner",
+    "id": "0x120e0",
+    "yaw": -30
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    449,
+    -4564,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x120e9",
+    "yaw": -137,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    -449,
+    -4564,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x120eb",
+    "yaw": -43,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Pink key",
+   "position": [
+    753,
+    -5586,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x120ed",
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Pink key",
+   "position": [
+    -754,
+    -5576,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x120ef",
+    "color": "pink"
+   }
+  }
+ ]
+}

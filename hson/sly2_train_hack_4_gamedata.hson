@@ -1,0 +1,169 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    -2212,
+    -2136,
+    25000
+   ],
+   "parameters": {
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -850,
+    25000,
+    -1050
+   ],
+   "parameters": {
+    "length": 500,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -850,
+    25000,
+    -1150
+   ],
+   "parameters": {
+    "length": 500,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -850,
+    25000,
+    -1250
+   ],
+   "parameters": {
+    "length": 500,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      500,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -2284,
+    -388,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x15867",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -2186,
+    -813,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x15869",
+    "yaw": 45
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -526,
+    -2076,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1586b",
+    "yaw": 135
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    -1172,
+    -2074,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1586d",
+    "yaw": 45
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    -900,
+    118,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0xfc52",
+    "yaw": -5
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -1713,
+    -2314,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x1586f",
+    "yaw": 90,
+    "spawns": "Enemy"
+   }
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    236,
+    2800,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x6c77",
+    "yaw": -90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    552,
+    25000,
+    4065
+   ],
+   "parameters": {
+    "length": 629,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -629,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    597,
+    25000,
+    3997
+   ],
+   "parameters": {
+    "length": 720,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -719,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    1646,
+    3982,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c82",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1158,
+    3985,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c85",
+    "yaw": 177
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    2282,
+    3700,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c87",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1659,
+    3700,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c89",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    1646,
+    4159,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c8b",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1806,
+    3700,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c8d",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    1505,
+    4076,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6c8f",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    2129,
+    3700,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c91",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1158,
+    4160,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6c93",
+    "yaw": 177
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    1519,
+    3340,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x6c95",
+    "yaw": -180,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -1047,
+    3340,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x6c99",
+    "yaw": 0,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    -1036,
+    4064,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6c9b",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    230,
+    1543,
+    25000
+   ],
+   "parameters": {
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    238,
+    4182,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6ca2",
+    "yaw": 90
+   }
+  }
+ ]
+}

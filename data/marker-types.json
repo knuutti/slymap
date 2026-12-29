@@ -140,5 +140,16 @@
   "Hall Exit":      { "color": "#3cb44b" },
   "Entry Point":    { "color": "#aaffc3" },
   "Level Door":     { "color": "#911eb4" },
-  "Switch":         { "color": "#42d4f4" }
+  "Switch":         { "color": "#42d4f4" },
+  "Hack Enemy Spawner": { "color": "#1e90ff" },
+  "Hack Turret": { "color": "#ff3b30" },
+  "Hack Large Enemy": { "color": "#b00020" },
+  "Hack Hazard": { "color": "#ff9f1c" },
+  "Hack Bead Barrier": { "color": "#ff6b6b" },
+  "Hack Force Field": { "color": "#42d4f4" },
+  "Hack Color Lock": { "color": "#f032e6" },
+  "Hack Color Key": { "color": "#ffe119" },
+  "Hack Port": { "color": "#3cb44b" },
+  "Hack Ship Start": { "color": "#ffffff" },
+  "Hack Power-up Spot": { "color": "#ffd34d" }
 }

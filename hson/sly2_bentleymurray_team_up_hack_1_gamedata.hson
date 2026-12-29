@@ -1,0 +1,232 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    891,
+    723,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6ca8",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    1106,
+    725,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6caa",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    1172,
+    -593,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cac",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    1175,
+    -793,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cae",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -380,
+    125,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cb0",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -610,
+    125,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cb2",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1376,
+    958,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cb4",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Mega turret",
+   "position": [
+    -1377,
+    1134,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_mega_turret",
+    "id": "0x6cb6",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    594,
+    25000,
+    821
+   ],
+   "parameters": {
+    "length": 723,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -723,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    1395,
+    25000,
+    347
+   ],
+   "parameters": {
+    "length": 799,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -799,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -108,
+    25000,
+    358
+   ],
+   "parameters": {
+    "length": 797,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      -798
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -806,
+    25000,
+    347
+   ],
+   "parameters": {
+    "length": 798,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -798,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    -732,
+    576,
+    25000
+   ],
+   "parameters": {
+    "yaw": 45
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    236,
+    1254,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6cc3",
+    "yaw": 90
+   }
+  }
+ ]
+}

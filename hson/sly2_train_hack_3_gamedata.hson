@@ -1,0 +1,284 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    -2235,
+    2351,
+    25000
+   ],
+   "parameters": {
+    "yaw": -45
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -1244,
+    25000,
+    1006
+   ],
+   "parameters": {
+    "length": 641,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      35
+     ],
+     [
+      1,
+      71
+     ],
+     [
+      6,
+      108
+     ],
+     [
+      16,
+      147
+     ],
+     [
+      32,
+      186
+     ],
+     [
+      51,
+      220
+     ],
+     [
+      74,
+      253
+     ],
+     [
+      101,
+      285
+     ],
+     [
+      131,
+      315
+     ],
+     [
+      162,
+      340
+     ],
+     [
+      195,
+      361
+     ],
+     [
+      227,
+      377
+     ],
+     [
+      260,
+      387
+     ],
+     [
+      293,
+      393
+     ],
+     [
+      326,
+      396
+     ],
+     [
+      361,
+      397
+     ],
+     [
+      397,
+      396
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -1171,
+    25000,
+    1007
+   ],
+   "parameters": {
+    "length": 517,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      36
+     ],
+     [
+      3,
+      72
+     ],
+     [
+      10,
+      111
+     ],
+     [
+      26,
+      150
+     ],
+     [
+      44,
+      183
+     ],
+     [
+      68,
+      215
+     ],
+     [
+      96,
+      245
+     ],
+     [
+      126,
+      271
+     ],
+     [
+      157,
+      292
+     ],
+     [
+      188,
+      306
+     ],
+     [
+      220,
+      315
+     ],
+     [
+      252,
+      319
+     ],
+     [
+      286,
+      320
+     ],
+     [
+      320,
+      320
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    -1100,
+    25000,
+    1005
+   ],
+   "parameters": {
+    "length": 404,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      37
+     ],
+     [
+      5,
+      76
+     ],
+     [
+      20,
+      117
+     ],
+     [
+      39,
+      149
+     ],
+     [
+      64,
+      180
+     ],
+     [
+      92,
+      207
+     ],
+     [
+      123,
+      228
+     ],
+     [
+      153,
+      241
+     ],
+     [
+      184,
+      248
+     ],
+     [
+      216,
+      250
+     ],
+     [
+      250,
+      250
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    -568,
+    718,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x6c6b",
+    "yaw": -50
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -480,
+    1440,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x13798",
+    "yaw": 90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    -1291,
+    625,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator",
+    "id": "0x1379a",
+    "yaw": -180,
+    "spawns": "Enemy"
+   }
+  }
+ ]
+}

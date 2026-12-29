@@ -1,0 +1,206 @@
+{
+ "type": "Locations",
+ "game": "sly2",
+ "objects": [
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    923,
+    -855,
+    25000
+   ],
+   "parameters": {
+    "yaw": 45
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2729,
+    25000,
+    -983
+   ],
+   "parameters": {
+    "length": 465,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      39
+     ],
+     [
+      0,
+      78
+     ],
+     [
+      0,
+      116
+     ],
+     [
+      0,
+      155
+     ],
+     [
+      0,
+      194
+     ],
+     [
+      0,
+      233
+     ],
+     [
+      0,
+      271
+     ],
+     [
+      0,
+      310
+     ],
+     [
+      0,
+      349
+     ],
+     [
+      0,
+      387
+     ],
+     [
+      0,
+      426
+     ],
+     [
+      0,
+      465
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2646,
+    25000,
+    -983
+   ],
+   "parameters": {
+    "length": 465,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      39
+     ],
+     [
+      0,
+      78
+     ],
+     [
+      0,
+      116
+     ],
+     [
+      0,
+      155
+     ],
+     [
+      0,
+      194
+     ],
+     [
+      0,
+      233
+     ],
+     [
+      0,
+      271
+     ],
+     [
+      0,
+      310
+     ],
+     [
+      0,
+      349
+     ],
+     [
+      0,
+      387
+     ],
+     [
+      0,
+      426
+     ],
+     [
+      0,
+      465
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2020,
+    333,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x15885",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    3150,
+    934,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0xfcbf",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    696,
+    555,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0xad74",
+    "yaw": -140
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    1518,
+    48,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0xad77",
+    "yaw": 90
+   }
+  }
+ ]
+}

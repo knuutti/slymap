@@ -1,0 +1,883 @@
+{
+ "type": "Locations",
+ "game": "sly3",
+ "objects": [
+  {
+   "type": "Hack Force Field",
+   "name": "Force field",
+   "position": [
+    -613,
+    1,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_gate",
+    "id": "0x1c0ce",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    743,
+    25000,
+    1212
+   ],
+   "parameters": {
+    "length": 477,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -5,
+      -49
+     ],
+     [
+      -16,
+      -85
+     ],
+     [
+      -32,
+      -111
+     ],
+     [
+      -52,
+      -129
+     ],
+     [
+      -75,
+      -142
+     ],
+     [
+      -106,
+      -151
+     ],
+     [
+      -138,
+      -154
+     ],
+     [
+      -170,
+      -150
+     ],
+     [
+      -201,
+      -140
+     ],
+     [
+      -223,
+      -127
+     ],
+     [
+      -242,
+      -108
+     ],
+     [
+      -258,
+      -80
+     ],
+     [
+      -270,
+      -42
+     ],
+     [
+      -277,
+      9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    464,
+    25000,
+    -1199
+   ],
+   "parameters": {
+    "length": 478,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      6,
+      49
+     ],
+     [
+      17,
+      85
+     ],
+     [
+      33,
+      112
+     ],
+     [
+      53,
+      130
+     ],
+     [
+      75,
+      142
+     ],
+     [
+      106,
+      151
+     ],
+     [
+      139,
+      154
+     ],
+     [
+      171,
+      151
+     ],
+     [
+      201,
+      141
+     ],
+     [
+      224,
+      128
+     ],
+     [
+      243,
+      108
+     ],
+     [
+      260,
+      80
+     ],
+     [
+      273,
+      42
+     ],
+     [
+      283,
+      -9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    1532,
+    25000,
+    -862
+   ],
+   "parameters": {
+    "length": 482,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -19,
+      38
+     ],
+     [
+      -34,
+      71
+     ],
+     [
+      -43,
+      100
+     ],
+     [
+      -47,
+      127
+     ],
+     [
+      -46,
+      154
+     ],
+     [
+      -39,
+      190
+     ],
+     [
+      -26,
+      228
+     ],
+     [
+      -9,
+      263
+     ],
+     [
+      13,
+      293
+     ],
+     [
+      32,
+      312
+     ],
+     [
+      55,
+      327
+     ],
+     [
+      83,
+      338
+     ],
+     [
+      118,
+      348
+     ],
+     [
+      162,
+      357
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    1694,
+    25000,
+    520
+   ],
+   "parameters": {
+    "length": 482,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      -42,
+      11
+     ],
+     [
+      -75,
+      23
+     ],
+     [
+      -103,
+      36
+     ],
+     [
+      -125,
+      51
+     ],
+     [
+      -145,
+      70
+     ],
+     [
+      -167,
+      99
+     ],
+     [
+      -186,
+      134
+     ],
+     [
+      -200,
+      171
+     ],
+     [
+      -208,
+      207
+     ],
+     [
+      -209,
+      234
+     ],
+     [
+      -204,
+      261
+     ],
+     [
+      -194,
+      290
+     ],
+     [
+      -177,
+      322
+     ],
+     [
+      -155,
+      360
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Gravity well",
+   "position": [
+    69,
+    0,
+    25003
+   ],
+   "parameters": {
+    "object": "hack_gravity_well",
+    "id": "0x1c0dc",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    77,
+    1268,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x168b2",
+    "yaw": -90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    1049,
+    -1271,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x168b4",
+    "yaw": 90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    77,
+    -1271,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x130c7",
+    "yaw": 90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner",
+   "position": [
+    1049,
+    1268,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x130d3",
+    "yaw": -90,
+    "spawns": "Enemy"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Yellow lock",
+   "position": [
+    -383,
+    980,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c0e1",
+    "yaw": -45,
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Yellow lock",
+   "position": [
+    -579,
+    792,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c0e3",
+    "yaw": -45,
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    -374,
+    -983,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c0e5",
+    "yaw": 45,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Pink lock",
+   "position": [
+    -571,
+    -803,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_lock",
+    "id": "0x1c0e7",
+    "yaw": 45,
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Yellow key",
+   "position": [
+    1629,
+    -687,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x1c0e9",
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Yellow key",
+   "position": [
+    600,
+    -1151,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x1c0eb",
+    "color": "yellow"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Pink key",
+   "position": [
+    600,
+    1147,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x1c0ed",
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Pink key",
+   "position": [
+    1629,
+    700,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_color_key",
+    "id": "0x1c0ef",
+    "color": "pink"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Port",
+   "position": [
+    -799,
+    0,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "id": "0x12052",
+    "yaw": -180
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    3618,
+    -11,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1c0f2",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    4046,
+    -690,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1c0f4",
+    "yaw": 90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2847,
+    -622,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1c0f6",
+    "yaw": 20
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    3409,
+    -326,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x12047",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    3409,
+    335,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1204c",
+    "yaw": 0
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    4046,
+    690,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x1204e",
+    "yaw": -90
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Turret",
+   "position": [
+    2847,
+    629,
+    25001
+   ],
+   "parameters": {
+    "object": "hack_turret",
+    "id": "0x12050",
+    "yaw": -20
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2508,
+    25000,
+    178
+   ],
+   "parameters": {
+    "length": 422,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      24,
+      -21
+     ],
+     [
+      47,
+      -44
+     ],
+     [
+      67,
+      -70
+     ],
+     [
+      83,
+      -100
+     ],
+     [
+      93,
+      -136
+     ],
+     [
+      98,
+      -175
+     ],
+     [
+      96,
+      -215
+     ],
+     [
+      88,
+      -251
+     ],
+     [
+      73,
+      -282
+     ],
+     [
+      52,
+      -308
+     ],
+     [
+      28,
+      -332
+     ],
+     [
+      0,
+      -354
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2656,
+    25000,
+    309
+   ],
+   "parameters": {
+    "length": 710,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      23,
+      -23
+     ],
+     [
+      46,
+      -47
+     ],
+     [
+      68,
+      -73
+     ],
+     [
+      88,
+      -102
+     ],
+     [
+      106,
+      -134
+     ],
+     [
+      121,
+      -171
+     ],
+     [
+      131,
+      -206
+     ],
+     [
+      138,
+      -244
+     ],
+     [
+      143,
+      -283
+     ],
+     [
+      144,
+      -323
+     ],
+     [
+      143,
+      -362
+     ],
+     [
+      138,
+      -400
+     ],
+     [
+      130,
+      -436
+     ],
+     [
+      116,
+      -473
+     ],
+     [
+      99,
+      -507
+     ],
+     [
+      78,
+      -537
+     ],
+     [
+      54,
+      -566
+     ],
+     [
+      27,
+      -594
+     ],
+     [
+      -1,
+      -621
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Bead barrier",
+   "position": [
+    2598,
+    25000,
+    176
+   ],
+   "parameters": {
+    "length": 404,
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      26,
+      -27
+     ],
+     [
+      50,
+      -58
+     ],
+     [
+      69,
+      -97
+     ],
+     [
+      78,
+      -133
+     ],
+     [
+      82,
+      -172
+     ],
+     [
+      81,
+      -212
+     ],
+     [
+      74,
+      -248
+     ],
+     [
+      62,
+      -279
+     ],
+     [
+      44,
+      -306
+     ],
+     [
+      23,
+      -330
+     ],
+     [
+      -1,
+      -353
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Slow enemy spawner",
+   "position": [
+    3080,
+    -892,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x1c0ff",
+    "yaw": 105,
+    "spawns": "Slow enemy"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Slow enemy spawner",
+   "position": [
+    3080,
+    891,
+    25000
+   ],
+   "parameters": {
+    "object": "hack_generator_generic",
+    "id": "0x1c101",
+    "yaw": -105,
+    "spawns": "Slow enemy"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Ship start",
+   "position": [
+    5306,
+    0,
+    25000
+   ],
+   "parameters": {
+    "object": "entrance_windmill_hack_board",
+    "id": "0x16ca1"
+   }
+  }
+ ]
+}

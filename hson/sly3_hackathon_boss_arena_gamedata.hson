@@ -1,0 +1,305 @@
+{
+ "type": "Locations",
+ "game": "sly3",
+ "objects": [
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner group",
+   "position": [
+    -1549,
+    -46,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_generator_multi",
+    "id": "0x168ba"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner group",
+   "position": [
+    1551,
+    54,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_generator_multi",
+    "id": "0x168b8"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner group",
+   "position": [
+    1,
+    1504,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_generator_multi",
+    "id": "0x168b6"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Enemy spawner group",
+   "position": [
+    1,
+    -1596,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_generator_multi",
+    "id": "0x168ad"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -949,
+    904,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168ed"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -349,
+    904,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168eb"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    351,
+    904,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168e9"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    951,
+    904,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168e7"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -949,
+    304,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168e5"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -349,
+    304,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168e3"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    351,
+    304,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168e1"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    951,
+    304,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168df"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -949,
+    -396,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168dd"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -349,
+    -396,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168db"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    351,
+    -396,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168d9"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    951,
+    -396,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168d7"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -949,
+    -996,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168d5"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    -349,
+    -996,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168d3"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    351,
+    -996,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168d1"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power-up spot",
+   "position": [
+    951,
+    -996,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_powerup",
+    "id": "0x168ca"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Dock A",
+   "position": [
+    -1599,
+    704,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_dock",
+    "id": "0x168bd"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Dock B",
+   "position": [
+    -1599,
+    -796,
+    -10
+   ],
+   "parameters": {
+    "object": "hack_dock",
+    "id": "0x168c8"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Boss",
+   "position": [
+    750,
+    0,
+    -19
+   ],
+   "parameters": {
+    "object": "hack_mp_boss",
+    "id": "0x168a1"
+   }
+  }
+ ]
+}

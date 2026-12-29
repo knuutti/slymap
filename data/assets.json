@@ -2292,16 +2292,16 @@
     "preview": "previews/sly4/sly4-england-circus-tent-e699b95cc5.webp"
   },
   "sly4/sly4-england-dragon-lair": {
-    "hash": "03a9b5d93a",
+    "hash": "be41248f0b",
     "size": [
       8160,
       8680
     ],
-    "tiles": "tiles/sly4/sly4-england-dragon-lair/03a9b5d93a/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly4/sly4-england-dragon-lair/be41248f0b/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly4/sly4-england-dragon-lair-03a9b5d93a.webp"
+    "preview": "previews/sly4/sly4-england-dragon-lair-be41248f0b.webp"
   },
   "sly4/sly4-england-shoemaker": {
     "hash": "3ea21774a1",
@@ -2352,16 +2352,16 @@
     "preview": "previews/sly4/sly4-england-ward-9ca39639ef.webp"
   },
   "sly4/sly4-ice-age-arena": {
-    "hash": "e43275a849",
+    "hash": "ed117684e6",
     "size": [
       10200,
       7440
     ],
-    "tiles": "tiles/sly4/sly4-ice-age-arena/e43275a849/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly4/sly4-ice-age-arena/ed117684e6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly4/sly4-ice-age-arena-e43275a849.webp"
+    "preview": "previews/sly4/sly4-ice-age-arena-ed117684e6.webp"
   },
   "sly4/sly4-ice-age-hunting-grounds": {
     "hash": "b14883b2fc",
@@ -2412,16 +2412,16 @@
     "preview": "previews/sly4/sly4-ice-age-rock-cliff-a5ceadcf2c.webp"
   },
   "sly4/sly4-ice-age-village": {
-    "hash": "560c55e0f0",
+    "hash": "40b73a6d6e",
     "size": [
       12920,
       21080
     ],
-    "tiles": "tiles/sly4/sly4-ice-age-village/560c55e0f0/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly4/sly4-ice-age-village/40b73a6d6e/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 7,
-    "preview": "previews/sly4/sly4-ice-age-village-560c55e0f0.webp"
+    "preview": "previews/sly4/sly4-ice-age-village-40b73a6d6e.webp"
   },
   "sly4/sly4-japan-bridge": {
     "hash": "bf33d3c0af",

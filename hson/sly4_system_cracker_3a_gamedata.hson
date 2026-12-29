@@ -1,0 +1,698 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    53.86,
+    -52.18,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship01"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    7.73,
+    -45.24,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier010"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.89,
+    -46.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier011"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.9,
+    -43.61,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier012"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.1,
+    -50.52,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier013"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    7.73,
+    -31.39,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier026"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.89,
+    -33.03,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier027"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.9,
+    -29.76,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier028"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.11,
+    -47.06,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier029"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -22.28,
+    -48.7,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier030"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    35.87,
+    -0.22,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    15.66,
+    -90.26,
+    0.74
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    31.37,
+    -90.26,
+    0.74
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    43.89,
+    -7.01,
+    0.74
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    43.89,
+    6.19,
+    0.74
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA04"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    71.87,
+    -0.21,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_Lock01"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -54.16,
+    3.29,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB07"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -54.16,
+    -59.09,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB08"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    35.85,
+    -76.48,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchB01"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.1,
+    -53.98,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier01"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.11,
+    -57.26,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier02"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -22.26,
+    -55.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier03"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -22.27,
+    -62.55,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier04"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.1,
+    -64.18,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier05"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -25.1,
+    -60.91,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier06"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.9,
+    -36.68,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier07"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    4.89,
+    -39.95,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier08"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    7.72,
+    -38.31,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier09"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    11.84,
+    -76.42,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    -30.15,
+    -27.9,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    71.86,
+    -21.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship02"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    23.84,
+    -27.91,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship04"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Tank garage",
+   "position": [
+    -60.15,
+    -27.89,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_GarageTank01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -54.16,
+    3.27,
+    1.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -54.16,
+    -58.98,
+    1.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm02"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpaceship_01",
+   "position": [
+    53.86,
+    0.0,
+    -52.18
+   ],
+   "parameters": {
+    "object": "TriggerSpaceship_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.1,
+      -1.86
+     ],
+     [
+      1.11,
+      -1.86
+     ],
+     [
+      1.11,
+      1.85
+     ],
+     [
+      -1.1,
+      1.85
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTank_01",
+   "position": [
+    -60.12,
+    -0.0,
+    -27.65
+   ],
+   "parameters": {
+    "object": "TriggerTank_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.1,
+      -1.85
+     ],
+     [
+      1.11,
+      -1.85
+     ],
+     [
+      1.11,
+      1.86
+     ],
+     [
+      -1.1,
+      1.86
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerKeyError_01",
+   "position": [
+    11.84,
+    0.0,
+    -76.42
+   ],
+   "parameters": {
+    "object": "TriggerKeyError_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.07,
+      -1.91
+     ],
+     [
+      1.08,
+      -1.91
+     ],
+     [
+      1.08,
+      1.91
+     ],
+     [
+      -1.07,
+      1.91
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC03AExit",
+   "position": [
+    35.48,
+    0.0,
+    -0.16
+   ],
+   "parameters": {
+    "object": "TriggerSC03AExit",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.08,
+      -1.9
+     ],
+     [
+      1.08,
+      -1.9
+     ],
+     [
+      1.08,
+      1.91
+     ],
+     [
+      -1.08,
+      1.91
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC03DroneSwarm",
+   "position": [
+    -35.79,
+    5.7,
+    0.66
+   ],
+   "parameters": {
+    "object": "TriggerSC03DroneSwarm",
+    "height": [
+     1.3,
+     10.1
+    ],
+    "vertices": [
+     [
+      -2.79,
+      -13.53
+     ],
+     [
+      2.78,
+      -13.53
+     ],
+     [
+      2.78,
+      13.52
+     ],
+     [
+      -2.79,
+      13.52
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC03Key01",
+   "position": [
+    71.87,
+    0.0,
+    -0.21
+   ],
+   "parameters": {
+    "object": "TriggerSC03Key01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -4.68,
+      -4.19
+     ],
+     [
+      4.67,
+      -4.19
+     ],
+     [
+      4.67,
+      4.19
+     ],
+     [
+      -4.68,
+      4.19
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialTankSwitch",
+   "position": [
+    23.54,
+    0.0,
+    -64.29
+   ],
+   "parameters": {
+    "object": "TriggerTutorialTankSwitch",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -9.19,
+      -8.57
+     ],
+     [
+      9.18,
+      -8.57
+     ],
+     [
+      9.18,
+      8.56
+     ],
+     [
+      -9.19,
+      8.56
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01",
+   "position": [
+    -24.2,
+    5.7,
+    -0.35
+   ],
+   "parameters": {
+    "object": "TriggerCPU01",
+    "height": [
+     1.3,
+     10.1
+    ],
+    "vertices": [
+     [
+      -2.78,
+      -13.53
+     ],
+     [
+      2.79,
+      -13.53
+     ],
+     [
+      2.79,
+      13.52
+     ],
+     [
+      -2.78,
+      13.52
+     ]
+    ]
+   }
+  }
+ ]
+}

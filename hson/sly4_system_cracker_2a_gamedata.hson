@@ -1,0 +1,598 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    171.43,
+    -162.93,
+    5.55
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship01"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    219.45,
+    -128.29,
+    5.57
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA04"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    211.47,
+    -121.56,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    211.47,
+    -134.54,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    162.19,
+    -152.51,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA09"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    171.45,
+    -93.64,
+    5.55
+   ],
+   "parameters": {
+    "object": "INST_Lock01"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    171.44,
+    -128.32,
+    5.55
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA01"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    135.44,
+    -149.09,
+    5.55
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey01"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    -30.16,
+    -17.45,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder01"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    135.44,
+    -107.49,
+    5.55
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder04"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    76.54,
+    -41.71,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    64.54,
+    -69.43,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship02"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    64.54,
+    -62.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship03"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    58.53,
+    -93.67,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship04"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    180.68,
+    -152.62,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA010"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    133.8,
+    -138.81,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA014"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    144.79,
+    -145.44,
+    5.91
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA015"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -60.18,
+    6.81,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_Default"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    52.54,
+    -6.79,
+    0.72
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -19.14,
+    -17.31,
+    0.72
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    23.74,
+    -35.22,
+    0.72
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpaceship_01",
+   "position": [
+    171.44,
+    5.55,
+    -162.93
+   ],
+   "parameters": {
+    "object": "TriggerSpaceship_01",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -2.37,
+      -2.53
+     ],
+     [
+      2.37,
+      -2.53
+     ],
+     [
+      2.37,
+      2.54
+     ],
+     [
+      -2.37,
+      2.54
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeeder_01",
+   "position": [
+    -30.16,
+    0.0,
+    -17.45
+   ],
+   "parameters": {
+    "object": "TriggerSpeeder_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      2.54
+     ],
+     [
+      -2.37,
+      2.54
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialTransform",
+   "position": [
+    -30.16,
+    0.0,
+    -17.45
+   ],
+   "parameters": {
+    "object": "TriggerTutorialTransform",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -3.25,
+      -3.29
+     ],
+     [
+      3.25,
+      -3.29
+     ],
+     [
+      3.25,
+      3.29
+     ],
+     [
+      -3.25,
+      3.29
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeeder_04",
+   "position": [
+    135.44,
+    5.55,
+    -107.49
+   ],
+   "parameters": {
+    "object": "TriggerSpeeder_04",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      2.53
+     ],
+     [
+      -2.37,
+      2.53
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC02Key01",
+   "position": [
+    171.45,
+    5.55,
+    -93.64
+   ],
+   "parameters": {
+    "object": "TriggerSC02Key01",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -4.61,
+      -4.11
+     ],
+     [
+      4.62,
+      -4.11
+     ],
+     [
+      4.62,
+      4.1
+     ],
+     [
+      -4.61,
+      4.1
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerKeyError_01",
+   "position": [
+    135.44,
+    5.55,
+    -149.09
+   ],
+   "parameters": {
+    "object": "TriggerKeyError_01",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -2.31,
+      -2.05
+     ],
+     [
+      2.3,
+      -2.05
+     ],
+     [
+      2.3,
+      2.05
+     ],
+     [
+      -2.31,
+      2.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialSpeeder",
+   "position": [
+    -34.4,
+    0.0,
+    26.88
+   ],
+   "parameters": {
+    "object": "TriggerTutorialSpeeder",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -8.24,
+      -18.04
+     ],
+     [
+      8.23,
+      -18.04
+     ],
+     [
+      8.23,
+      18.04
+     ],
+     [
+      -8.24,
+      18.04
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialSpeederDanger",
+   "position": [
+    67.85,
+    0.0,
+    -11.02
+   ],
+   "parameters": {
+    "object": "TriggerTutorialSpeederDanger",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -11.41
+     ],
+     [
+      1.7,
+      -11.41
+     ],
+     [
+      1.7,
+      11.41
+     ],
+     [
+      -1.69,
+      11.41
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialSwitch",
+   "position": [
+    154.19,
+    5.55,
+    -127.97
+   ],
+   "parameters": {
+    "object": "TriggerTutorialSwitch",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -22.6
+     ],
+     [
+      1.7,
+      -22.6
+     ],
+     [
+      1.7,
+      22.59
+     ],
+     [
+      -1.69,
+      22.59
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC02AExit",
+   "position": [
+    219.51,
+    5.55,
+    -128.07
+   ],
+   "parameters": {
+    "object": "TriggerSC02AExit",
+    "height": [
+     1.15,
+     9.95
+    ],
+    "vertices": [
+     [
+      -1.39,
+      -1.69
+     ],
+     [
+      1.4,
+      -1.69
+     ],
+     [
+      1.4,
+      1.69
+     ],
+     [
+      -1.39,
+      1.69
+     ]
+    ]
+   }
+  }
+ ]
+}

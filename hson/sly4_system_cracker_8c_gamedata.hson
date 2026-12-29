@@ -1,0 +1,312 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -24.01,
+    -97.02,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    12.01,
+    -6.92,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_Lock03"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    78.06,
+    -93.6,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA013"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    66.03,
+    -86.64,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA014"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    66.03,
+    -72.74,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA015"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    78.06,
+    -79.7,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA016"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -11.98,
+    -27.74,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA010"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    36.03,
+    -27.74,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA011"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    -29.99,
+    -45.06,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey03"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    24.04,
+    -110.88,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA04"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    12.03,
+    -110.88,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA05"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    17.83,
+    -121.28,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA06"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    29.83,
+    -121.28,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA07"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    52.41,
+    -54.98,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA025"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    52.24,
+    -35.2,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA026"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    11.99,
+    -83.17,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_SpaceShipA03"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -7.36,
+    -116.41,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpaceShipA03Exit",
+   "position": [
+    -24.01,
+    -80.0,
+    -97.02
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpaceShipA03Exit",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      1.39
+     ],
+     [
+      -1.69,
+      1.39
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU07",
+   "position": [
+    13.57,
+    -80.0,
+    -70.85
+   ],
+   "parameters": {
+    "object": "TriggerCPU07",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -15.86,
+      -4.87
+     ],
+     [
+      15.87,
+      -4.87
+     ],
+     [
+      15.87,
+      4.87
+     ],
+     [
+      -15.86,
+      4.87
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08Key03",
+   "position": [
+    12.01,
+    -88.75,
+    -6.92
+   ],
+   "parameters": {
+    "object": "TriggerSC08Key03",
+    "height": [
+     -93.15,
+     -84.35
+    ],
+    "vertices": [
+     [
+      -1.86,
+      -2.79
+     ],
+     [
+      1.87,
+      -2.79
+     ],
+     [
+      1.87,
+      2.79
+     ],
+     [
+      -1.86,
+      2.79
+     ]
+    ]
+   }
+  }
+ ]
+}

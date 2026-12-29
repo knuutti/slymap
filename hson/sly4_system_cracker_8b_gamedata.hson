@@ -1,0 +1,302 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    12.02,
+    -83.17,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA02"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -42.0,
+    -72.73,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB027"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -23.99,
+    -83.12,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB028"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -53.98,
+    -51.91,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB029"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -53.98,
+    -38.05,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB030"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    30.07,
+    -51.91,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB031"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    30.07,
+    -38.05,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB032"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    18.06,
+    -17.28,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB033"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    0.05,
+    -6.89,
+    -39.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB034"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -35.96,
+    -6.89,
+    -39.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_SpaceShipA02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    18.06,
+    -17.28,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA013"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    0.05,
+    -6.89,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA014"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -42.0,
+    -72.75,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA07"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -23.99,
+    -83.14,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA08"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -53.98,
+    -38.05,
+    -39.99
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA010"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    30.07,
+    -51.91,
+    -39.99
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA011"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    30.07,
+    -38.05,
+    -40.86
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA012"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -53.98,
+    -51.91,
+    -39.99
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA09"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    5.6,
+    -72.09,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpaceShipA02Exit",
+   "position": [
+    12.02,
+    -40.0,
+    -83.17
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpaceShipA02Exit",
+    "height": [
+     -44.4,
+     -35.6
+    ],
+    "vertices": [
+     [
+      -2.16,
+      0.37
+     ],
+     [
+      -0.76,
+      -2.05
+     ],
+     [
+      2.17,
+      -0.36
+     ],
+     [
+      0.77,
+      2.06
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08DroneSpaceShipA02",
+   "position": [
+    -36.64,
+    -40.0,
+    -6.95
+   ],
+   "parameters": {
+    "object": "TriggerSC08DroneSpaceShipA02",
+    "height": [
+     -44.4,
+     -35.6
+    ],
+    "vertices": [
+     [
+      -12.36,
+      -1.52
+     ],
+     [
+      -7.49,
+      -9.95
+     ],
+     [
+      12.37,
+      1.52
+     ],
+     [
+      7.5,
+      9.95
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -35.96,
+    -6.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    36.04,
+    -13.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship06"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    0.01,
+    27.76,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship07"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    -35.96,
+    13.9,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship08"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpaceShipA01Exit",
+   "position": [
+    -35.96,
+    0.0,
+    -6.88
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpaceShipA01Exit",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      1.39
+     ],
+     [
+      -1.69,
+      1.39
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01",
+   "position": [
+    -0.03,
+    0.0,
+    -15.04
+   ],
+   "parameters": {
+    "object": "TriggerCPU01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -15.86,
+      -4.87
+     ],
+     [
+      15.87,
+      -4.87
+     ],
+     [
+      15.87,
+      4.87
+     ],
+     [
+      -15.86,
+      4.87
+     ]
+    ]
+   }
+  }
+ ]
+}

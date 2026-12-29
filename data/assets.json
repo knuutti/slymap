@@ -1212,40 +1212,40 @@
     "preview": "previews/sly2/sly2-bearcave-e00a7e4db9.webp"
   },
   "sly2/sly2-bentleymurray-team-up-hack-1": {
-    "hash": "39c1ca1374",
+    "hash": "20c1bba198",
     "size": [
-      6120,
-      11160
+      11160,
+      6120
     ],
-    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-1/39c1ca1374/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-1/20c1bba198/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-1-39c1ca1374.webp"
+    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-1-20c1bba198.webp"
   },
   "sly2/sly2-bentleymurray-team-up-hack-2": {
-    "hash": "60a8f6e885",
+    "hash": "99e162d0d7",
     "size": [
-      6120,
-      11160
+      11160,
+      6120
     ],
-    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-2/60a8f6e885/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-2/99e162d0d7/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-2-60a8f6e885.webp"
+    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-2-99e162d0d7.webp"
   },
   "sly2/sly2-bentleymurray-team-up-hack-3": {
-    "hash": "7e64d5bb7a",
+    "hash": "b88ecb43e5",
     "size": [
-      6120,
-      11160
+      11160,
+      6120
     ],
-    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-3/7e64d5bb7a/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-bentleymurray-team-up-hack-3/b88ecb43e5/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-3-7e64d5bb7a.webp"
+    "preview": "previews/sly2/sly2-bentleymurray-team-up-hack-3-b88ecb43e5.webp"
   },
   "sly2/sly2-bisons-saw": {
     "hash": "42e55d7d27",
@@ -1260,40 +1260,40 @@
     "preview": "previews/sly2/sly2-bisons-saw-42e55d7d27.webp"
   },
   "sly2/sly2-boat-hack-1": {
-    "hash": "e901a3d971",
+    "hash": "02799bfa5e",
     "size": [
-      4760,
-      8680
+      8680,
+      4760
     ],
-    "tiles": "tiles/sly2/sly2-boat-hack-1/e901a3d971/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-boat-hack-1/02799bfa5e/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-boat-hack-1-e901a3d971.webp"
+    "preview": "previews/sly2/sly2-boat-hack-1-02799bfa5e.webp"
   },
   "sly2/sly2-boat-hack-2": {
-    "hash": "19c0632e75",
+    "hash": "3017ac3e2b",
     "size": [
-      4760,
-      8680
+      8680,
+      4760
     ],
-    "tiles": "tiles/sly2/sly2-boat-hack-2/19c0632e75/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-boat-hack-2/3017ac3e2b/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-boat-hack-2-19c0632e75.webp"
+    "preview": "previews/sly2/sly2-boat-hack-2-3017ac3e2b.webp"
   },
   "sly2/sly2-boat-hack-3": {
-    "hash": "5b3fe78447",
+    "hash": "5b102a47ec",
     "size": [
-      4760,
-      8680
+      8680,
+      4760
     ],
-    "tiles": "tiles/sly2/sly2-boat-hack-3/5b3fe78447/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-boat-hack-3/5b102a47ec/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-boat-hack-3-5b3fe78447.webp"
+    "preview": "previews/sly2/sly2-boat-hack-3-5b102a47ec.webp"
   },
   "sly2/sly2-burn": {
     "hash": "f013d85252",
@@ -1356,28 +1356,28 @@
     "preview": "previews/sly2/sly2-crypt-hack-1-1d3a6dbaa2.webp"
   },
   "sly2/sly2-crypt-hack-2": {
-    "hash": "13b2cc1cff",
+    "hash": "af48904aa5",
     "size": [
       8840,
       7440
     ],
-    "tiles": "tiles/sly2/sly2-crypt-hack-2/13b2cc1cff/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-crypt-hack-2/af48904aa5/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-crypt-hack-2-13b2cc1cff.webp"
+    "preview": "previews/sly2/sly2-crypt-hack-2-af48904aa5.webp"
   },
   "sly2/sly2-crypt-hack-3": {
-    "hash": "90ecab7085",
+    "hash": "d1562fa9d6",
     "size": [
-      8840,
-      7440
+      7440,
+      8840
     ],
-    "tiles": "tiles/sly2/sly2-crypt-hack-3/90ecab7085/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-crypt-hack-3/d1562fa9d6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-crypt-hack-3-90ecab7085.webp"
+    "preview": "previews/sly2/sly2-crypt-hack-3-d1562fa9d6.webp"
   },
   "sly2/sly2-disco": {
     "hash": "ac084bef89",
@@ -1536,52 +1536,52 @@
     "preview": "previews/sly2/sly2-mulch-f5d71f5653.webp"
   },
   "sly2/sly2-operation-high-road-hack": {
-    "hash": "4473d4d802",
+    "hash": "fa29313acd",
     "size": [
       5440,
       6200
     ],
-    "tiles": "tiles/sly2/sly2-operation-high-road-hack/4473d4d802/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-operation-high-road-hack/fa29313acd/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly2/sly2-operation-high-road-hack-4473d4d802.webp"
+    "preview": "previews/sly2/sly2-operation-high-road-hack-fa29313acd.webp"
   },
   "sly2/sly2-operation-trojan-tank-hack-1": {
-    "hash": "62551a5061",
+    "hash": "f61645574c",
     "size": [
-      5440,
-      6200
+      6200,
+      5440
     ],
-    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-1/62551a5061/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-1/f61645574c/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-1-62551a5061.webp"
+    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-1-f61645574c.webp"
   },
   "sly2/sly2-operation-trojan-tank-hack-2": {
-    "hash": "e68ae5183e",
+    "hash": "468a0c8c64",
     "size": [
-      5440,
-      6200
+      6200,
+      5440
     ],
-    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-2/e68ae5183e/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-2/468a0c8c64/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-2-e68ae5183e.webp"
+    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-2-468a0c8c64.webp"
   },
   "sly2/sly2-operation-trojan-tank-hack-3": {
-    "hash": "41540bb011",
+    "hash": "f10a26e058",
     "size": [
-      5440,
-      6200
+      6200,
+      5440
     ],
-    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-3/41540bb011/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-operation-trojan-tank-hack-3/f10a26e058/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-3-41540bb011.webp"
+    "preview": "previews/sly2/sly2-operation-trojan-tank-hack-3-f10a26e058.webp"
   },
   "sly2/sly2-paris-hub": {
     "hash": "b326899096",
@@ -1692,76 +1692,76 @@
     "preview": "previews/sly2/sly2-train-c-79456f2a2c.webp"
   },
   "sly2/sly2-train-hack-1": {
-    "hash": "42cd2f1dcc",
+    "hash": "72669b9ef2",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-1/42cd2f1dcc/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-1/72669b9ef2/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-1-42cd2f1dcc.webp"
+    "preview": "previews/sly2/sly2-train-hack-1-72669b9ef2.webp"
   },
   "sly2/sly2-train-hack-2": {
-    "hash": "72d78e6720",
+    "hash": "4934c28049",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-2/72d78e6720/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-2/4934c28049/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-2-72d78e6720.webp"
+    "preview": "previews/sly2/sly2-train-hack-2-4934c28049.webp"
   },
   "sly2/sly2-train-hack-3": {
-    "hash": "fbee2a7a70",
+    "hash": "c2ac9c83d5",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-3/fbee2a7a70/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-3/c2ac9c83d5/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-3-fbee2a7a70.webp"
+    "preview": "previews/sly2/sly2-train-hack-3-c2ac9c83d5.webp"
   },
   "sly2/sly2-train-hack-4": {
-    "hash": "b311124c4c",
+    "hash": "b37a78db78",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-4/b311124c4c/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-4/b37a78db78/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-4-b311124c4c.webp"
+    "preview": "previews/sly2/sly2-train-hack-4-b37a78db78.webp"
   },
   "sly2/sly2-train-hack-5": {
-    "hash": "31b7b71f8b",
+    "hash": "7ddd07a27e",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-5/31b7b71f8b/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-5/7ddd07a27e/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-5-31b7b71f8b.webp"
+    "preview": "previews/sly2/sly2-train-hack-5-7ddd07a27e.webp"
   },
   "sly2/sly2-train-hack-6": {
-    "hash": "8ca7f19cb1",
+    "hash": "c5a6a9ae77",
     "size": [
       7480,
       9920
     ],
-    "tiles": "tiles/sly2/sly2-train-hack-6/8ca7f19cb1/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/sly2-train-hack-6/c5a6a9ae77/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/sly2-train-hack-6-8ca7f19cb1.webp"
+    "preview": "previews/sly2/sly2-train-hack-6-c5a6a9ae77.webp"
   },
   "sly2/sly2-voice-crypt-3": {
     "hash": "f0dabde4db",
@@ -1860,16 +1860,16 @@
     "preview": "previews/sly3/pirates-e73de119d2.webp"
   },
   "sly3/sailing": {
-    "hash": "305f689751",
+    "hash": "6e859fdc71",
     "size": [
-      17000,
-      17360
+      17360,
+      17000
     ],
-    "tiles": "tiles/sly3/sailing/305f689751/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sailing/6e859fdc71/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 7,
-    "preview": "previews/sly3/sailing-305f689751.webp"
+    "preview": "previews/sly3/sailing-6e859fdc71.webp"
   },
   "sly3/sly3-ayers-rock": {
     "hash": "2d13b79bcc",
@@ -2028,88 +2028,88 @@
     "preview": "previews/sly3/sly3-gauntlet-c471c302e6.webp"
   },
   "sly3/sly3-grapple-cam-break-in-hack": {
-    "hash": "9760c7b42d",
+    "hash": "69039505e6",
     "size": [
-      6120,
-      9920
+      9920,
+      6120
     ],
-    "tiles": "tiles/sly3/sly3-grapple-cam-break-in-hack/9760c7b42d/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-grapple-cam-break-in-hack/69039505e6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly3/sly3-grapple-cam-break-in-hack-9760c7b42d.webp"
+    "preview": "previews/sly3/sly3-grapple-cam-break-in-hack-69039505e6.webp"
   },
   "sly3/sly3-hackathon-board-1": {
-    "hash": "6e79ebb888",
+    "hash": "7b05ff7c4c",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-board-1/6e79ebb888/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-board-1/7b05ff7c4c/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-board-1-6e79ebb888.webp"
+    "preview": "previews/sly3/sly3-hackathon-board-1-7b05ff7c4c.webp"
   },
   "sly3/sly3-hackathon-board-2": {
-    "hash": "580490cc5b",
+    "hash": "9b049f224b",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-board-2/580490cc5b/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-board-2/9b049f224b/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-board-2-580490cc5b.webp"
+    "preview": "previews/sly3/sly3-hackathon-board-2-9b049f224b.webp"
   },
   "sly3/sly3-hackathon-board-3": {
-    "hash": "e79f5b5584",
+    "hash": "b9c2a3d0f8",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-board-3/e79f5b5584/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-board-3/b9c2a3d0f8/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-board-3-e79f5b5584.webp"
+    "preview": "previews/sly3/sly3-hackathon-board-3-b9c2a3d0f8.webp"
   },
   "sly3/sly3-hackathon-board-4": {
-    "hash": "af98aa806f",
+    "hash": "d4c1e9bab6",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-board-4/af98aa806f/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-board-4/d4c1e9bab6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-board-4-af98aa806f.webp"
+    "preview": "previews/sly3/sly3-hackathon-board-4-d4c1e9bab6.webp"
   },
   "sly3/sly3-hackathon-board-5": {
-    "hash": "4a61e52522",
+    "hash": "6763446c41",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-board-5/4a61e52522/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-board-5/6763446c41/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-board-5-4a61e52522.webp"
+    "preview": "previews/sly3/sly3-hackathon-board-5-6763446c41.webp"
   },
   "sly3/sly3-hackathon-boss-arena": {
-    "hash": "022c70ba9c",
+    "hash": "8327a1f4ff",
     "size": [
       4760,
       6200
     ],
-    "tiles": "tiles/sly3/sly3-hackathon-boss-arena/022c70ba9c/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-hackathon-boss-arena/8327a1f4ff/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly3/sly3-hackathon-boss-arena-022c70ba9c.webp"
+    "preview": "previews/sly3/sly3-hackathon-boss-arena-8327a1f4ff.webp"
   },
   "sly3/sly3-hazard-room": {
     "hash": "e640369914",
@@ -2172,16 +2172,16 @@
     "preview": "previews/sly3/sly3-intro-57f95209c5.webp"
   },
   "sly3/sly3-laptop-retrieval-hack": {
-    "hash": "9abefa7821",
+    "hash": "937cf4fbb5",
     "size": [
-      6120,
-      9920
+      9920,
+      6120
     ],
-    "tiles": "tiles/sly3/sly3-laptop-retrieval-hack/9abefa7821/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly3/sly3-laptop-retrieval-hack/937cf4fbb5/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly3/sly3-laptop-retrieval-hack-9abefa7821.webp"
+    "preview": "previews/sly3/sly3-laptop-retrieval-hack-937cf4fbb5.webp"
   },
   "sly3/sly3-lemonade-bar": {
     "hash": "2217f3ea4c",
@@ -3070,6 +3070,402 @@
     "overlap": 2,
     "levels": 6,
     "preview": "previews/sly4/sly4-spark-runner-7-6411f7b8f8.webp"
+  },
+  "sly4/sly4-system-cracker-1a": {
+    "hash": "9fd834979a",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-1a/9fd834979a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-1a-9fd834979a.webp"
+  },
+  "sly4/sly4-system-cracker-1b": {
+    "hash": "f617493f4f",
+    "size": [
+      2720,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-1b/f617493f4f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-1b-f617493f4f.webp"
+  },
+  "sly4/sly4-system-cracker-1c": {
+    "hash": "59bfd2d4dd",
+    "size": [
+      2720,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-1c/59bfd2d4dd/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-1c-59bfd2d4dd.webp"
+  },
+  "sly4/sly4-system-cracker-1d": {
+    "hash": "c7e960c84d",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-1d/c7e960c84d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-1d-c7e960c84d.webp"
+  },
+  "sly4/sly4-system-cracker-2a": {
+    "hash": "5f01e9d56a",
+    "size": [
+      6120,
+      9920
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-2a/5f01e9d56a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-system-cracker-2a-5f01e9d56a.webp"
+  },
+  "sly4/sly4-system-cracker-2b": {
+    "hash": "7978934503",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-2b/7978934503/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-2b-7978934503.webp"
+  },
+  "sly4/sly4-system-cracker-2c": {
+    "hash": "aa34fe97dd",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-2c/aa34fe97dd/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-2c-aa34fe97dd.webp"
+  },
+  "sly4/sly4-system-cracker-3a": {
+    "hash": "50808c1cc4",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-3a/50808c1cc4/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-3a-50808c1cc4.webp"
+  },
+  "sly4/sly4-system-cracker-3b": {
+    "hash": "43d6141101",
+    "size": [
+      6800,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-3b/43d6141101/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-3b-43d6141101.webp"
+  },
+  "sly4/sly4-system-cracker-3c": {
+    "hash": "704235226e",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-3c/704235226e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-3c-704235226e.webp"
+  },
+  "sly4/sly4-system-cracker-4": {
+    "hash": "7127eca525",
+    "size": [
+      6120,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-4/7127eca525/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-4-7127eca525.webp"
+  },
+  "sly4/sly4-system-cracker-5": {
+    "hash": "40f9a8b25d",
+    "size": [
+      8840,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-5/40f9a8b25d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-system-cracker-5-40f9a8b25d.webp"
+  },
+  "sly4/sly4-system-cracker-7": {
+    "hash": "f0a4db20c7",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-7/f0a4db20c7/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-7-f0a4db20c7.webp"
+  },
+  "sly4/sly4-system-cracker-8a": {
+    "hash": "26f6b36cb7",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8a/26f6b36cb7/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-8a-26f6b36cb7.webp"
+  },
+  "sly4/sly4-system-cracker-8b": {
+    "hash": "383a111d85",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8b/383a111d85/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-8b-383a111d85.webp"
+  },
+  "sly4/sly4-system-cracker-8b-a": {
+    "hash": "c1458603fe",
+    "size": [
+      6120,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8b-a/c1458603fe/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8b-a-c1458603fe.webp"
+  },
+  "sly4/sly4-system-cracker-8b-b": {
+    "hash": "1d82760c02",
+    "size": [
+      2720,
+      7440
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8b-b/1d82760c02/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8b-b-1d82760c02.webp"
+  },
+  "sly4/sly4-system-cracker-8b-c": {
+    "hash": "1a6f4f9668",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8b-c/1a6f4f9668/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8b-c-1a6f4f9668.webp"
+  },
+  "sly4/sly4-system-cracker-8b-d": {
+    "hash": "f079512e22",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8b-d/f079512e22/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8b-d-f079512e22.webp"
+  },
+  "sly4/sly4-system-cracker-8c": {
+    "hash": "4567303030",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8c/4567303030/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8c-4567303030.webp"
+  },
+  "sly4/sly4-system-cracker-8c-a": {
+    "hash": "cd577d96ef",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8c-a/cd577d96ef/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-8c-a-cd577d96ef.webp"
+  },
+  "sly4/sly4-system-cracker-8c-b": {
+    "hash": "5890e23297",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8c-b/5890e23297/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8c-b-5890e23297.webp"
+  },
+  "sly4/sly4-system-cracker-8c-c": {
+    "hash": "6921e8ab54",
+    "size": [
+      3400,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8c-c/6921e8ab54/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8c-c-6921e8ab54.webp"
+  },
+  "sly4/sly4-system-cracker-8c-d": {
+    "hash": "302d47ad9d",
+    "size": [
+      4080,
+      8680
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8c-d/302d47ad9d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-system-cracker-8c-d-302d47ad9d.webp"
+  },
+  "sly4/sly4-system-cracker-8d": {
+    "hash": "8a17ae3265",
+    "size": [
+      5440,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8d/8a17ae3265/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8d-8a17ae3265.webp"
+  },
+  "sly4/sly4-system-cracker-8d-a": {
+    "hash": "6d633fb6ba",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8d-a/6d633fb6ba/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-8d-a-6d633fb6ba.webp"
+  },
+  "sly4/sly4-system-cracker-8d-b": {
+    "hash": "5ddf5474df",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8d-b/5ddf5474df/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8d-b-5ddf5474df.webp"
+  },
+  "sly4/sly4-system-cracker-8d-c": {
+    "hash": "42f9d0155a",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8d-c/42f9d0155a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8d-c-42f9d0155a.webp"
+  },
+  "sly4/sly4-system-cracker-8d-d": {
+    "hash": "8fa6f2e163",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-8d-d/8fa6f2e163/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-8d-d-8fa6f2e163.webp"
+  },
+  "sly4/sly4-system-cracker-9a": {
+    "hash": "7533138db4",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-9a/7533138db4/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-9a-7533138db4.webp"
+  },
+  "sly4/sly4-system-cracker-9b": {
+    "hash": "5f08cc987b",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-9b/5f08cc987b/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-9b-5f08cc987b.webp"
+  },
+  "sly4/sly4-system-cracker-9c": {
+    "hash": "7eff2c1f50",
+    "size": [
+      3400,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-9c/7eff2c1f50/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-system-cracker-9c-7eff2c1f50.webp"
+  },
+  "sly4/sly4-system-cracker-9d": {
+    "hash": "c94e6d5b1e",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/sly4/sly4-system-cracker-9d/c94e6d5b1e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly4/sly4-system-cracker-9d-c94e6d5b1e.webp"
   },
   "sly4/sly4-west-mines": {
     "hash": "e4a1dea4bb",

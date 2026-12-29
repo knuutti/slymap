@@ -1,0 +1,360 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    369.98,
+    10.41,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA19"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    472.05,
+    -27.76,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA02"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    345.97,
+    -58.9,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA03"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    345.98,
+    -24.24,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA04"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    406.02,
+    -10.39,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA05"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    442.04,
+    -10.4,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA07"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    424.03,
+    -27.73,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA09"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    414.07,
+    -58.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA045"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    398.06,
+    -58.81,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA046"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    378.1,
+    3.53,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA047"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    362.09,
+    3.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA048"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    442.04,
+    -45.07,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA011"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    406.02,
+    -45.06,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA013"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    327.98,
+    -41.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA014"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    363.99,
+    -41.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA015"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    442.05,
+    -65.85,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_SpeederA03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    328.28,
+    -62.37,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship011"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    363.63,
+    -62.32,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship012"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    327.99,
+    -20.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship013"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    363.94,
+    -20.82,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship014"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    472.04,
+    -41.62,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship022"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpeederA03Exit",
+   "position": [
+    369.99,
+    -80.0,
+    10.41
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpeederA03Exit",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -1.39
+     ],
+     [
+      1.69,
+      -1.39
+     ],
+     [
+      1.69,
+      1.4
+     ],
+     [
+      -1.69,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpeederA03bEnter",
+   "position": [
+    387.28,
+    -80.0,
+    -71.5
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpeederA03bEnter",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -9.93,
+      -8.85
+     ],
+     [
+      9.92,
+      -8.85
+     ],
+     [
+      9.92,
+      8.85
+     ],
+     [
+      -9.93,
+      8.85
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpeederA03Enter",
+   "position": [
+    442.05,
+    -80.0,
+    -65.85
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpeederA03Enter",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -9.92,
+      -8.85
+     ],
+     [
+      9.93,
+      -8.85
+     ],
+     [
+      9.93,
+      8.85
+     ],
+     [
+      -9.92,
+      8.85
+     ]
+    ]
+   }
+  }
+ ]
+}

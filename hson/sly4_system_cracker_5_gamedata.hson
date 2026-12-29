@@ -1,0 +1,856 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    -3.99,
+    -187.06,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship01"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -4.0,
+    -249.41,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    0.06,
+    -96.94,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -8.01,
+    -55.48,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA04"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    7.51,
+    -55.48,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA05"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    7.51,
+    -131.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA06"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -8.01,
+    -131.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA07"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -19.9,
+    -242.64,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA08"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -2.43,
+    -232.49,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA09"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    42.78,
+    -225.16,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_Lock02"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    24.04,
+    -62.35,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB01"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -24.01,
+    -62.32,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB02"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -40.0,
+    -256.33,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB03"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -40.01,
+    -180.1,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB04"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -36.01,
+    -27.71,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB05"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    36.02,
+    -27.69,
+    0.99
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB06"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    0.01,
+    -117.78,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    -116.78,
+    -180.13,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunshipB01"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    -47.21,
+    -277.13,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey02"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -88.01,
+    -207.84,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA01"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    0.01,
+    -76.2,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    -0.0,
+    -48.48,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship01"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    -76.01,
+    -256.34,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship02"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    14.02,
+    -197.45,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunship03"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    24.0,
+    -96.96,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA01"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    -23.95,
+    -96.96,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA02"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    -0.02,
+    -20.79,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolA03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    24.02,
+    -62.35,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -24.01,
+    -62.32,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -36.01,
+    -27.71,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    36.0,
+    -27.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneSwarm04"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -40.0,
+    -221.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneArena01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -40.0,
+    -256.33,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneArena02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -40.01,
+    -180.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneArena03"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpaceship_01",
+   "position": [
+    -3.99,
+    -0.0,
+    -187.06
+   ],
+   "parameters": {
+    "object": "TriggerSpaceship_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -0.91,
+      -0.96
+     ],
+     [
+      0.9,
+      -0.96
+     ],
+     [
+      0.9,
+      0.97
+     ],
+     [
+      -0.91,
+      0.97
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeeder_01",
+   "position": [
+    -0.07,
+    0.15,
+    -76.14
+   ],
+   "parameters": {
+    "object": "TriggerSpeeder_01",
+    "height": [
+     -4.25,
+     4.55
+    ],
+    "vertices": [
+     [
+      -0.97,
+      -0.91
+     ],
+     [
+      0.96,
+      -0.91
+     ],
+     [
+      0.96,
+      0.9
+     ],
+     [
+      -0.97,
+      0.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_GameGoal",
+   "position": [
+    -3.73,
+    -0.0,
+    -249.98
+   ],
+   "parameters": {
+    "object": "Trigger_GameGoal",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -2.16,
+      0.36
+     ],
+     [
+      -0.77,
+      -2.05
+     ],
+     [
+      2.16,
+      -0.36
+     ],
+     [
+      0.77,
+      2.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerKeyError_01",
+   "position": [
+    -47.21,
+    0.0,
+    -277.13
+   ],
+   "parameters": {
+    "object": "TriggerKeyError_01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.4,
+      -1.69
+     ],
+     [
+      1.39,
+      -1.69
+     ],
+     [
+      1.39,
+      1.69
+     ],
+     [
+      -1.4,
+      1.69
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC05DroneArena",
+   "position": [
+    -100.43,
+    0.0,
+    -207.46
+   ],
+   "parameters": {
+    "object": "TriggerSC05DroneArena",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -2.79,
+      -13.52
+     ],
+     [
+      2.79,
+      -13.52
+     ],
+     [
+      2.79,
+      13.52
+     ],
+     [
+      -2.79,
+      13.52
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC05DroneSwarm",
+   "position": [
+    0.43,
+    0.0,
+    -62.12
+   ],
+   "parameters": {
+    "object": "TriggerSC05DroneSwarm",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -45.34,
+      -4.3
+     ],
+     [
+      45.34,
+      -4.3
+     ],
+     [
+      45.34,
+      4.31
+     ],
+     [
+      -45.34,
+      4.31
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC05Enter",
+   "position": [
+    0.0,
+    0.0,
+    -15.75
+   ],
+   "parameters": {
+    "object": "TriggerSC05Enter",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -44.0,
+      -44.43
+     ],
+     [
+      44.0,
+      -44.43
+     ],
+     [
+      44.0,
+      44.43
+     ],
+     [
+      -44.0,
+      44.43
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC05Key02",
+   "position": [
+    42.78,
+    0.0,
+    -225.16
+   ],
+   "parameters": {
+    "object": "TriggerSC05Key02",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -5.24,
+      -4.81
+     ],
+     [
+      5.23,
+      -4.81
+     ],
+     [
+      5.23,
+      4.81
+     ],
+     [
+      -5.24,
+      4.81
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeederSwitchUI",
+   "position": [
+    0.0,
+    0.0,
+    -110.46
+   ],
+   "parameters": {
+    "object": "TriggerSpeederSwitchUI",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -45.14,
+      -21.88
+     ],
+     [
+      45.14,
+      -21.88
+     ],
+     [
+      45.14,
+      21.89
+     ],
+     [
+      -45.14,
+      21.89
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeederSwitchVO",
+   "position": [
+    0.0,
+    0.0,
+    -110.46
+   ],
+   "parameters": {
+    "object": "TriggerSpeederSwitchVO",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -45.14,
+      -21.88
+     ],
+     [
+      45.14,
+      -21.88
+     ],
+     [
+      45.14,
+      21.89
+     ],
+     [
+      -45.14,
+      21.89
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU03",
+   "position": [
+    -95.11,
+    0.15,
+    -207.71
+   ],
+   "parameters": {
+    "object": "TriggerCPU03",
+    "height": [
+     -4.25,
+     4.55
+    ],
+    "vertices": [
+     [
+      -0.81,
+      -13.52
+     ],
+     [
+      0.81,
+      -13.52
+     ],
+     [
+      0.81,
+      13.53
+     ],
+     [
+      -0.81,
+      13.53
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU07",
+   "position": [
+    -76.29,
+    0.15,
+    -153.11
+   ],
+   "parameters": {
+    "object": "TriggerCPU07",
+    "height": [
+     -4.25,
+     4.55
+    ],
+    "vertices": [
+     [
+      -0.81,
+      -13.52
+     ],
+     [
+      0.81,
+      -13.52
+     ],
+     [
+      0.81,
+      13.52
+     ],
+     [
+      -0.81,
+      13.52
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU08",
+   "position": [
+    -0.5,
+    0.15,
+    -58.76
+   ],
+   "parameters": {
+    "object": "TriggerCPU08",
+    "height": [
+     -4.25,
+     4.55
+    ],
+    "vertices": [
+     [
+      -13.52,
+      -0.81
+     ],
+     [
+      13.53,
+      -0.81
+     ],
+     [
+      13.53,
+      0.8
+     ],
+     [
+      -13.52,
+      0.8
+     ]
+    ]
+   }
+  }
+ ]
+}

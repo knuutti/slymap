@@ -1,0 +1,378 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    113.93,
+    -183.68,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship02"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    149.9,
+    -239.18,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateB01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    157.39,
+    -225.45,
+    -79.47
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA05"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    142.25,
+    -225.45,
+    -79.47
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA06"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    179.46,
+    -235.66,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_Lock02"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    191.92,
+    -235.65,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunshipB05"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    191.92,
+    -242.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunshipB06"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    107.91,
+    -235.65,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunshipB07"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Gunship",
+   "position": [
+    107.91,
+    -242.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyGunshipB08"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    119.92,
+    -235.62,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey02"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    185.93,
+    -183.7,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder02"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    149.68,
+    -149.07,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_C"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Giant gunship",
+   "position": [
+    149.83,
+    -197.61,
+    -79.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_GiantGunship01"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    149.24,
+    -222.49,
+    -78.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpaceship_02",
+   "position": [
+    113.93,
+    -80.0,
+    -183.68
+   ],
+   "parameters": {
+    "object": "TriggerSpaceship_02",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      2.53
+     ],
+     [
+      -2.37,
+      2.53
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSpeeder_02",
+   "position": [
+    186.15,
+    -80.0,
+    -183.95
+   ],
+   "parameters": {
+    "object": "TriggerSpeeder_02",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      -2.54
+     ],
+     [
+      2.37,
+      2.53
+     ],
+     [
+      -2.37,
+      2.53
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC02Key02",
+   "position": [
+    179.63,
+    -80.0,
+    -235.78
+   ],
+   "parameters": {
+    "object": "TriggerSC02Key02",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -4.99,
+      -4.9
+     ],
+     [
+      4.99,
+      -4.9
+     ],
+     [
+      4.99,
+      4.9
+     ],
+     [
+      -4.99,
+      4.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerKeyError_02",
+   "position": [
+    119.92,
+    -80.0,
+    -235.62
+   ],
+   "parameters": {
+    "object": "TriggerKeyError_02",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -2.31,
+      -2.05
+     ],
+     [
+      2.3,
+      -2.05
+     ],
+     [
+      2.3,
+      2.05
+     ],
+     [
+      -2.31,
+      2.05
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_GameGoal",
+   "position": [
+    149.9,
+    -80.0,
+    -239.18
+   ],
+   "parameters": {
+    "object": "Trigger_GameGoal",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.39,
+      -1.69
+     ],
+     [
+      1.4,
+      -1.69
+     ],
+     [
+      1.4,
+      1.69
+     ],
+     [
+      -1.39,
+      1.69
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC02GiantGunship",
+   "position": [
+    149.43,
+    -80.0,
+    -156.38
+   ],
+   "parameters": {
+    "object": "TriggerSC02GiantGunship",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -13.52,
+      -2.79
+     ],
+     [
+      13.52,
+      -2.79
+     ],
+     [
+      13.52,
+      2.78
+     ],
+     [
+      -13.52,
+      2.78
+     ]
+    ]
+   }
+  }
+ ]
+}

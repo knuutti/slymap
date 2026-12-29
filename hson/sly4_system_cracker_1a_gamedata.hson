@@ -1,0 +1,86 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -36.0,
+    -6.89,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTUT01_001",
+   "position": [
+    0.1,
+    0.15,
+    -0.13
+   ],
+   "parameters": {
+    "object": "TriggerTUT01_001",
+    "height": [
+     -4.25,
+     4.55
+    ],
+    "vertices": [
+     [
+      -6.76,
+      -5.58
+     ],
+     [
+      6.77,
+      -5.58
+     ],
+     [
+      6.77,
+      5.58
+     ],
+     [
+      -6.76,
+      5.58
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC01AExit",
+   "position": [
+    -36.04,
+    0.0,
+    -6.94
+   ],
+   "parameters": {
+    "object": "TriggerSC01AExit",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -2.52,
+      -2.43
+     ],
+     [
+      2.51,
+      -2.43
+     ],
+     [
+      2.51,
+      2.43
+     ],
+     [
+      -2.52,
+      2.43
+     ]
+    ]
+   }
+  }
+ ]
+}

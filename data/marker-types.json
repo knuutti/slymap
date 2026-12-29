@@ -151,5 +151,13 @@
   "Hack Color Key": { "color": "#ffe119" },
   "Hack Port": { "color": "#3cb44b" },
   "Hack Ship Start": { "color": "#ffffff" },
-  "Hack Power-up Spot": { "color": "#ffd34d" }
+  "Hack Power-up Spot": { "color": "#ffd34d" },
+  "Hack Tank Barrier": { "color": "#f7a8e0" },
+  "Hack Laser Post": { "color": "#ff9f1a" },
+  "Hack Switch": { "color": "#7fd8ff" },
+  "Hack Gem": { "color": "#3fa9f5" },
+  "Hack Warp Pool": { "color": "#ff4d5e" },
+  "Hack Propeller": { "color": "#2f6fdf" },
+  "Hack Avatar Garage": { "color": "#9be564" },
+  "Hack Enemy Generator": { "color": "#e6194b" }
 }

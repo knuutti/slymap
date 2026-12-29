@@ -1,0 +1,260 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    65.89,
+    -79.54,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    57.93,
+    -85.82,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    57.93,
+    -73.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA02"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    47.87,
+    -62.22,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_Lock01"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    -12.11,
+    -82.99,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey01"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    23.87,
+    -62.19,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_C"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    0.67,
+    -82.73,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTUT04_004",
+   "position": [
+    25.48,
+    -80.0,
+    -54.78
+   ],
+   "parameters": {
+    "object": "TriggerTUT04_004",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -13.52,
+      -11.16
+     ],
+     [
+      13.52,
+      -11.16
+     ],
+     [
+      13.52,
+      11.15
+     ],
+     [
+      -13.52,
+      11.15
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerKeyError_01",
+   "position": [
+    -12.11,
+    -80.0,
+    -82.99
+   ],
+   "parameters": {
+    "object": "TriggerKeyError_01",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.48,
+      -1.72
+     ],
+     [
+      1.47,
+      -1.72
+     ],
+     [
+      1.47,
+      1.72
+     ],
+     [
+      -1.48,
+      1.72
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC01CEnter",
+   "position": [
+    24.55,
+    -80.0,
+    -55.82
+   ],
+   "parameters": {
+    "object": "TriggerSC01CEnter",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -33.81,
+      -27.88
+     ],
+     [
+      33.8,
+      -27.88
+     ],
+     [
+      33.8,
+      27.88
+     ],
+     [
+      -33.81,
+      27.88
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC01CExit",
+   "position": [
+    65.81,
+    -80.0,
+    -79.57
+   ],
+   "parameters": {
+    "object": "TriggerSC01CExit",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.77,
+      -2.4
+     ],
+     [
+      1.76,
+      -2.4
+     ],
+     [
+      1.76,
+      2.4
+     ],
+     [
+      -1.77,
+      2.4
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC01Key01",
+   "position": [
+    47.87,
+    -80.0,
+    -62.22
+   ],
+   "parameters": {
+    "object": "TriggerSC01Key01",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -3.94,
+      -4.33
+     ],
+     [
+      3.95,
+      -4.33
+     ],
+     [
+      3.95,
+      4.33
+     ],
+     [
+      -3.94,
+      4.33
+     ]
+    ]
+   }
+  }
+ ]
+}

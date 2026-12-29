@@ -1,0 +1,368 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    139.69,
+    30.92,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier018"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    136.85,
+    29.29,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier019"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    136.86,
+    32.56,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier020"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    139.69,
+    37.85,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier021"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    136.85,
+    36.22,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier022"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    136.86,
+    39.49,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier023"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    107.82,
+    -7.16,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    100.55,
+    6.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA09"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    143.82,
+    34.39,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchB02"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    107.82,
+    82.87,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    115.15,
+    6.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA010"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    115.15,
+    68.97,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA011"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    100.55,
+    68.97,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA012"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Tank garage",
+   "position": [
+    71.81,
+    34.4,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_GarageTank03"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    107.93,
+    110.54,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_C"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Giant gunship",
+   "position": [
+    107.74,
+    34.4,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_GiantGunship01"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTank_03",
+   "position": [
+    71.81,
+    -80.0,
+    34.4
+   ],
+   "parameters": {
+    "object": "TriggerTank_03",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.1,
+      -1.86
+     ],
+     [
+      1.11,
+      -1.86
+     ],
+     [
+      1.11,
+      1.85
+     ],
+     [
+      -1.1,
+      1.85
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_GameGoal",
+   "position": [
+    107.62,
+    -80.0,
+    -6.43
+   ],
+   "parameters": {
+    "object": "Trigger_GameGoal",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -1.39,
+      -1.69
+     ],
+     [
+      1.4,
+      -1.69
+     ],
+     [
+      1.4,
+      1.69
+     ],
+     [
+      -1.39,
+      1.69
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC03CEnter",
+   "position": [
+    107.51,
+    -80.0,
+    110.8
+   ],
+   "parameters": {
+    "object": "TriggerSC03CEnter",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -8.66,
+      -6.93
+     ],
+     [
+      8.67,
+      -6.93
+     ],
+     [
+      8.67,
+      6.93
+     ],
+     [
+      -8.66,
+      6.93
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC03GiantGunship",
+   "position": [
+    108.7,
+    -80.0,
+    63.67
+   ],
+   "parameters": {
+    "object": "TriggerSC03GiantGunship",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -13.52,
+      -2.79
+     ],
+     [
+      13.53,
+      -2.79
+     ],
+     [
+      13.53,
+      2.79
+     ],
+     [
+      -13.52,
+      2.79
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU09",
+   "position": [
+    107.99,
+    -80.0,
+    64.16
+   ],
+   "parameters": {
+    "object": "TriggerCPU09",
+    "height": [
+     -84.4,
+     -75.6
+    ],
+    "vertices": [
+     [
+      -13.52,
+      -2.79
+     ],
+     [
+      13.52,
+      -2.79
+     ],
+     [
+      13.52,
+      2.79
+     ],
+     [
+      -13.52,
+      2.79
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    388.06,
+    -34.63,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA17"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    358.03,
+    -51.9,
+    1.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_SpeederA01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    322.03,
+    -44.96,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    334.0,
+    -72.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    334.0,
+    -79.38,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship023"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    358.03,
+    -93.51,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship024"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    351.99,
+    -110.84,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    351.99,
+    -117.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship04"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08SpeederA01Exit",
+   "position": [
+    388.06,
+    0.0,
+    -34.63
+   ],
+   "parameters": {
+    "object": "TriggerSC08SpeederA01Exit",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -1.39
+     ],
+     [
+      1.69,
+      -1.39
+     ],
+     [
+      1.69,
+      1.39
+     ],
+     [
+      -1.69,
+      1.39
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerSC08DroneSpeederA01",
+   "position": [
+    358.03,
+    0.0,
+    -51.9
+   ],
+   "parameters": {
+    "object": "TriggerSC08DroneSpeederA01",
+    "height": [
+     -4.4,
+     4.4
+    ],
+    "vertices": [
+     [
+      -7.46,
+      -5.58
+     ],
+     [
+      7.46,
+      -5.58
+     ],
+     [
+      7.46,
+      5.57
+     ],
+     [
+      -7.46,
+      5.57
+     ]
+    ]
+   }
+  }
+ ]
+}

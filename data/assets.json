@@ -551,6 +551,18 @@
     "levels": 5,
     "preview": "previews/sly1/sly1-a-daring-rescue-ec030a0c64.webp"
   },
+  "sly1/sly1-a-deadly-dance": {
+    "hash": "a09869518d",
+    "size": [
+      6120,
+      6200
+    ],
+    "tiles": "tiles/sly1/sly1-a-deadly-dance/a09869518d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly1/sly1-a-deadly-dance-a09869518d.webp"
+  },
   "sly1/sly1-a-desperate-race": {
     "hash": "1399edd0d9",
     "size": [
@@ -634,6 +646,18 @@
     "overlap": 2,
     "levels": 7,
     "preview": "previews/sly1/sly1-a-stealthy-approach-c1af807f7e.webp"
+  },
+  "sly1/sly1-a-strange-reunion": {
+    "hash": "86b1bde260",
+    "size": [
+      9520,
+      9920
+    ],
+    "tiles": "tiles/sly1/sly1-a-strange-reunion/86b1bde260/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly1/sly1-a-strange-reunion-86b1bde260.webp"
   },
   "sly1/sly1-a-temporary-truce": {
     "hash": "37d7d2f72e",
@@ -755,6 +779,18 @@
     "levels": 6,
     "preview": "previews/sly1/sly1-fire-down-below-cb803ecac5.webp"
   },
+  "sly1/sly1-flame-fu": {
+    "hash": "da6f9eae3f",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-flame-fu/da6f9eae3f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly1/sly1-flame-fu-da6f9eae3f.webp"
+  },
   "sly1/sly1-flaming-temple-of-flame": {
     "hash": "5083473458",
     "size": [
@@ -802,6 +838,42 @@
     "overlap": 2,
     "levels": 7,
     "preview": "previews/sly1/sly1-into-the-machine-ea43ec59a3.webp"
+  },
+  "sly1/sly1-last-call-floor-1": {
+    "hash": "84ba4038af",
+    "size": [
+      2040,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-last-call-floor-1/84ba4038af/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly1/sly1-last-call-floor-1-84ba4038af.webp"
+  },
+  "sly1/sly1-last-call-floor-2": {
+    "hash": "c3db854cbb",
+    "size": [
+      2040,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-last-call-floor-2/c3db854cbb/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly1/sly1-last-call-floor-2-c3db854cbb.webp"
+  },
+  "sly1/sly1-last-call-floor-3": {
+    "hash": "0bd291913d",
+    "size": [
+      2040,
+      3720
+    ],
+    "tiles": "tiles/sly1/sly1-last-call-floor-3/0bd291913d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/sly1/sly1-last-call-floor-3-0bd291913d.webp"
   },
   "sly1/sly1-muggshots-turf": {
     "hash": "134ea53179",

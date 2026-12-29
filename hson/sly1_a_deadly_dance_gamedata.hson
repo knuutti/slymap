@@ -1,0 +1,28 @@
+{
+"type": "Locations",
+"game": "sly1",
+"objects": [
+{"type": "Extra Life", "name": "Extra Life", "position": [1507.37, 0.0, -19.67], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [2890.57, -3668.87, -40.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [3530.77, -3270.98, -240.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [4071.74, -2942.47, -440.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [4649.14, -2573.55, -640.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [5148.37, -2253.37, -840.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [5658.96, -1934.49, -1040.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [6187.49, -1601.7, -1240.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [6669.94, -1302.34, -1440.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [7159.59, -1010.58, -1640.94], "parameters": {}},
+{"type": "Lucky Charm", "name": "Lucky Charm", "position": [-2587.8, -2470.52, 2147.78], "parameters": {}},
+{"type": "Entrance", "name": "inside", "position": [-5532.87, 131.0, -61.32], "parameters": {"internalName": "inside", "entranceId": 2256}},
+{"type": "Entrance", "name": "from hub", "position": [-5532.87, 131.0, -61.32], "parameters": {"internalName": "from_hub", "entranceId": 2258}},
+{"type": "Entrance", "name": "start music", "position": [771.14, 31.8, 11.63], "parameters": {"internalName": "start_music", "entranceId": 2907}},
+{"type": "Fallback Exit Area", "name": "To The Swamp's Dark Centre", "position": [0.0, 7289.9, 0.0], "parameters": {"level": "v_hub", "exitId": 2858, "note": "Fallback exit: a standard-size box, probably only used by the game itself (inferred)", "height": [7189.9, 7389.9], "vertices": [[-100.0, -100.0], [100.0, -100.0], [100.0, 100.0], [-100.0, 100.0]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [8257.21, 27.67, 2.14], "parameters": {"objectId": 2646, "length": 1124.4, "height": [27.67, 27.67], "points": [[-0.0, 0.0], [3.78, 0.04], [-3.85, -0.04], [-615.74, -6.26], [-926.55, -9.42], [-1031.73, -10.49], [-1116.75, -11.35]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [1490.31, -143.18, 0.03], "parameters": {"objectId": 2301, "length": 5579.3, "height": [-143.18, -103.99], "points": [[-0.0, 0.0], [5577.72, -128.58]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [-1419.77, 2246.43, -3197.98], "parameters": {"objectId": 2553, "length": 6105.1, "height": [1214.18, 2246.43], "points": [[-0.0, 0.0], [1781.88, -1603.41], [2326.14, -1325.28], [2788.57, -1008.92], [3403.35, -804.59], [4310.0, 647.53]]}},
+{"type": "Moving Object Route", "name": "Moving object", "position": [2795.36, 1490.54, -2705.75], "parameters": {"objectId": 2553, "length": 6443.5, "height": [1490.54, 1490.54], "points": [[0.0, 0.0], [129.87, 6442.2]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [1465.58, -34.76, 0.0], "parameters": {"triggerId": 2348, "note": "What it does is not identified", "height": [-74.76, 5.24], "vertices": [[-40.0, -40.0], [40.0, -40.0], [40.0, 40.0], [-40.0, 40.0]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [-273.9, 511.45, -42.27], "parameters": {"triggerId": 2619, "note": "What it does is not identified", "height": [-1265.58, 2288.48], "vertices": [[-200.0, -2901.72], [200.0, -2901.72], [200.0, 2901.72], [-200.0, 2901.72]]}},
+{"type": "Event Trigger", "name": "Trigger zone", "position": [1389.18, -79.69, -234.5], "parameters": {"triggerId": 2874, "note": "What it does is not identified", "height": [-312.61, 153.24], "vertices": [[-1758.83, -2521.16], [1623.09, -2456.71], [1532.7, 2521.17], [-1396.96, 2456.72]]}}
+]
+}

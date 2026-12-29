@@ -98,7 +98,19 @@
             { "id": "sly1-back-alley-heist", "name": "Back Alley Heist", "location": "", "kind": "level",
               "image": "base_img/Sly1_Back_Alley_Heist.png", "calib": { "origin": [1860, 2380], "scale": 0.36, "flip": "y", "rotate": 90 },
               "size": [4760, 3720],
-              "data": ["hson/sly1_back_alley_heist_gamedata.hson"] }
+              "data": ["hson/sly1_back_alley_heist_gamedata.hson"] },
+            { "id": "sly1-last-call-floor-1", "name": "Last Call Floor 1", "location": "", "kind": "level",
+              "image": "base_img/Sly1_Last_Call_Floor_1.png", "calib": { "origin": [1860, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 3720],
+              "data": ["hson/sly1_last_call_floor_1_gamedata.hson"] },
+            { "id": "sly1-last-call-floor-2", "name": "Last Call Floor 2", "location": "", "kind": "level",
+              "image": "base_img/Sly1_Last_Call_Floor_2.png", "calib": { "origin": [1860, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 3720],
+              "data": ["hson/sly1_last_call_floor_2_gamedata.hson"] },
+            { "id": "sly1-last-call-floor-3", "name": "Last Call Floor 3", "location": "", "kind": "level",
+              "image": "base_img/Sly1_Last_Call_Floor_3.png", "calib": { "origin": [1860, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [2040, 3720],
+              "data": ["hson/sly1_last_call_floor_3_gamedata.hson"] }
           ]
         },
         {
@@ -136,7 +148,11 @@
             { "id": "sly1-down-home-cooking", "name": "Down Home Cooking", "location": "", "kind": "level",
               "image": "base_img/Sly1_Down_Home_Cooking.png", "calib": { "origin": [620, 1020], "scale": 0.36, "flip": "y", "rotate": 90 },
               "size": [2040, 2480],
-              "data": ["hson/sly1_down_home_cooking_gamedata.hson"] }
+              "data": ["hson/sly1_down_home_cooking_gamedata.hson"] },
+            { "id": "sly1-a-deadly-dance", "name": "A Deadly Dance", "location": "", "kind": "level",
+              "image": "base_img/Sly1_A_Deadly_Dance.png", "calib": { "origin": [3100, 2380], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [6120, 6200],
+              "data": ["hson/sly1_a_deadly_dance_gamedata.hson"] }
           ]
         },
         {
@@ -174,7 +190,11 @@
             { "id": "sly1-a-desperate-race", "name": "A Desperate Race", "location": "", "kind": "level",
               "image": "base_img/Sly1_A_Desperate_Race.png", "calib": { "origin": [4340, 9860], "scale": 0.36, "flip": "y", "rotate": 90 },
               "size": [14280, 11160],
-              "data": ["hson/sly1_a_desperate_race_gamedata.hson"] }
+              "data": ["hson/sly1_a_desperate_race_gamedata.hson"] },
+            { "id": "sly1-flame-fu", "name": "Flame Fu!", "location": "", "kind": "level",
+              "image": "base_img/Sly1_Flame_Fu.png", "calib": { "origin": [1860, 1700], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [3400, 3720],
+              "data": ["hson/sly1_flame_fu_gamedata.hson"] }
           ]
         },
         {
@@ -200,7 +220,11 @@
             { "id": "sly1-sinking-peril", "name": "Sinking Peril", "location": "", "kind": "level",
               "image": "base_img/Sly1_Sinking_Peril.png", "calib": { "origin": [3100, 2380], "scale": 0.36, "flip": "y", "rotate": 90 },
               "size": [4760, 6200],
-              "data": ["hson/sly1_sinking_peril_gamedata.hson"] }
+              "data": ["hson/sly1_sinking_peril_gamedata.hson"] },
+            { "id": "sly1-a-strange-reunion", "name": "A Strange Reunion", "location": "", "kind": "level",
+              "image": "base_img/Sly1_A_Strange_Reunion.png", "calib": { "origin": [5580, 5100], "scale": 0.36, "flip": "y", "rotate": 90 },
+              "size": [9520, 9920],
+              "data": ["hson/sly1_a_strange_reunion_gamedata.hson"] }
           ]
         }
       ]

@@ -8,6 +8,8 @@
     {"type":"Area Load Trigger","name":"Loads: Lumber Camp","position":[-1396,1921,21652],"parameters":{"loads":"Lumber Camp","targetLevel":"c_sawmill_ext","how":"enter the area","object":"0x92ea","link":"canada2","triggeredBy":["the player"],"height":[1541,2301],"vertices":[[-137,-109],[136,-109],[136,110],[-137,110]]}},
     {"type":"Interaction Point","name":"t7_laser_turn_on","position":[674,22631,1237],"parameters":{"jobName":"Laser Redirection","completesOrStarts":["t7_laser_turn_on"],"startsCutscene":["seq_laser_turn_on"]}},
     {"type":"Interaction Area","name":"t7_laser_turn_on","position":[674,1237,22631],"parameters":{"jobName":"Laser Redirection","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x92e2","completesOrStarts":["t7_laser_turn_on"],"shape":"Capsule","size":[600,600,600]}},
-    {"type":"Interaction Area","name":"Vault","position":[1165,805,21153],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}}
+    {"type":"Interaction Area","name":"Vault","position":[1165,805,21153],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Fake Floor Object","name":"Bandsaw","position":[2514,20947,1242],"parameters":{"despawnRadius":5000,"measured":"3D, from the camera to this point: height counts too","perch":"rail","status":"Should work: read from the files, not tried","object":"c_bandsaw_rail"}},
+    {"type":"Fake Floor Despawn Radius","name":"Bandsaw: despawns at 5000","position":[2514,1242,20947],"parameters":{"despawnRadius":5000,"measured":"3D, from the camera to this point: height counts too","perch":"rail","status":"Should work: read from the files, not tried","object":"c_bandsaw_rail","radius":5000,"shape":"Capsule","size":[10000,10000,10000]}}
   ]
 }

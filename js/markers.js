@@ -98,6 +98,7 @@ function getShape(item, style, projection) {
   if (params.shape == 'Capsule') {
     return L.circle(projection.toLatLng([item.position[0], item.position[2]]), {
       color,
+      fillOpacity: style.fillOpacity ?? 0.2,
       radius: projection.toMapLength(params.radius),
     });
   }
@@ -126,6 +127,18 @@ function getPopup(item, label, filename, findMap, id) {
     dimensions +
     '<pre>' + JSON.stringify(item, shortenOutlines, 2) + '</pre>'
   );
+}
+
+/* A circle around a marker while its popup is open. */
+function showRadiusWithPopup(layer, radius, color) {
+  let circle = null;
+  layer.on('popupopen', () => {
+    circle = L.circle(layer.getLatLng(), { color, radius, fillOpacity: 0.1, interactive: false }).addTo(layer._map);
+  });
+  layer.on('popupclose', () => {
+    circle?.remove();
+    circle = null;
+  });
 }
 
 /* Long outlines would fill the whole popup, so only their length is shown. */
@@ -193,6 +206,9 @@ export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
       });
       layer.bindPopup(getPopup(item, style.label, filename, findMap, id), { maxWidth: 550 })
         .addTo(layers[type].group);
+      if (item.parameters?.despawnRadius && !item.parameters.radius) {
+        showRadiusWithPopup(layer, projection.toMapLength(item.parameters.despawnRadius), style.color);
+      }
     });
   });
 

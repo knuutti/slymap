@@ -15,6 +15,9 @@
     {"type":"Event Trigger","name":"vb_crawl_brief3","position":[4852,-366,-3783],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief3","height":[-509,-222],"vertices":[[-248,58],[-198,-161],[248,-58],[198,160]]}},
     {"type":"Event Trigger","name":"vb_crawl_brief2","position":[6621,-366,-5498],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief2","height":[-509,-222],"vertices":[[-189,192],[-89,-255],[189,-192],[89,254]]}},
     {"type":"Event Trigger","name":"vb_crawl_brief1","position":[7837,-347,-4758],"parameters":{"event":"on entering","refersTo":[],"script":"vb_crawl_brief1","height":[-490,-203],"vertices":[[-189,192],[-89,-254],[189,-192],[89,255]]}},
-    {"type":"Interaction Point","name":"hb_door_transition_1","position":[14843,-6876,566],"parameters":{}}
+    {"type":"Interaction Point","name":"hb_door_transition_1","position":[14843,-6876,566],"parameters":{}},
+    {"type":"Interaction Area","name":"Loads: Paris Hub","position":[14843,566,-6876],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_transition_1","id":"0x1dda5","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[3255,856,2751],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x20edf","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[3256,851,2399],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x20ee1","shape":"Capsule","size":[600,600,600]}}
   ]
 }

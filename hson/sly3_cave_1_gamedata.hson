@@ -10,6 +10,7 @@
     {"type":"Warp Point","name":"Warp point","position":[6538,174,1148],"parameters":{}},
     {"type":"Warp Point","name":"Warp point","position":[2201,-1644,1048],"parameters":{}},
     {"type":"Warp Point","name":"Warp point","position":[-3378,-2651,-827],"parameters":{}},
-    {"type":"Warp Point","name":"Warp point","position":[-9321,330,53],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[-9321,330,53],"parameters":{}},
+    {"type":"Interaction Area","name":"Button","position":[6683,1250,-81],"parameters":{"radius":250,"measured":"3D, from the character to the button: height counts too","id":"0x1d773","shape":"Capsule","size":[500,500,500]}}
   ]
 }

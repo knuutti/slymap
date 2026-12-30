@@ -45,6 +45,9 @@
     {"type":"Entrance","name":"entrance_heist_alarm","position":[3331,-331,-434],"parameters":{"jobName":"OP: Wedding Crasher"}},
     {"type":"Entrance","name":"entrance_heist_maze","position":[-6651,-14,349],"parameters":{"jobName":"OP: Wedding Crasher"}},
     {"type":"Entrance","name":"entrance_heist_gongs","position":[-340,118,1604],"parameters":{"jobName":"OP: Wedding Crasher"}},
-    {"type":"Entrance","name":"entrance_heist_open_door","position":[-4430,28,702],"parameters":{"jobName":"OP: Wedding Crasher"}}
+    {"type":"Entrance","name":"entrance_heist_open_door","position":[-4430,28,702],"parameters":{"jobName":"OP: Wedding Crasher"}},
+    {"type":"Interaction Area","name":"Button","position":[1689,-79,-535],"parameters":{"jobName":"OP: Wedding Crasher","radius":200,"measured":"3D, from the character to the button: height counts too","id":"0xc439","shape":"Capsule","size":[400,400,400]}},
+    {"type":"Interaction Area","name":"Button","position":[1683,-174,542],"parameters":{"jobName":"OP: Wedding Crasher","radius":200,"measured":"3D, from the character to the button: height counts too","id":"0xc439","shape":"Capsule","size":[400,400,400]}},
+    {"type":"Interaction Area","name":"Safe house","position":[-6755,467,-17],"parameters":{"radius":650,"measured":"3D, from the character to the button: height counts too","button":"hb_safehouse","id":"0x3b00","shape":"Capsule","size":[1300,1300,1300]}}
   ]
 }

@@ -14,6 +14,15 @@
     {"type":"Entrance","name":"entrance_murray","position":[5612,424,26],"parameters":{"jobName":"Murray Tutorial"}},
     {"type":"Event Trigger","name":"vb_exit_warning","position":[5409,232,2563],"parameters":{"refersTo":["seq_trainer_check_exit_available"],"usedBy":["i_macro|seq_trainer_intro"],"height":[-38,503],"vertices":[[-322,-282],[322,-282],[322,282],[-322,282]]}},
     {"type":"Interaction Point","name":"hb_exit_trainer","position":[5409,2621,131],"parameters":{}},
-    {"type":"Entrance","name":"entrance","position":[5582,734,32],"parameters":{}}
+    {"type":"Entrance","name":"entrance","position":[5582,734,32],"parameters":{}},
+    {"type":"Interaction Area","name":"Training station","position":[5766,112,-726],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5756,112,1888],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5778,112,1641],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5797,112,1393],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5741,112,-944],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5782,112,-493],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Training station","position":[5803,112,-237],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_start","id":"0x279e6","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Trap button","position":[1066,-236,500],"parameters":{"radius":160,"measured":"3D, from the character to the button: height counts too","button":"hb_trigger","id":"0x8fbf","shape":"Capsule","size":[320,320,320]}},
+    {"type":"Interaction Area","name":"Loads: Episode menu","position":[5409,131,2621],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_exit_trainer","id":"0x27a18","shape":"Capsule","size":[600,600,600]}}
   ]
 }

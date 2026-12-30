@@ -5,6 +5,7 @@
     {"type":"Job Step Trigger","name":"t1_waterpump_guard","position":[-11332,-40,3494],"parameters":{"jobName":"Waterpump Destruction","step":["t1_waterpump_guard (starts)"],"object":"0x1deb2","height":[-460,380],"vertices":[[-626,-421],[-391,-645],[625,421],[391,645]]}},
     {"type":"Cutscene Trigger","name":"t1_waterpump_murray_teach","position":[-12652,75,6362],"parameters":{"jobName":"Waterpump Destruction","step":["t1_waterpump_murray_teach (starts)"],"plays":["dialog_f_waterpump_murray_teach"],"object":"0x1deaf","height":[-345,495],"vertices":[[-460,-597],[-166,-735],[461,598],[167,736]]}},
     {"type":"Area Load Trigger","name":"Loads: Paris Hub","position":[-13473,6730,-113],"parameters":{"loads":"Paris Hub","targetLevel":"f_nightclub_exterior","how":"press the button (door or job spot)","object":"0x1dda7","link":"sly2-paris-hub"}},
-    {"type":"Interaction Point","name":"hb_door_transition_3","position":[-13473,6730,-113],"parameters":{}}
+    {"type":"Interaction Point","name":"hb_door_transition_3","position":[-13473,6730,-113],"parameters":{}},
+    {"type":"Interaction Area","name":"Loads: Paris Hub","position":[-13473,-113,6730],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_transition_3","id":"0x1dda7","shape":"Capsule","size":[600,600,600]}}
   ]
 }

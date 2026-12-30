@@ -18,6 +18,11 @@
     {"type":"Interaction Point","name":"hb_door_transition_2","position":[-7996,1433,924],"parameters":{}},
     {"type":"Event Trigger","name":"vb_bug_dimitri_pa","position":[-1990,837,2548],"parameters":{"event":"on entering","refersTo":[],"script":"vb_bug_dimitri_pa","height":[675,1000],"vertices":[[-252,22],[-88,-237],[253,-21],[89,238]]}},
     {"type":"Event Trigger","name":"BT_ledge_brief2","position":[-2782,922,5050],"parameters":{"event":"on entering","refersTo":[],"script":"BT_ledge_brief2","height":[760,1084],"vertices":[[-298,158],[298,158],[298,-248],[-63,-66],[-298,-66]]}},
-    {"type":"Event Trigger","name":"BT_ledge_brief1","position":[-1430,837,2793],"parameters":{"event":"on entering","refersTo":[],"script":"BT_ledge_brief1","height":[675,1000],"vertices":[[-253,22],[-89,-238],[252,-22],[88,237]]}}
+    {"type":"Event Trigger","name":"BT_ledge_brief1","position":[-1430,837,2793],"parameters":{"event":"on entering","refersTo":[],"script":"BT_ledge_brief1","height":[675,1000],"vertices":[[-253,22],[-89,-238],[252,-22],[88,237]]}},
+    {"type":"Interaction Area","name":"Loads: Paris Hub","position":[-2167,-516,6079],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_transition_5","id":"0x1dda9","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Paris Hub","position":[-7996,924,1433],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_transition_2","id":"0x1dda6","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[-4007,259,5480],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x1de66","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[-4007,263,5157],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x1de65","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Vault","position":[-3110,154,6333],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}}
   ]
 }

@@ -55,6 +55,7 @@
   "Job Step Trigger": { "color": "#f58231", "label": "Job Step Triggers" },
   "Event Trigger": { "color": "#a9a9a9", "label": "Event Triggers" },
   "Interaction Point": { "color": "#42d4f4", "label": "Interaction Points" },
+  "Interaction Area": { "color": "#c6ff00", "label": "Interaction Areas" },
   "Level Exit": { "color": "#aaffc3", "label": "Level Exits" },
   "Level Exit Area": { "color": "#00e676", "label": "Level Entry / Exit Areas" },
   "Area Load Trigger": { "color": "#ff2d95", "label": "Area Load Triggers" },

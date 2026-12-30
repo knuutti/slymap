@@ -27,6 +27,7 @@
     {"type":"Event Trigger","name":"vb_stop_cop_car4_1","position":[-14603,11,14700],"parameters":{"event":"on entering","refersTo":["jb_cop_car"],"script":"COP_CAR_CHASE1_GROUP|vb_stop_cop_car4_1","height":[-139,161],"vertices":[[-150,-150],[150,-150],[150,150],[-150,150]]}},
     {"type":"Event Trigger","name":"vb_stop_cop_car3_1","position":[-15229,11,14007],"parameters":{"event":"on entering","refersTo":["jb_cop_car"],"script":"COP_CAR_CHASE1_GROUP|vb_stop_cop_car3_1","height":[-139,161],"vertices":[[-199,-72],[72,-199],[200,72],[-72,200]]}},
     {"type":"Event Trigger","name":"vb_stop_cop_car2_1","position":[-14076,11,14481],"parameters":{"event":"on entering","refersTo":["jb_cop_car"],"script":"COP_CAR_CHASE1_GROUP|vb_stop_cop_car2_1","height":[-139,161],"vertices":[[-211,-21],[21,-211],[211,22],[-21,211]]}},
-    {"type":"Event Trigger","name":"vb_stop_cop_car1_1","position":[-14670,11,13587],"parameters":{"event":"on entering","refersTo":["jb_cop_car"],"script":"COP_CAR_CHASE1_GROUP|vb_stop_cop_car1_1","height":[-139,161],"vertices":[[-211,-20],[20,-211],[211,21],[-20,211]]}}
+    {"type":"Event Trigger","name":"vb_stop_cop_car1_1","position":[-14670,11,13587],"parameters":{"event":"on entering","refersTo":["jb_cop_car"],"script":"COP_CAR_CHASE1_GROUP|vb_stop_cop_car1_1","height":[-139,161],"vertices":[[-211,-20],[20,-211],[211,21],[-20,211]]}},
+    {"type":"Interaction Area","name":"Elevator power switch","position":[3875,1147,-465],"parameters":{"radius":170,"measured":"3D, from the character to the button: height counts too","button":"hide_button","id":"0x13730","shape":"Capsule","size":[340,340,340]}}
   ]
 }

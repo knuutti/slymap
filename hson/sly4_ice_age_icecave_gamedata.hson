@@ -72,5 +72,6 @@
 {"type": "Guard Spot", "name": "Mammoth02", "position": [198.44, -51.97, 6.19], "parameters": {"guard": "MammothPatrol", "spawner": "SAISpawner_Mammoth02"}},
 {"type": "Guard Spot", "name": "Mammoth03", "position": [221.67, -27.89, 11.47], "parameters": {"guard": "MammothPatrol", "spawner": "SAISpawner_Mammoth03"}},
 {"type": "Guard Spot", "name": "Mammoth04", "position": [161.12, -25.11, 13.91], "parameters": {"guard": "MammothIdle", "spawner": "SAISpawner_Mammoth04"}},
-{"type": "Guard Spot", "name": "Mammoth06", "position": [169.26, -37.83, 6.53], "parameters": {"guard": "MammothPatrol", "spawner": "SAISpawner_Mammoth06"}}
+{"type": "Guard Spot", "name": "Mammoth06", "position": [169.26, -37.83, 6.53], "parameters": {"guard": "MammothPatrol", "spawner": "SAISpawner_Mammoth06"}},
+{"type": "Interaction Area", "name": "IAIce Door A01", "position": [226.16, 6.0, -49.43], "parameters": {"jobName": "Ice Ice Bentley", "reach": 5.0, "ownDistance": 5.0, "measured": "3D, from the character to the interact point: height counts too", "object": "INST_IAIceDoorA01", "definition": "IAIceDoorA", "radius": 5.0, "shape": "Capsule", "size": [10.0, 10.0, 10.0]}}
 ]}

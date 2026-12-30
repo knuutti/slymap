@@ -3,6 +3,8 @@
     {"type":"Vault","name":"Vault","position":[-2529,231,623],"parameters":{"object":"vault","id":"0x4746"}},
     {"type":"Cutscene Trigger","name":"0x4915","position":[-2157,117,904],"parameters":{"triggeredBy":["the player"],"plays":["0x4917"],"object":"0x4915","height":[-33,267],"vertices":[[-168,-130],[130,-168],[168,130],[-130,167]]}},
     {"type":"Job Step Trigger","name":"t8_engine_room_jt_lower","position":[2239,986,0],"parameters":{"jobName":"Murray/Sly Tag Team","triggeredBy":["Sly"],"step":["t8_engine_room_jt_lower (completes)"],"object":"0x4425","height":[586,1386],"vertices":[[-600,-1500],[600,-1500],[600,1500],[-600,1500]]}},
-    {"type":"Area Load Trigger","name":"Loads: Arpeggio's Blimp","position":[-2157,117,904],"parameters":{"loads":"Arpeggio's Blimp","targetLevel":"a_blimp_ext","how":"enter the area","object":"0x4915","link":"blimp","triggeredBy":["the player"],"height":[-33,267],"vertices":[[-168,-130],[130,-168],[168,130],[-130,167]]}}
+    {"type":"Area Load Trigger","name":"Loads: Arpeggio's Blimp","position":[-2157,117,904],"parameters":{"loads":"Arpeggio's Blimp","targetLevel":"a_blimp_ext","how":"enter the area","object":"0x4915","link":"blimp","triggeredBy":["the player"],"height":[-33,267],"vertices":[[-168,-130],[130,-168],[168,130],[-130,167]]}},
+    {"type":"Interaction Area","name":"Propeller control","position":[-2441,724,-149],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x4837","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Vault","position":[-2320,623,232],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}}
   ]
 }

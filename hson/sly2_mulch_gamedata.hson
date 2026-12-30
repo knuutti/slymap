@@ -2,6 +2,8 @@
   "objects": [
     {"type":"Area Load Trigger","name":"Loads: Lumber Camp","position":[19963,-2884,1178],"parameters":{"loads":"Lumber Camp","targetLevel":"c_sawmill_ext","how":"press the button (door or job spot)","object":"0x81a1","link":"canada2"}},
     {"type":"Interaction Point","name":"hb_sawmill_door","position":[19963,-2884,1178],"parameters":{}},
-    {"type":"Interaction Point","name":"t7_robot_war_sly_get_costume","position":[19553,-1050,1802],"parameters":{"jobName":"RC Combat Club","completesOrStarts":["t7_robot_war_sly_get_costume","t7_robot_war"],"startsCutscene":["0xc13","seq_robot_war_first_time_transition_and_setup"],"object":"0x82c9"}}
+    {"type":"Interaction Point","name":"t7_robot_war_sly_get_costume","position":[19553,-1050,1802],"parameters":{"jobName":"RC Combat Club","completesOrStarts":["t7_robot_war_sly_get_costume","t7_robot_war"],"startsCutscene":["0xc13","seq_robot_war_first_time_transition_and_setup"],"object":"0x82c9"}},
+    {"type":"Interaction Area","name":"Loads: Lumber Camp","position":[19963,1178,-2884],"parameters":{"radius":250,"measured":"3D, from the character to the button: height counts too","button":"hb_sawmill_door","id":"0x81a1","shape":"Capsule","size":[500,500,500]}},
+    {"type":"Interaction Area","name":"t7_robot_war_sly_get_costume","position":[19553,1802,-1050],"parameters":{"jobName":"RC Combat Club","usableBy":"Sly","radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x82c9","shape":"Capsule","size":[700,700,700]}}
   ]
 }

@@ -23,6 +23,12 @@
     {"type":"Warp Point","name":"Warp point","position":[-1300,-5000,75],"parameters":{}},
     {"type":"Warp Point","name":"Warp point","position":[649,5000,50],"parameters":{}},
     {"type":"Warp Point","name":"Warp point","position":[705,191,54],"parameters":{}},
-    {"type":"Warp Point","name":"Warp point","position":[707,-5000,75],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[707,-5000,75],"parameters":{}},
+    {"type":"Interaction Area","name":"Button","position":[-3426,158,4995],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x21f18","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[-1930,223,3],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x21ecd","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Button","position":[-1930,223,-5000],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x21e96","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Venice Hub","position":[1244,142,5053],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_apt3_door","id":"0x21e78","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Loads: Venice Hub","position":[1244,142,53],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_apt2_door","id":"0x21e77","shape":"Capsule","size":[700,700,700]}},
+    {"type":"Interaction Area","name":"Loads: Venice Hub","position":[1244,142,-4947],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","button":"hb_apt1_door","id":"0x21e76","shape":"Capsule","size":[700,700,700]}}
   ]
 }

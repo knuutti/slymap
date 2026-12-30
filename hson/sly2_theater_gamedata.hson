@@ -14,6 +14,9 @@
     {"type":"Area Load Trigger","name":"Loads: Paris Hub","position":[-304,4178,982],"parameters":{"loads":"Paris Hub","targetLevel":"f_nightclub_exterior","how":"press the button (door or job spot)","object":"0x1dda8","link":"sly2-paris-hub"}},
     {"type":"Interaction Point","name":"t1_moulin_complete","position":[2439,6074,1597],"parameters":{"jobName":"Theater Pickpocketing","completesOrStarts":["t1_moulin_complete"],"startsCutscene":["sequence_e1_moulin_complete"]}},
     {"type":"Interaction Point","name":"t1_moulin_shut_off_fans","position":[7426,5148,769],"parameters":{"jobName":"Theater Pickpocketing","completesOrStarts":["t1_moulin_shut_off_fans"],"startsCutscene":["seq_moulin_shut_off_fans"]}},
-    {"type":"Interaction Point","name":"hb_door_transition_4","position":[-304,4178,982],"parameters":{}}
+    {"type":"Interaction Point","name":"hb_door_transition_4","position":[-304,4178,982],"parameters":{}},
+    {"type":"Interaction Area","name":"t1_moulin_complete","position":[2439,1597,6074],"parameters":{"jobName":"Theater Pickpocketing","usableBy":"Sly","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0x1de8f","completesOrStarts":["t1_moulin_complete"],"shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"t1_moulin_shut_off_fans","position":[7426,769,5148],"parameters":{"jobName":"Theater Pickpocketing","radius":270,"measured":"3D, from the character to the button: height counts too","id":"0x1de85","completesOrStarts":["t1_moulin_shut_off_fans"],"shape":"Capsule","size":[540,540,540]}},
+    {"type":"Interaction Area","name":"Loads: Paris Hub","position":[-304,982,4178],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_transition_4","id":"0x1dda8","shape":"Capsule","size":[600,600,600]}}
   ]
 }

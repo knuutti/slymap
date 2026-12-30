@@ -1,6 +1,7 @@
 {
   "objects": [
     {"type":"Vault","name":"Vault","position":[-1321,-5,103],"parameters":{"object":"vault","id":"0x4746"}},
-    {"type":"Event Trigger","name":"vb_tunnel_to_ext","position":[-191,-6,1004],"parameters":{"event":"on entering","refersTo":["e4_exit_exterior","entrance_tunnel_from_vault"],"script":"ENTRANCES_EXITS|ext|vb_tunnel_to_ext","height":[-56,44],"vertices":[[-142,-66],[113,-107],[142,67],[-113,108]]}}
+    {"type":"Event Trigger","name":"vb_tunnel_to_ext","position":[-191,-6,1004],"parameters":{"event":"on entering","refersTo":["e4_exit_exterior","entrance_tunnel_from_vault"],"script":"ENTRANCES_EXITS|ext|vb_tunnel_to_ext","height":[-56,44],"vertices":[[-142,-66],[113,-107],[142,67],[-113,108]]}},
+    {"type":"Interaction Area","name":"Vault","position":[-1114,103,27],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}}
   ]
 }

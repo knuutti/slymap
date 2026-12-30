@@ -12,6 +12,13 @@
     {"type":"Area Load Trigger","name":"Loads: Nunavut Bay","position":[-8795,-8875,139],"parameters":{"loads":"Nunavut Bay","targetLevel":"c_train_ext","spawn":49231,"how":"press the button (door or job spot)","object":"0xcc18","link":"canada1"}},
     {"type":"Interaction Point","name":"t6_recon_get_blueprint_3","position":[8471,9089,571],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_get_blueprint_3"],"startsCutscene":["0xcc32"],"object":"0xc058"}},
     {"type":"Interaction Point","name":"t6_recon_get_blueprint_2","position":[8497,-5682,551],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_get_blueprint_2"],"startsCutscene":["0xcc3e"],"object":"0xc051"}},
-    {"type":"Interaction Point","name":"t6_recon_get_blueprint_1","position":[-8742,-5703,554],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_get_blueprint_1"],"startsCutscene":["0xcc4a"],"object":"0xc04d"}}
+    {"type":"Interaction Point","name":"t6_recon_get_blueprint_1","position":[-8742,-5703,554],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_get_blueprint_1"],"startsCutscene":["0xcc4a"],"object":"0xc04d"}},
+    {"type":"Interaction Area","name":"Loads: Nunavut Bay","position":[8429,149,5901],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xcc02","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Nunavut Bay","position":[8433,138,-8873],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xcc0d","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Nunavut Bay","position":[-8795,139,-8875],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xcc18","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"t6_recon_get_blueprint_3","position":[8471,571,9089],"parameters":{"jobName":"Cabin Crimes","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc058","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"t6_recon_get_blueprint_2","position":[8497,551,-5682],"parameters":{"jobName":"Cabin Crimes","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc051","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"t6_recon_get_blueprint_1","position":[-8742,554,-5703],"parameters":{"jobName":"Cabin Crimes","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc04d","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Vault","position":[9050,2,-5842],"parameters":{"radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x4768","shape":"Capsule","size":[700,700,700]}}
   ]
 }

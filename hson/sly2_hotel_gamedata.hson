@@ -23,6 +23,11 @@
     {"type":"Interaction Point","name":"hb_door_return_4","position":[4404,4454,-232],"parameters":{}},
     {"type":"Interaction Point","name":"hb_door_return_3","position":[-3930,4563,-230],"parameters":{}},
     {"type":"Interaction Point","name":"hb_door_return_2","position":[-9737,1265,48],"parameters":{}},
-    {"type":"Interaction Point","name":"hb_door_return_1","position":[23,-5514,218],"parameters":{}}
+    {"type":"Interaction Point","name":"hb_door_return_1","position":[23,-5514,218],"parameters":{}},
+    {"type":"Interaction Area","name":"Loads: Rajan's Palace","position":[10052,49,830],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_return_5","id":"0x19c4c","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Rajan's Palace","position":[4404,-232,4454],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_return_4","id":"0x19c4b","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Rajan's Palace","position":[-3930,-230,4563],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_return_3","id":"0x19c4a","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Rajan's Palace","position":[-9737,48,1265],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_return_2","id":"0x19c49","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Rajan's Palace","position":[23,218,-5514],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_door_return_1","id":"0x19c48","shape":"Capsule","size":[600,600,600]}}
   ]
 }

@@ -129,6 +129,12 @@
     {"type":"Carmelita Pickpocket Start","name":"Carmelita restart, key 2","position":[2549,-1555,425],"parameters":{"jobName":"A Friend in Need","key":2,"note":"Used when she is not already in the level"}},
     {"type":"Carmelita Pickpocket Start","name":"Carmelita restart, key 3","position":[2549,487,874],"parameters":{"jobName":"A Friend in Need","key":3,"note":"Used when she is not already in the level"}},
     {"type":"Murray (in cage)","name":"Murray","position":[10433,1274,1831],"parameters":{"jobName":"A Friend in Need"}},
-    {"type":"Interaction Point","name":"t6_recon_goto_satellite","position":[1009,5478,4842],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_goto_satellite"],"startsCutscene":["0xda0e","seq_recon_complete"],"object":"0xc05f"}}
+    {"type":"Interaction Point","name":"t6_recon_goto_satellite","position":[1009,5478,4842],"parameters":{"jobName":"Cabin Crimes","completesOrStarts":["t6_recon_goto_satellite"],"startsCutscene":["0xda0e","seq_recon_complete"],"object":"0xc05f"}},
+    {"type":"Interaction Area","name":"Safe house","position":[-748,128,-11030],"parameters":{"radius":230,"measured":"3D, from the character to the button: height counts too","button":"bt_safehouse","id":"0xbfa2","shape":"Capsule","size":[460,460,460]}},
+    {"type":"Interaction Area","name":"t6_recon_goto_satellite","position":[1009,4842,5478],"parameters":{"jobName":"Cabin Crimes","radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc05f","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Cabins","position":[6140,920,6388],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc05a","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Cabins","position":[-4048,2069,7074],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","button":"hb_enter_cabin_2","id":"0xbfa4","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"Loads: Cabins","position":[-12444,2008,-3636],"parameters":{"radius":300,"measured":"3D, from the character to the button: height counts too","id":"0xc053","shape":"Capsule","size":[600,600,600]}},
+    {"type":"Interaction Area","name":"t6_carmelita_free_murray","position":[10330,1872,1074],"parameters":{"jobName":"A Friend in Need","usableBy":"Sly","radius":350,"measured":"3D, from the character to the button: height counts too","id":"0xc08b","completesOrStarts":["t6_carmelita_free_murray"],"shape":"Capsule","size":[700,700,700]}}
   ]
 }

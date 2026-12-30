@@ -6,6 +6,7 @@
     {"type":"Entrance","name":"entrance_cave_lock","position":[-250,-5009,-684],"parameters":{"jobName":"Dark Caves"}},
     {"type":"Warp Point","name":"Warp point","position":[8,-4974,-598],"parameters":{}},
     {"type":"Warp Point","name":"Warp point","position":[2778,2161,-666],"parameters":{}},
-    {"type":"Warp Point","name":"Warp point","position":[-8826,342,-1854],"parameters":{}}
+    {"type":"Warp Point","name":"Warp point","position":[-8826,342,-1854],"parameters":{}},
+    {"type":"Interaction Area","name":"Button","position":[141,-488,-5041],"parameters":{"radius":250,"measured":"3D, from the character to the button: height counts too","id":"0x1d83d","shape":"Capsule","size":[500,500,500]}}
   ]
 }

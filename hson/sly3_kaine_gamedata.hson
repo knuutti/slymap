@@ -149,6 +149,7 @@
     {"type":"NPC Route: Others","name":"NPC walks","position":[3769,-6125,-4417],"parameters":{"jobName":"The Cooper Vault","script":"0x10d6","length":75,"height":[-6131,-6125],"points":[[0,0],[64,41]]}},
     {"type":"NPC Route: Others","name":"NPC walks","position":[-8024,-3596,6957],"parameters":{"jobName":"Carmelita to the Rescue","step":"t6_freesly_battle","script":"0x111b","length":605,"height":[-3680,-3596],"points":[[0,0],[280,531]]}},
     {"type":"NPC Route: Others","name":"NPC jumps","position":[11258,-4860,-26355],"parameters":{"jobName":"Bump-Charge-Jump","step":"t6_dive_complete","script":"0x114c","length":2003,"height":[-4860,-3160],"points":[[0,0],[-829,660]]}},
-    {"type":"NPC Route: Others","name":"NPC walks","position":[9722,-3218,-25155],"parameters":{"jobName":"Bump-Charge-Jump","step":"t6_dive_complete","script":"0x114d","length":474,"height":[-3368,-3218],"points":[[0,0],[-378,-243]]}}
+    {"type":"NPC Route: Others","name":"NPC walks","position":[9722,-3218,-25155],"parameters":{"jobName":"Bump-Charge-Jump","step":"t6_dive_complete","script":"0x114d","length":474,"height":[-3368,-3218],"points":[[0,0],[-378,-243]]}},
+    {"type":"Interaction Area","name":"hb_jbintro_vault_power","position":[-660,2404,-140],"parameters":{"radius":200,"measured":"3D, from the character to the button: height counts too","button":"hb_jbintro_vault_power","id":"0x3bc7","shape":"Capsule","size":[400,400,400]}}
   ]
 }

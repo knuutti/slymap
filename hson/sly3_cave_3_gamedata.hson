@@ -18,6 +18,7 @@
     {"type":"Warp Point","name":"Warp point","position":[2576,-6258,-861],"parameters":{}},
     {"type":"NPC Route: Others","name":"NPC jumps","position":[-471,-429,-8625],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":695,"height":[-429,14],"points":[[0,0],[-477,245]]}},
     {"type":"NPC Route: Others","name":"NPC walks","position":[-948,14,-8380],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":1341,"height":[14,72],"points":[[0,0],[-1196,602]]}},
-    {"type":"NPC Route: Others","name":"NPC jumps","position":[-2144,72,-7778],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":862,"height":[-695,72],"points":[[0,0],[-326,223]]}}
+    {"type":"NPC Route: Others","name":"NPC jumps","position":[-2144,72,-7778],"parameters":{"jobName":"Spelunking","step":"t2_bridge_cave_miniboss","script":"0xa53","length":862,"height":[-695,72],"points":[[0,0],[-326,223]]}},
+    {"type":"Interaction Area","name":"Loads: Outback Hub","position":[22,-248,-10301],"parameters":{"jobName":"Spelunking","radius":350,"measured":"3D, from the character to the button: height counts too","id":"0x1cec2","completesOrStarts":["t2_bridge_cave_leave"],"shape":"Capsule","size":[700,700,700]}}
   ]
 }

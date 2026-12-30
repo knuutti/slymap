@@ -1764,16 +1764,16 @@
     "preview": "previews/sly2/india2-125ee206ed.webp"
   },
   "sly2/prague1": {
-    "hash": "151a023b2c",
+    "hash": "9381e212e0",
     "size": [
       10200,
       11160
     ],
-    "tiles": "tiles/sly2/prague1/151a023b2c/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly2/prague1/9381e212e0/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly2/prague1-151a023b2c.webp"
+    "preview": "previews/sly2/prague1-9381e212e0.webp"
   },
   "sly2/prague2": {
     "hash": "b4bd2932f6",

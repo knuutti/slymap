@@ -1176,16 +1176,16 @@
     "preview": "previews/sly1/sly1-a-daring-rescue-ec030a0c64.webp"
   },
   "sly1/sly1-a-deadly-dance": {
-    "hash": "a09869518d",
+    "hash": "c56292d46a",
     "size": [
       6120,
       6200
     ],
-    "tiles": "tiles/sly1/sly1-a-deadly-dance/a09869518d/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly1/sly1-a-deadly-dance/c56292d46a/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/sly1/sly1-a-deadly-dance-a09869518d.webp"
+    "preview": "previews/sly1/sly1-a-deadly-dance-c56292d46a.webp"
   },
   "sly1/sly1-a-desperate-race": {
     "hash": "1399edd0d9",

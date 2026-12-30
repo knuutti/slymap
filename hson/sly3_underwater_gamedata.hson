@@ -1,6 +1,6 @@
 {
   "objects": [
-    {"type":"Event Trigger","name":"0x403b","position":[48116,-779,5858],"parameters":{"plays":["0x1141"],"object":"0x403b","height":[-2649,1091],"vertices":[[-2275,-46],[2056,-977],[2276,47],[-2055,978]]}},
+    {"type":"Dialogue Trigger","name":"0x403b","position":[48116,-779,5858],"parameters":{"plays":["0x1141"],"object":"0x403b","height":[-2649,1091],"vertices":[[-2275,-46],[2056,-977],[2276,47],[-2055,978]]}},
     {"type":"Entrance","name":"entrance_dive_tunnel","position":[51661,24999,262],"parameters":{"jobName":"The Dark Current"}},
     {"type":"Entrance","name":"entrance_dive_boss","position":[9644,-59946,-97],"parameters":{"jobName":"The Dark Current"}},
     {"type":"Cutscene Trigger","name":"t6_dive_tunnel","position":[8384,0,-60200],"parameters":{"jobName":"The Dark Current","step":["t6_dive_tunnel (starts)"],"plays":["0x1143","0x1145"],"object":"0x403a","height":[-2438,2438],"vertices":[[-1315,-2702],[1314,-2702],[1314,2701],[-1315,2701]]}}

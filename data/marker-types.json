@@ -1,7 +1,7 @@
 {
   "Bottle":         { "iconBy": "game", 
                       "icons": {"sly4": "icons/sly4_bottle.png", "sly2": "icons/bottle.png", "sly1": "icons/bottle.png" } },
-  "Job Triggers":   { "color": "#e6194b", "iconBy": "jobType",
+  "Job Triggers":   { "color": "#e6194b", "label": "Job Triggers (old points)", "iconBy": "jobType",
                       "icons": { "sly": "icons/sly_sq.png", "murray": "icons/murray_sq.png", "bentley": "icons/bentley_sq.png" } },
   "Job Trigger":   { "color": "#e6194b", "iconBy": "jobType",
                       "icons": { "sly": "icons/sly_sq.png", "murray": "icons/murray_sq.png", "bentley": "icons/bentley_sq.png" } },

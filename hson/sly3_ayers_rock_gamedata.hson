@@ -14,7 +14,7 @@
     {"type":"Event Trigger","name":"vb_aim1","position":[389,0,12496],"parameters":{"refersTo":["xfm_bomb_target"],"height":[-4257,4257],"vertices":[[-7334,-4257],[7334,-4257],[7334,4256],[-7334,4256]]}},
     {"type":"Entrance","name":"entrance_boss_b_intro","position":[-891,-16,852],"parameters":{}},
     {"type":"Entrance","name":"entrance_heist_boss_c","position":[-4033,2697,-294],"parameters":{"jobName":"OP: Moon Crash"}},
-    {"type":"Job Step Trigger","name":"vb_boss_c_fail_maxdist","position":[-5005,1908,3701],"parameters":{"jobName":"OP: Moon Crash","refersTo":["m2_heist"],"usedBy":["o_macro|m2_heist"],"height":[-592,4408],"vertices":[[-8799,-1678],[-8390,-6351],[-4797,-9366],[-124,-8957],[8799,1678],[8390,6351],[4797,9366],[124,8957]]}},
+    {"type":"Job Step Trigger","name":"vb_boss_c_fail_maxdist","position":[-5005,1908,3701],"parameters":{"note":"Triggers on leaving: outside the inner outline, or above / below the height range. The outer edge is only drawn to show the area.","jobName":"OP: Moon Crash","refersTo":["m2_heist"],"usedBy":["o_macro|m2_heist"],"height":[-592,4408],"vertices":[[-5163,-10526],[-9469,-6913],[-9959,-1312],[-438,10036],[5163,10526],[9469,6912],[9959,1312],[438,-10036]],"holes":[[[-4797,-9366],[-8390,-6351],[-8799,-1678],[124,8957],[4797,9366],[8390,6351],[8799,1678],[-124,-8957]]]}},
     {"type":"Warp Point","name":"warp_tower_2","position":[350,-96,2137],"parameters":{}},
     {"type":"Warp Point","name":"warp_tower_1","position":[82,297,173],"parameters":{}},
     {"type":"Entrance","name":"entrance_default","position":[135,315,187],"parameters":{}},

@@ -175,7 +175,7 @@
     {"type":"Entrance","name":"entrance_heist_dragon_intro","position":[996,2048,4700],"parameters":{"jobName":"OP: Wedding Crasher"}},
     {"type":"Interaction Point","name":"t4_heist_enter_hall","position":[1014,1090,3211],"parameters":{"jobName":"OP: Wedding Crasher","completesOrStarts":["t4_heist_enter_hall"],"startsCutscene":["0xec9"]}},
     {"type":"Entrance","name":"entrance_heist_enter_hall_intro","position":[-54,8226,6414],"parameters":{"jobName":"OP: Wedding Crasher"}},
-    {"type":"Event Trigger","name":"vb_heist_webcam_fail","position":[-2937,3250,7759],"parameters":{"jobName":"OP: Wedding Crasher","height":[2473,4027],"vertices":[[-1103,526],[-306,-1183],[1102,-526],[306,1183]]}},
+    {"type":"Event Trigger","name":"vb_heist_webcam_fail","position":[-2937,3250,7759],"parameters":{"note":"Triggers on leaving: outside the inner outline, or above / below the height range. The outer edge is only drawn to show the area.","jobName":"OP: Wedding Crasher","height":[2473,4027],"vertices":[[-378,-1382],[-1302,599],[378,1382],[1302,-599]],"holes":[[[-306,-1183],[-1103,526],[306,1183],[1102,-526]]]}},
     {"type":"Entrance","name":"entrance_heist_webcam","position":[-3272,7945,2992],"parameters":{"jobName":"OP: Wedding Crasher"}},
     {"type":"Interaction Point","name":"hb_safehouse","position":[-5177,-7586,2074],"parameters":{}},
     {"type":"Entrance","name":"entrance_outside_safehouse","position":[-5383,-7558,1942],"parameters":{}},

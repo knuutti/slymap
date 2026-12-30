@@ -1,0 +1,250 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    0.04,
+    -6.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -89.97,
+    10.45,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA04"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -83.97,
+    0.04,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA05"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -89.97,
+    -10.34,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA06"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -95.97,
+    0.04,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA07"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    -71.97,
+    -20.73,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship016"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -35.96,
+    -6.88,
+    1.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_A01"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -20.21,
+    -38.34,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    -44.95,
+    50.03,
+    2.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Masks_SYS_A1"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerA01Exit",
+   "position": [
+    0.04,
+    0.0,
+    -6.88
+   ],
+   "parameters": {
+    "object": "TriggerA01Exit",
+    "height": [
+     -4.38,
+     4.38
+    ],
+    "vertices": [
+     [
+      -1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      -1.4
+     ],
+     [
+      1.69,
+      1.39
+     ],
+     [
+      -1.69,
+      1.39
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01",
+   "position": [
+    6.49,
+    0.0,
+    50.37
+   ],
+   "parameters": {
+    "object": "TriggerCPU01",
+    "height": [
+     0.0,
+     17.51
+    ],
+    "vertices": [
+     [
+      -15.86,
+      -4.87
+     ],
+     [
+      15.86,
+      -4.87
+     ],
+     [
+      15.86,
+      4.87
+     ],
+     [
+      -15.86,
+      4.87
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerFirewallTutorial",
+   "position": [
+    -51.59,
+    0.0,
+    -38.29
+   ],
+   "parameters": {
+    "object": "TriggerFirewallTutorial",
+    "height": [
+     0.0,
+     17.51
+    ],
+    "vertices": [
+     [
+      -4.87,
+      -15.86
+     ],
+     [
+      4.87,
+      -15.86
+     ],
+     [
+      4.87,
+      15.86
+     ],
+     [
+      -4.87,
+      15.86
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerShootTutorial",
+   "position": [
+    -73.23,
+    0.0,
+    21.29
+   ],
+   "parameters": {
+    "object": "TriggerShootTutorial",
+    "height": [
+     0.0,
+     17.51
+    ],
+    "vertices": [
+     [
+      -15.86,
+      -4.86
+     ],
+     [
+      15.86,
+      -4.86
+     ],
+     [
+      15.86,
+      4.87
+     ],
+     [
+      -15.86,
+      4.87
+     ]
+    ]
+   }
+  }
+ ]
+}

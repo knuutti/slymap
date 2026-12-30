@@ -843,6 +843,44 @@
    "parameters": {
     "yaw": 90
    }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    0,
+    25000,
+    -100
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    161,
+    25000,
+    -4150
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
   }
  ]
 }

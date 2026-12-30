@@ -1,0 +1,426 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    316.65,
+    -6.82,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA19"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -65.75,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA045"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -58.83,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA046"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -51.9,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA047"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -44.97,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA048"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -38.04,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA049"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.67,
+    -31.11,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA050"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    376.67,
+    -20.72,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA052"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    388.67,
+    -20.72,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA053"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    400.67,
+    -20.72,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA054"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    412.67,
+    -20.72,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA055"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -24.18,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA056"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -31.11,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA057"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -38.04,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA058"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -44.97,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA059"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -51.9,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA060"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -58.83,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA061"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    418.67,
+    -65.75,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA062"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    412.67,
+    -69.22,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA063"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    400.67,
+    -69.22,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA064"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    388.67,
+    -69.22,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA065"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    376.67,
+    -69.22,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA066"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    322.64,
+    -51.88,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA067"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    322.64,
+    -58.81,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA068"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -62.27,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA069"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    310.64,
+    -58.81,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA070"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    310.64,
+    -51.88,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA071"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -48.42,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA072"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    394.69,
+    -44.99,
+    -40.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    368.79,
+    -76.22,
+    -39.26
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA045"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    384.51,
+    -76.33,
+    -39.26
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA046"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    316.64,
+    -17.01,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrierA"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    316.61,
+    -55.3,
+    -40.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship015"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    412.7,
+    -83.08,
+    -39.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_B02"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    370.67,
+    -24.15,
+    -38.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Masks_SYS_B3"
+   }
+  }
+ ]
+}

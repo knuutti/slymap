@@ -159,5 +159,20 @@
   "Hack Warp Pool": { "color": "#ff4d5e" },
   "Hack Propeller": { "color": "#2f6fdf" },
   "Hack Avatar Garage": { "color": "#9be564" },
-  "Hack Enemy Generator": { "color": "#e6194b" }
+  "Hack Enemy Generator": { "color": "#e6194b" },
+  "Time Charge": { "color": "#c77dff" },
+  "Atom": { "color": "#ffb000" },
+  "Bumper": { "color": "#7f8cff" },
+  "Moving Board": { "color": "#42d4f4" },
+  "Hack Goal": { "color": "#3cb44b" },
+  "Ion Bit": { "color": "#ffe119" },
+  "Mega Bit": { "color": "#ff9f1c" },
+  "Hack Health": { "color": "#2dd4bf" },
+  "Bomb": { "color": "#ff3b6b" },
+  "Bomb Block": { "color": "#d62828" },
+  "Point Box": { "color": "#b5ff5a" },
+  "Enemy Block": { "color": "#a05cff" },
+  "Hack Enemy Path": { "color": "#1e90ff" },
+  "Hack Laser": { "color": "#ff5e3a" },
+  "Hack Port Area": { "color": "#8ff0a4", "label": "Hack Port Docking Area" }
 }

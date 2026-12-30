@@ -1,0 +1,114 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    358.09,
+    -135.03,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA17"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    358.05,
+    -79.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA01"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    358.03,
+    -107.31,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    365.56,
+    -128.06,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA059"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    350.31,
+    -128.01,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA060"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    392.82,
+    -96.9,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    323.25,
+    -96.93,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship02"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    358.03,
+    -51.9,
+    1.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_J01"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    357.98,
+    -121.08,
+    2.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SYS_J1"
+   }
+  }
+ ]
+}

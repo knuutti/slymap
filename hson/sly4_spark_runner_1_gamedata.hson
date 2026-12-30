@@ -1,0 +1,1642 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -21.22,
+    -17.84,
+    -16.92
+   ],
+   "parameters": {
+    "object": "INST_BumperA1016"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    23.78,
+    -17.84,
+    -16.92
+   ],
+   "parameters": {
+    "object": "INST_BumperA1020"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    23.08,
+    374.84,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1021"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -55.81,
+    -366.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperA1025"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -55.81,
+    -321.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperA1026"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    23.08,
+    269.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1027"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -21.92,
+    269.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1028"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    23.78,
+    86.96,
+    -15.63
+   ],
+   "parameters": {
+    "object": "INST_BumperA1030"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -21.22,
+    86.96,
+    -15.63
+   ],
+   "parameters": {
+    "object": "INST_BumperA1031"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -261.92,
+    374.8,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1032"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -261.92,
+    269.88,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1033"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -231.91,
+    239.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperA1034"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -372.4,
+    -98.45,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1031"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -14.42,
+    404.84,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1038"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -104.42,
+    404.84,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1039"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -89.42,
+    239.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1040"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -59.42,
+    239.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1042"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -334.9,
+    -135.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1043"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -409.9,
+    -135.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1044"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -123.31,
+    -291.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1045"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -123.31,
+    -396.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1046"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -153.31,
+    -396.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1047"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -153.31,
+    -291.14,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1048"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -409.9,
+    -323.45,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1049"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -387.4,
+    -345.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperB1050"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -209.4,
+    239.82,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1051"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -134.47,
+    404.84,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1054"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -224.47,
+    404.84,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperB1055"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -402.4,
+    -105.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1024"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -342.4,
+    -105.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1025"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -78.31,
+    -313.64,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1028"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -78.31,
+    -373.64,
+    -22.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1029"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -74.42,
+    412.34,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperD1034"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -44.42,
+    412.34,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperD1035"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -342.4,
+    -165.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1036"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -402.4,
+    -165.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1037"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -409.9,
+    -300.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1042"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -364.9,
+    -345.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1043"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -409.9,
+    -345.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BumperD1044"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -194.47,
+    412.34,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperD1045"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -164.47,
+    412.34,
+    -4.76
+   ],
+   "parameters": {
+    "object": "INST_BumperD1046"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -183.32,
+    -343.52,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups02"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -93.21,
+    -343.52,
+    -18.41
+   ],
+   "parameters": {
+    "object": "INST_TimePickups03"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -0.11,
+    292.48,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups04"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -167.91,
+    -334.77,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups05"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -153.27,
+    -326.02,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups06"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -138.25,
+    -319.94,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups07"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -123.23,
+    -325.83,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups08"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -108.78,
+    -334.77,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups09"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -108.78,
+    -352.45,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups010"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -123.04,
+    -361.58,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups011"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -138.25,
+    -367.67,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups012"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -153.46,
+    -361.58,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups013"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -168.1,
+    -352.45,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups014"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -289.61,
+    -336.14,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups015"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -289.61,
+    -330.6,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups016"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -289.61,
+    -325.07,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups017"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -13.58,
+    4.38,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups018"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    1.38,
+    4.38,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups019"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    16.99,
+    4.38,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups020"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    16.99,
+    65.7,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups021"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    1.38,
+    65.7,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups022"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -13.58,
+    65.7,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups023"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -34.97,
+    49.66,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups024"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -22.78,
+    49.66,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups025"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    25.54,
+    49.66,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups026"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    38.15,
+    49.66,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups027"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    38.15,
+    34.9,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups028"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    25.54,
+    34.9,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups029"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -22.78,
+    34.9,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups030"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -34.97,
+    34.9,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups031"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    38.15,
+    19.54,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups032"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    25.54,
+    19.54,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups033"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -22.78,
+    19.54,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups034"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -34.97,
+    19.54,
+    -12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups035"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -4.94,
+    -89.21,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups036"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -12.06,
+    -89.21,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups037"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -18.54,
+    -89.21,
+    -17.84
+   ],
+   "parameters": {
+    "object": "INST_TimePickups038"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -119.64,
+    291.71,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups039"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -152.04,
+    321.47,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups040"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -178.72,
+    291.71,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups041"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -238.23,
+    291.71,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups042"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -238.23,
+    351.45,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups043"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -208.73,
+    262.24,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups044"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -208.73,
+    382.02,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups045"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -149.42,
+    382.02,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups046"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -89.42,
+    382.02,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups047"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -29.42,
+    382.02,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups048"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    0.02,
+    351.72,
+    -1.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups049"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -251.43,
+    394.34,
+    -4.26
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1004"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    12.58,
+    394.34,
+    -4.26
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1005"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -251.43,
+    250.32,
+    -4.26
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1006"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -42.0,
+    78.0,
+    -15.6
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1007"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -42.0,
+    -9.0,
+    -15.6
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1008"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    45.0,
+    -9.0,
+    -15.6
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1009"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    45.0,
+    78.0,
+    -15.6
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1010"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -198.0,
+    -318.0,
+    -22.9
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1011"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -198.0,
+    -369.0,
+    -22.9
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA1012"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    1.28,
+    34.46,
+    -15.13
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardA1005"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    -103.72,
+    34.46,
+    -15.13
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardB1003"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    106.28,
+    34.46,
+    -15.13
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardB1004"
+   }
+  },
+  {
+   "type": "Hack Goal",
+   "name": "Goal",
+   "position": [
+    -372.4,
+    -135.95,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_BowlCupFinishA1001"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -175.81,
+    -298.64,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA1016"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -100.81,
+    -298.64,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA1018"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -100.81,
+    -388.64,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA1019"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -175.81,
+    -388.64,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA1020"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -138.31,
+    -343.64,
+    -23.99
+   ],
+   "parameters": {
+    "object": "INST_PitHazardB1001"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -59.42,
+    292.32,
+    -3.09
+   ],
+   "parameters": {
+    "object": "Spawn_Player_Default"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01",
+   "position": [
+    2.3,
+    -11.04,
+    93.87
+   ],
+   "parameters": {
+    "object": "TriggerCPU01",
+    "height": [
+     -24.86,
+     2.78
+    ],
+    "vertices": [
+     [
+      -23.89,
+      -8.27
+     ],
+     [
+      23.89,
+      -8.27
+     ],
+     [
+      23.89,
+      8.26
+     ],
+     [
+      -23.89,
+      8.26
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU02",
+   "position": [
+    -376.21,
+    -20.01,
+    -172.38
+   ],
+   "parameters": {
+    "object": "TriggerCPU02",
+    "height": [
+     -31.82,
+     -8.2
+    ],
+    "vertices": [
+     [
+      -23.89,
+      -8.27
+     ],
+     [
+      23.89,
+      -8.27
+     ],
+     [
+      23.89,
+      8.26
+     ],
+     [
+      -23.89,
+      8.26
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Tutorial_End",
+   "position": [
+    -212.71,
+    -17.14,
+    -337.93
+   ],
+   "parameters": {
+    "object": "Trigger_Tutorial_End",
+    "height": [
+     -24.11,
+     -10.17
+    ],
+    "vertices": [
+     [
+      -1.48,
+      -26.07
+     ],
+     [
+      1.48,
+      -26.07
+     ],
+     [
+      1.48,
+      26.07
+     ],
+     [
+      -1.48,
+      26.07
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Tutorial_Jump",
+   "position": [
+    0.04,
+    -22.07,
+    -13.82
+   ],
+   "parameters": {
+    "object": "Trigger_Tutorial_Jump",
+    "height": [
+     -29.04,
+     -15.1
+    ],
+    "vertices": [
+     [
+      -26.07,
+      -1.48
+     ],
+     [
+      26.07,
+      -1.48
+     ],
+     [
+      26.07,
+      1.48
+     ],
+     [
+      -26.07,
+      1.48
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Tutorial_Jump_End",
+   "position": [
+    -29.98,
+    -22.07,
+    -315.87
+   ],
+   "parameters": {
+    "object": "Trigger_Tutorial_Jump_End",
+    "height": [
+     -29.04,
+     -15.1
+    ],
+    "vertices": [
+     [
+      -26.07,
+      -1.48
+     ],
+     [
+      26.07,
+      -1.48
+     ],
+     [
+      26.07,
+      1.48
+     ],
+     [
+      -26.07,
+      1.48
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Tutorial_Start",
+   "position": [
+    -59.42,
+    -0.79,
+    293.05
+   ],
+   "parameters": {
+    "object": "Trigger_Tutorial_Start",
+    "height": [
+     -5.26,
+     3.69
+    ],
+    "vertices": [
+     [
+      -7.29,
+      -8.27
+     ],
+     [
+      7.28,
+      -8.27
+     ],
+     [
+      7.28,
+      8.27
+     ],
+     [
+      -7.29,
+      8.27
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialCharger",
+   "position": [
+    -119.43,
+    -0.79,
+    291.85
+   ],
+   "parameters": {
+    "object": "TriggerTutorialCharger",
+    "height": [
+     -5.26,
+     3.69
+    ],
+    "vertices": [
+     [
+      -3.92,
+      -2.73
+     ],
+     [
+      3.92,
+      -2.73
+     ],
+     [
+      3.92,
+      2.73
+     ],
+     [
+      -3.92,
+      2.73
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialEdge",
+   "position": [
+    -89.08,
+    -22.07,
+    -344.64
+   ],
+   "parameters": {
+    "object": "TriggerTutorialEdge",
+    "height": [
+     -29.04,
+     -15.1
+    ],
+    "vertices": [
+     [
+      -1.48,
+      -26.07
+     ],
+     [
+      1.48,
+      -26.07
+     ],
+     [
+      1.48,
+      26.06
+     ],
+     [
+      -1.48,
+      26.06
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerTutorialGoal",
+   "position": [
+    -337.72,
+    -22.0,
+    -309.55
+   ],
+   "parameters": {
+    "object": "TriggerTutorialGoal",
+    "height": [
+     -26.48,
+     -17.52
+    ],
+    "vertices": [
+     [
+      -8.26,
+      -18.36
+     ],
+     [
+      8.27,
+      -18.36
+     ],
+     [
+      8.27,
+      18.36
+     ],
+     [
+      -8.26,
+      18.36
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_GameGoal",
+   "position": [
+    -372.4,
+    -39.93,
+    -135.92
+   ],
+   "parameters": {
+    "object": "Trigger_GameGoal",
+    "height": [
+     -44.41,
+     -35.45
+    ],
+    "vertices": [
+     [
+      -7.29,
+      -8.26
+     ],
+     [
+      7.28,
+      -8.26
+     ],
+     [
+      7.28,
+      8.27
+     ],
+     [
+      -7.29,
+      8.27
+     ]
+    ]
+   }
+  }
+ ]
+}

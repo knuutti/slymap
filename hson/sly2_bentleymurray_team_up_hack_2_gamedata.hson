@@ -256,6 +256,63 @@
     "id": "0x6ca2",
     "yaw": 90
    }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    1605,
+    25000,
+    4076
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    -1136,
+    25000,
+    4064
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    238,
+    25000,
+    4082
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
   }
  ]
 }

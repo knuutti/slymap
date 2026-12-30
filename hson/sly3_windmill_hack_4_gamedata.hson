@@ -424,6 +424,25 @@
     "object": "entrance_windmill_hack_board",
     "id": "0x16ca1"
    }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    -699,
+    25000,
+    0
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
   }
  ]
 }

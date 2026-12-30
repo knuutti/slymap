@@ -1,0 +1,234 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    12.02,
+    -83.17,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    12.04,
+    -6.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_Lock01"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    -36.0,
+    -83.14,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey01"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -53.98,
+    -51.91,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB029"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -53.98,
+    -38.05,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB030"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    30.07,
+    -51.91,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB031"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    30.07,
+    -38.05,
+    0.01
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB032"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    1.92,
+    -79.46,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA045"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    14.02,
+    -72.87,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA046"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -26.12,
+    -79.7,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA047"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -37.88,
+    -72.52,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA048"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    13.99,
+    -17.47,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA049"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    2.04,
+    -10.49,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA050"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -53.98,
+    -38.05,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA010"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    30.07,
+    -51.93,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA011"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    30.07,
+    -38.05,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA012"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Tank drone spawner",
+   "position": [
+    -53.98,
+    -51.93,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_DroneTankA09"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -35.96,
+    -6.89,
+    1.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_E01"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    -11.99,
+    -83.14,
+    2.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SYS_E1"
+   }
+  }
+ ]
+}

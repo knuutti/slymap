@@ -1,0 +1,690 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -115.15,
+    110.81,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA07"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    -91.15,
+    166.23,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA02"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    -91.15,
+    131.59,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -90.94,
+    148.91,
+    -119.5
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA022"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -117.41,
+    121.32,
+    -119.5
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA023"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -105.39,
+    114.36,
+    -119.5
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA024"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    117.74,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0388"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    124.66,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0389"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    138.52,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0390"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0391"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    128.13,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0392"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    121.2,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0393"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    121.2,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0394"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    128.13,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0395"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0396"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -121.15,
+    141.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0398"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -121.15,
+    148.91,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0399"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -115.15,
+    145.45,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0400"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -121.15,
+    155.84,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0401"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -115.15,
+    152.38,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0402"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -121.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0403"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -115.15,
+    159.3,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0404"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -115.15,
+    131.59,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0405"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -121.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0406"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -109.15,
+    141.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0407"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -109.15,
+    148.91,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0408"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -109.15,
+    155.84,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0409"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -109.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0410"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -109.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0411"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -115.15,
+    166.23,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0412"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    138.52,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0413"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -73.15,
+    141.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0414"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -73.15,
+    148.91,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0415"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    145.45,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0416"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -73.15,
+    155.84,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0417"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    152.38,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0418"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -73.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0419"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    159.3,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0420"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    131.59,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0421"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -73.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0422"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -61.15,
+    141.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0423"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -61.15,
+    148.91,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0424"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -61.15,
+    155.84,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0425"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -61.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0426"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -61.15,
+    135.06,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0427"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -67.15,
+    166.23,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0428"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    180.09,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0430"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    159.3,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0431"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -91.15,
+    173.16,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0432"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    169.7,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0433"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0434"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -97.15,
+    176.63,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0435"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    176.63,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0436"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    162.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0437"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -85.15,
+    169.7,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0438"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    -115.15,
+    138.52,
+    -118.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskB05"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -37.15,
+    148.91,
+    -119.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_O04"
+   }
+  }
+ ]
+}

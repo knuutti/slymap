@@ -322,6 +322,63 @@
     "yaw": 3,
     "spawns": "Enemy"
    }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    -102,
+    25000,
+    -1047
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    -815,
+    25000,
+    -5388
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Hack Port Area",
+   "name": "Port docking area",
+   "position": [
+    -2155,
+    25000,
+    -2545
+   ],
+   "parameters": {
+    "object": "hack_lock",
+    "shape": "Capsule",
+    "radius": 50,
+    "size": [
+     100,
+     100,
+     100
+    ]
+   }
   }
  ]
 }

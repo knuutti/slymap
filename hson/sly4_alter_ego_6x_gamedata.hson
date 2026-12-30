@@ -1,0 +1,480 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    40.55,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00422"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    5.69,
+    10.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00425"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    10.51,
+    10.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00427"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    15.39,
+    10.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00676"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    5.69,
+    -9.66,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00677"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    10.51,
+    -9.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00678"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    15.39,
+    -9.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00679"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    30.36,
+    10.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00680"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    35.42,
+    10.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00681"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    25.72,
+    10.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00682"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    30.36,
+    -9.53,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00683"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    35.42,
+    -9.53,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00684"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    25.72,
+    -9.59,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00685"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    5.69,
+    -4.54,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00686"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    10.51,
+    -4.49,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00687"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    15.39,
+    -4.49,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00688"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    5.69,
+    5.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00689"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    10.51,
+    5.74,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00690"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    15.39,
+    5.74,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00691"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    20.23,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00692"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    58.0,
+    5.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00693"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    58.0,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00694"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    58.0,
+    -5.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00695"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    167.5,
+    -13.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb0021"
+   }
+  },
+  {
+   "type": "Mega Bit",
+   "name": "Mega Bit",
+   "position": [
+    167.3,
+    -5.7,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoMegaBit0006"
+   }
+  },
+  {
+   "type": "Hack Health",
+   "name": "Health",
+   "position": [
+    167.5,
+    -9.72,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoHealth0019"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    106.32,
+    0.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolB04"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    -9.5,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Level0xWave02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Level0xWave03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    25.43,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Level0xWave04"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    71.88,
+    0.26,
+    0.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_HID_1"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01_005",
+   "position": [
+    41.03,
+    -0.56,
+    -0.43
+   ],
+   "parameters": {
+    "object": "TriggerCPU01_005",
+    "height": [
+     -14.09,
+     12.96
+    ],
+    "vertices": [
+     [
+      -2.79,
+      -17.51
+     ],
+     [
+      2.78,
+      -17.51
+     ],
+     [
+      2.78,
+      17.51
+     ],
+     [
+      -2.79,
+      17.51
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Level0xGameGoal",
+   "position": [
+    106.32,
+    -0.56,
+    0.5
+   ],
+   "parameters": {
+    "object": "Trigger_Level0xGameGoal",
+    "height": [
+     -14.09,
+     12.96
+    ],
+    "vertices": [
+     [
+      -2.26,
+      -2.52
+     ],
+     [
+      2.26,
+      -2.52
+     ],
+     [
+      2.26,
+      2.52
+     ],
+     [
+      -2.26,
+      2.52
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_Level0xWarp",
+   "position": [
+    91.0,
+    -0.56,
+    0.0
+   ],
+   "parameters": {
+    "object": "Trigger_Level0xWarp",
+    "height": [
+     -14.09,
+     12.96
+    ],
+    "vertices": [
+     [
+      -2.79,
+      -17.51
+     ],
+     [
+      2.79,
+      -17.51
+     ],
+     [
+      2.79,
+      17.51
+     ],
+     [
+      -2.79,
+      17.51
+     ]
+    ]
+   }
+  }
+ ]
+}

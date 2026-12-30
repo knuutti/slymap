@@ -1,0 +1,378 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -132.0,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -131.96,
+    -48.46,
+    0.71
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA01"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -140.2,
+    -20.91,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -123.71,
+    -20.91,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -8.3,
+    -20.8,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA09"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    -144.0,
+    -48.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_Lock01"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    -30.0,
+    -24.25,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey01"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -48.0,
+    -48.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA01"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    29.99,
+    -45.05,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB030"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    30.0,
+    -51.98,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB031"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -24.0,
+    -69.28,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB032"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    24.0,
+    -69.28,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB033"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -96.0,
+    -27.71,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB034"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -96.0,
+    -69.28,
+    0.1
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB035"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    8.2,
+    -20.8,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA010"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -39.62,
+    -41.58,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA011"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -39.68,
+    -55.44,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA012"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -55.78,
+    -41.58,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA013"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -55.83,
+    -55.44,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA014"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -99.94,
+    -35.42,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA015"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -100.0,
+    -61.88,
+    0.75
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA016"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    -132.0,
+    -76.21,
+    2.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskB01"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -96.0,
+    -48.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB06"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mine drone spawner",
+   "position": [
+    -24.0,
+    -69.28,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyMineDroneB0"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mine drone spawner",
+   "position": [
+    24.0,
+    -69.28,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyMineDroneB0"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Slow drone spawner",
+   "position": [
+    30.0,
+    -51.98,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SlowEnemyDroneB0"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Slow drone spawner",
+   "position": [
+    29.99,
+    -45.05,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SlowEnemyDroneB0"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mine drone spawner",
+   "position": [
+    -96.0,
+    -27.71,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyMineDroneB0"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Mine drone spawner",
+   "position": [
+    -96.0,
+    -69.28,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyMineDroneB0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -85.92,
+    -48.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -24.92,
+    -32.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  }
+ ]
+}

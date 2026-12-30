@@ -1,0 +1,402 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    310.6,
+    -232.03,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship02"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    292.6,
+    -103.85,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA20"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    292.6,
+    -186.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_Lock06"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    292.59,
+    -138.49,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA037"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    298.59,
+    -135.02,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA038"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    298.59,
+    -128.1,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA039"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    358.59,
+    -128.1,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA040"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    358.59,
+    -135.02,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA041"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    364.59,
+    -138.49,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA042"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -141.96,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA091"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -148.89,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA092"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -135.03,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA093"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -128.1,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA094"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -121.18,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA095"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -114.25,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA096"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    262.6,
+    -107.32,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA097"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    340.6,
+    -228.57,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA098"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    340.6,
+    -235.49,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA099"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    328.59,
+    -207.77,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA05"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    346.61,
+    -232.03,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey06"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    328.6,
+    -186.99,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    272.65,
+    -175.95,
+    -119.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA057"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    272.67,
+    -159.51,
+    -119.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA058"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    348.58,
+    -221.79,
+    -119.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA059"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    336.63,
+    -228.65,
+    -119.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA060"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    346.6,
+    -238.96,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0100"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    352.6,
+    -235.49,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0101"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    352.6,
+    -228.57,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0102"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    346.6,
+    -225.1,
+    -120.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0103"
+   }
+  },
+  {
+   "type": "Hack Large Enemy",
+   "name": "Giant gunship",
+   "position": [
+    328.6,
+    -152.35,
+    -120.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_GiantGunshipA01"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    328.6,
+    -103.86,
+    -119.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_B04"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    364.61,
+    -131.59,
+    -120.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Masks_SYS_B4"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    292.59,
+    -131.54,
+    -120.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Masks_SYS_B5"
+   }
+  }
+ ]
+}

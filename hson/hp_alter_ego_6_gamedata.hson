@@ -1,0 +1,2632 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Point Box",
+   "name": "Point box",
+   "position": [
+    386.25,
+    159.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoPointBox011"
+   }
+  },
+  {
+   "type": "Point Box",
+   "name": "Point box",
+   "position": [
+    387.5,
+    62.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoPointBox012"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    87.88,
+    5.21,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskC6"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    161.82,
+    -1.46,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskC7"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    347.95,
+    16.63,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskC8"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    470.0,
+    243.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskC9"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    -0.02,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00218"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    26.48,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00219"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    47.48,
+    -7.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00221"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    57.48,
+    -7.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00222"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    64.33,
+    -3.58,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00223"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    79.98,
+    5.25,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00224"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    94.98,
+    5.25,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00226"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    105.23,
+    2.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00227"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    111.44,
+    0.2,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00228"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    132.09,
+    3.82,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00229"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    118.68,
+    -0.58,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00230"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    138.35,
+    7.15,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00231"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    183.86,
+    2.87,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00233"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    173.7,
+    -4.44,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00236"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    179.15,
+    -0.84,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00237"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    166.31,
+    -4.42,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00238"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    145.06,
+    7.07,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00240"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    189.6,
+    6.2,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00241"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    222.73,
+    -0.97,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00242"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    247.74,
+    -0.78,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00243"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    265.33,
+    -1.46,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00244"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    307.38,
+    4.06,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00245"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    125.23,
+    0.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00246"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    202.48,
+    3.37,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00247"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    156.71,
+    1.67,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00248"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    151.51,
+    5.47,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00249"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    13.23,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00250"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    288.81,
+    -1.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00251"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    312.28,
+    8.92,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00253"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    336.58,
+    18.53,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00254"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    340.52,
+    23.06,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00255"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    370.78,
+    143.3,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00256"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    374.5,
+    152.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00257"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    391.5,
+    62.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00261"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    387.5,
+    58.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00262"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    365.17,
+    70.11,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00263"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    365.41,
+    76.44,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00264"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    396.09,
+    99.21,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00265"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    393.22,
+    112.11,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00266"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    382.79,
+    119.16,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00267"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    369.98,
+    148.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00268"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    379.26,
+    148.65,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00269"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    378.17,
+    143.31,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00270"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    371.84,
+    60.29,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00271"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    387.5,
+    66.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00272"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    302.84,
+    -0.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00294"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    318.6,
+    13.89,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00295"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    353.19,
+    28.37,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00296"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    358.44,
+    25.99,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00297"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    364.37,
+    25.34,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00298"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    369.6,
+    27.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00299"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    330.82,
+    15.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00300"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    324.67,
+    14.81,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00301"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    383.5,
+    62.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00302"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    376.5,
+    55.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00303"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    366.65,
+    63.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00304"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    380.58,
+    44.82,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00327"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    343.55,
+    27.9,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00328"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    373.91,
+    30.97,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00329"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    378.06,
+    34.61,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00330"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    380.08,
+    39.48,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00331"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    365.41,
+    83.44,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00332"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    368.22,
+    89.22,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00333"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    229.11,
+    0.95,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00334"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    235.8,
+    1.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00335"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    253.73,
+    -2.64,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00336"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    270.39,
+    1.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00337"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    277.44,
+    1.95,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00338"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    283.45,
+    0.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00339"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    295.4,
+    -1.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00340"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    33.48,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00341"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    40.72,
+    -3.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00342"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    69.04,
+    0.91,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00343"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    396.09,
+    106.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00344"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    388.02,
+    116.26,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00345"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    376.82,
+    123.18,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00346"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    372.06,
+    127.04,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00347"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    367.54,
+    123.13,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00348"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    368.35,
+    117.84,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00349"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    375.74,
+    117.85,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00350"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    392.37,
+    135.16,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00351"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    387.61,
+    139.01,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00352"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    383.09,
+    135.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00353"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    383.9,
+    129.81,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00354"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    391.29,
+    129.82,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00355"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    369.8,
+    172.77,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00357"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    367.67,
+    180.34,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00358"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    369.71,
+    189.05,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00359"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    386.94,
+    197.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00361"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    394.9,
+    204.01,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00362"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    394.86,
+    208.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00363"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    397.83,
+    221.52,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00365"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    400.09,
+    228.64,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00367"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    400.13,
+    233.53,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00368"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    400.0,
+    239.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00369"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    406.03,
+    243.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00370"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    413.28,
+    243.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00371"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    427.03,
+    243.6,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00373"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    382.53,
+    155.8,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00374"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    386.25,
+    164.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00375"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    381.73,
+    161.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00376"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    391.01,
+    161.15,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00377"
+   }
+  },
+  {
+   "type": "Ion Bit",
+   "name": "Ion Bit",
+   "position": [
+    389.92,
+    155.81,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBit00378"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    374.75,
+    168.66,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb0010"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    379.32,
+    193.12,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb0011"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    393.7,
+    215.1,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb0012"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    420.0,
+    243.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb0013"
+   }
+  },
+  {
+   "type": "Mega Bit",
+   "name": "Mega Bit",
+   "position": [
+    380.0,
+    103.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoMegaBit00013"
+   }
+  },
+  {
+   "type": "Mega Bit",
+   "name": "Mega Bit",
+   "position": [
+    347.53,
+    30.13,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoMegaBit0003"
+   }
+  },
+  {
+   "type": "Mega Bit",
+   "name": "Mega Bit",
+   "position": [
+    380.16,
+    77.88,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoMegaBit0007"
+   }
+  },
+  {
+   "type": "Hack Warp Pool",
+   "name": "Warp pool",
+   "position": [
+    449.11,
+    243.69,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_WarpPoolB2"
+   }
+  },
+  {
+   "type": "Hack Health",
+   "name": "Health",
+   "position": [
+    79.66,
+    -43.24,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoHealth0014"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    196.11,
+    5.91,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb006"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    380.5,
+    50.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb007"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    259.92,
+    -2.91,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb008"
+   }
+  },
+  {
+   "type": "Bomb",
+   "name": "Bomb",
+   "position": [
+    215.07,
+    -1.62,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_AlterEgoBomb009"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    382.5,
+    106.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock011"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    382.5,
+    101.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock012"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    347.5,
+    23.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock015"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    377.5,
+    106.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock016"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    377.5,
+    101.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock017"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    367.5,
+    183.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock018"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    367.5,
+    178.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock019"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    395.0,
+    203.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock020"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    395.0,
+    208.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock021"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    400.0,
+    233.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock022"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    400.0,
+    228.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock023"
+   }
+  },
+  {
+   "type": "Bomb Block",
+   "name": "Bomb Block",
+   "position": [
+    465.0,
+    243.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoBombBlock027"
+   }
+  },
+  {
+   "type": "Point Box",
+   "name": "Point box",
+   "position": [
+    372.25,
+    122.25,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoPointBox06"
+   }
+  },
+  {
+   "type": "Point Box",
+   "name": "Point box",
+   "position": [
+    387.75,
+    134.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoPointBox07"
+   }
+  },
+  {
+   "type": "Point Box",
+   "name": "Point box",
+   "position": [
+    374.5,
+    147.25,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EgoPointBox08"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    402.5,
+    91.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock010"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    357.5,
+    81.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock011"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    402.5,
+    63.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock012"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    402.5,
+    58.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock013"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    357.5,
+    58.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock014"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    357.5,
+    86.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock015"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    402.5,
+    133.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock016"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    402.5,
+    128.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock017"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    357.5,
+    138.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock018"
+   }
+  },
+  {
+   "type": "Enemy Block",
+   "name": "Enemy block",
+   "position": [
+    357.5,
+    128.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_EnemyBlock019"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    391.25,
+    77.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskC10"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    27.75,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_07"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    121.0,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_08"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    207.0,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_09"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Nanobot spawn",
+   "position": [
+    358.0,
+    128.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_F_Wave07_EnemyA1"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    390.6,
+    243.23,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_CORE_B"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    419.0,
+    243.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave010"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    222.72,
+    -0.02,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave03a"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    310.97,
+    7.73,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave03b"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Nanobot spawn",
+   "position": [
+    402.0,
+    91.0,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_F_Wave06_EnemyA1"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    400.25,
+    68.5,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon038"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    400.25,
+    77.0,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon087"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    397.75,
+    148.25,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon088"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    362.5,
+    148.5,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon089"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    359.75,
+    123.5,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon090"
+   }
+  },
+  {
+   "type": "Hack Turret",
+   "name": "Nano cannon",
+   "position": [
+    400.25,
+    123.5,
+    0.17
+   ],
+   "parameters": {
+    "object": "Spawn_NanoCannon091"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    13.22,
+    -0.02,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave02"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    150.47,
+    -0.02,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    347.47,
+    24.48,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave04"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    379.97,
+    40.73,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave05"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    380.05,
+    65.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave06"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    380.05,
+    94.75,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave07"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    380.05,
+    107.75,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave08"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Wave spawn",
+   "position": [
+    380.0,
+    157.75,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_Level02_Wave09"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Nanobot spawn",
+   "position": [
+    402.0,
+    133.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_F_Wave08_EnemyA1"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    295.75,
+    0.0,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_010"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    372.7,
+    29.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_011"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    390.11,
+    95.78,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_012"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start / checkpoint",
+   "position": [
+    380.98,
+    164.15,
+    0.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_016"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    371.75,
+    69.75,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Switch10"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    402.5,
+    83.5,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Switch11"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Nanobot spawn",
+   "position": [
+    402.0,
+    63.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_F_Wave05_EnemyA1"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Nanobot spawn",
+   "position": [
+    358.0,
+    58.5,
+    0.01
+   ],
+   "parameters": {
+    "object": "Spawn_F_Wave05_EnemyA2"
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    40.09,
+    0,
+    -8.53
+   ],
+   "parameters": {
+    "object": "Spline_011",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      25.04,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    70.09,
+    0,
+    7.22
+   ],
+   "parameters": {
+    "object": "Spline_013",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      35.04,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    174.09,
+    0,
+    -14.5
+   ],
+   "parameters": {
+    "object": "Spline_014",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      14.91,
+      15.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    131.59,
+    0,
+    -7.0
+   ],
+   "parameters": {
+    "object": "Spline_015",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      9.91,
+      10.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    300.59,
+    0,
+    3.0
+   ],
+   "parameters": {
+    "object": "Spline_040",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17.41,
+      17.5
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    328.06,
+    0,
+    20.5
+   ],
+   "parameters": {
+    "object": "Spline_07",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      16.94,
+      17.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    154.5,
+    0,
+    13.54
+   ],
+   "parameters": {
+    "object": "Spline_09",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      15.5,
+      -15.54
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    374.34,
+    0,
+    72.22
+   ],
+   "parameters": {
+    "object": "Spline_016",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      25.54,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    371.74,
+    0,
+    72.57
+   ],
+   "parameters": {
+    "object": "Spline_017",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      9.54
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Laser",
+   "name": "Laser",
+   "position": [
+    400.09,
+    0,
+    83.5
+   ],
+   "parameters": {
+    "object": "Spline_041",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -27.09,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Path",
+   "name": "Nanobot path",
+   "position": [
+    401.0,
+    0,
+    133.5
+   ],
+   "parameters": {
+    "object": "Spline_F_Wave08_EnemyA1",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.5,
+      0.0
+     ],
+     [
+      -4.98,
+      6.12
+     ],
+     [
+      -8.33,
+      8.23
+     ],
+     [
+      -16.59,
+      8.32
+     ],
+     [
+      -20.98,
+      4.45
+     ],
+     [
+      -25.41,
+      2.92
+     ],
+     [
+      -31.81,
+      3.24
+     ],
+     [
+      -37.64,
+      4.87
+     ],
+     [
+      -44.17,
+      4.87
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Path",
+   "name": "Nanobot path",
+   "position": [
+    400.5,
+    0,
+    63.5
+   ],
+   "parameters": {
+    "object": "Spline_F_Wave05_EnemyA1",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.46,
+      0.0
+     ],
+     [
+      -7.13,
+      4.93
+     ],
+     [
+      -13.26,
+      6.24
+     ],
+     [
+      -19.56,
+      4.75
+     ],
+     [
+      -25.71,
+      -1.0
+     ],
+     [
+      -31.64,
+      -1.0
+     ],
+     [
+      -34.98,
+      3.14
+     ],
+     [
+      -35.76,
+      6.58
+     ],
+     [
+      -35.76,
+      11.33
+     ],
+     [
+      -36.58,
+      15.8
+     ],
+     [
+      -39.77,
+      17.38
+     ],
+     [
+      -42.69,
+      17.38
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Path",
+   "name": "Nanobot path",
+   "position": [
+    359.0,
+    0,
+    58.5
+   ],
+   "parameters": {
+    "object": "Spline_F_Wave05_EnemyA2",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      16.06,
+      0.0
+     ],
+     [
+      25.13,
+      -2.31
+     ],
+     [
+      31.93,
+      -2.47
+     ],
+     [
+      37.66,
+      0.0
+     ],
+     [
+      43.25,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Path",
+   "name": "Nanobot path",
+   "position": [
+    359.18,
+    0,
+    128.25
+   ],
+   "parameters": {
+    "object": "Spline_F_Wave07_EnemyA1",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      2.38,
+      0.0
+     ],
+     [
+      6.91,
+      2.24
+     ],
+     [
+      11.58,
+      3.49
+     ],
+     [
+      18.99,
+      1.5
+     ],
+     [
+      23.27,
+      -3.93
+     ],
+     [
+      32.3,
+      -4.15
+     ],
+     [
+      41.03,
+      0.26
+     ],
+     [
+      42.97,
+      0.26
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Hack Enemy Path",
+   "name": "Nanobot path",
+   "position": [
+    401.0,
+    0,
+    91.0
+   ],
+   "parameters": {
+    "object": "Spline_F_Wave06_EnemyA1",
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -27.25,
+      0.0
+     ],
+     [
+      -32.02,
+      -1.19
+     ],
+     [
+      -36.35,
+      -3.54
+     ],
+     [
+      -41.85,
+      -4.96
+     ],
+     [
+      -43.62,
+      -4.96
+     ]
+    ]
+   }
+  }
+ ]
+}

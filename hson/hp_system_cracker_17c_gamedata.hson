@@ -1,0 +1,222 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    73.19,
+    -211.38,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -4.81,
+    -193.98,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB029"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    -4.81,
+    -180.12,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB030"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    37.19,
+    -232.12,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB031"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    91.2,
+    -173.22,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB032"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    79.23,
+    -166.3,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB033"
+   }
+  },
+  {
+   "type": "Hack Enemy Generator",
+   "name": "Enemy generator",
+   "position": [
+    79.24,
+    -180.14,
+    -79.9
+   ],
+   "parameters": {
+    "object": "INST_EnemyGeneratorB034"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    7.2,
+    -235.57,
+    -78.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskB03"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -4.81,
+    -180.14,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone010"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    37.19,
+    -232.14,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone011"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    79.24,
+    -180.14,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone012"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    79.23,
+    -166.3,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone013"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    91.21,
+    -173.22,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone014"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    -4.81,
+    -194.0,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Drone09"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    7.21,
+    -145.5,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_Q03"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    67.29,
+    -201.23,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    64.14,
+    -195.85,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    60.11,
+    -190.85,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  }
+ ]
+}

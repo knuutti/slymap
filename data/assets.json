@@ -288,244 +288,868 @@
     "preview": "previews/hackpack/hp-alter-ego-9-9ee2bd8350.webp"
   },
   "hackpack/hp-spark-runner-1": {
-    "hash": "88a2daf0a8",
+    "hash": "f13d7a822f",
     "size": [
-      6120,
-      8680
+      5440,
+      7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-1/88a2daf0a8/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-1/f13d7a822f/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
-    "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-1-88a2daf0a8.webp"
+    "levels": 5,
+    "preview": "previews/hackpack/hp-spark-runner-1-f13d7a822f.webp"
   },
   "hackpack/hp-spark-runner-10": {
-    "hash": "32ad9183fa",
+    "hash": "655cb695a0",
     "size": [
       6800,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-10/32ad9183fa/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-10/655cb695a0/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-10-32ad9183fa.webp"
+    "preview": "previews/hackpack/hp-spark-runner-10-655cb695a0.webp"
   },
   "hackpack/hp-spark-runner-11": {
-    "hash": "99dde67ad0",
+    "hash": "917f2c25c6",
     "size": [
       8160,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-11/99dde67ad0/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-11/917f2c25c6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-11-99dde67ad0.webp"
+    "preview": "previews/hackpack/hp-spark-runner-11-917f2c25c6.webp"
   },
   "hackpack/hp-spark-runner-12": {
-    "hash": "6e057f2905",
+    "hash": "268f0ef58b",
     "size": [
-      4760,
-      7440
+      6120,
+      8680
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-12/6e057f2905/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-12/268f0ef58b/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
-    "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-12-6e057f2905.webp"
+    "levels": 6,
+    "preview": "previews/hackpack/hp-spark-runner-12-268f0ef58b.webp"
   },
   "hackpack/hp-spark-runner-13": {
-    "hash": "2690f1a6d3",
+    "hash": "14f031802f",
     "size": [
-      5440,
+      6800,
       6200
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-13/2690f1a6d3/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-13/14f031802f/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-13-2690f1a6d3.webp"
+    "preview": "previews/hackpack/hp-spark-runner-13-14f031802f.webp"
   },
   "hackpack/hp-spark-runner-14": {
-    "hash": "aa114f2d4c",
+    "hash": "9cb5630346",
     "size": [
       4760,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-14/aa114f2d4c/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-14/9cb5630346/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-14-aa114f2d4c.webp"
+    "preview": "previews/hackpack/hp-spark-runner-14-9cb5630346.webp"
   },
   "hackpack/hp-spark-runner-15": {
-    "hash": "0ed2508e33",
+    "hash": "7fb39af0a5",
     "size": [
       8840,
       12400
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-15/0ed2508e33/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-15/7fb39af0a5/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-15-0ed2508e33.webp"
+    "preview": "previews/hackpack/hp-spark-runner-15-7fb39af0a5.webp"
   },
   "hackpack/hp-spark-runner-16": {
-    "hash": "d54e64f01f",
+    "hash": "72a65559a0",
     "size": [
       10200,
       8680
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-16/d54e64f01f/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-16/72a65559a0/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-16-d54e64f01f.webp"
+    "preview": "previews/hackpack/hp-spark-runner-16-72a65559a0.webp"
   },
   "hackpack/hp-spark-runner-17": {
-    "hash": "5787f57511",
+    "hash": "50a61104c4",
     "size": [
       4080,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-17/5787f57511/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-17/50a61104c4/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-17-5787f57511.webp"
+    "preview": "previews/hackpack/hp-spark-runner-17-50a61104c4.webp"
   },
   "hackpack/hp-spark-runner-18": {
-    "hash": "2345243af0",
+    "hash": "aefa8fd28f",
     "size": [
       8840,
       6200
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-18/2345243af0/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-18/aefa8fd28f/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-18-2345243af0.webp"
+    "preview": "previews/hackpack/hp-spark-runner-18-aefa8fd28f.webp"
   },
   "hackpack/hp-spark-runner-19": {
-    "hash": "b368685f46",
+    "hash": "79bf2abeba",
     "size": [
       7480,
-      9920
+      11160
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-19/b368685f46/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-19/79bf2abeba/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-19-b368685f46.webp"
+    "preview": "previews/hackpack/hp-spark-runner-19-79bf2abeba.webp"
   },
   "hackpack/hp-spark-runner-2": {
-    "hash": "232a3b8b3d",
+    "hash": "273bd395bb",
     "size": [
       6800,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-2/232a3b8b3d/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-2/273bd395bb/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-2-232a3b8b3d.webp"
+    "preview": "previews/hackpack/hp-spark-runner-2-273bd395bb.webp"
   },
   "hackpack/hp-spark-runner-20": {
-    "hash": "97fce8ca38",
+    "hash": "42c90299ec",
     "size": [
       10200,
-      11160
+      12400
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-20/97fce8ca38/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-20/42c90299ec/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-20-97fce8ca38.webp"
+    "preview": "previews/hackpack/hp-spark-runner-20-42c90299ec.webp"
   },
   "hackpack/hp-spark-runner-3": {
-    "hash": "a3e791d85b",
+    "hash": "50f32d7dab",
     "size": [
       4760,
-      4960
+      7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-3/a3e791d85b/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-3/50f32d7dab/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-3-a3e791d85b.webp"
+    "preview": "previews/hackpack/hp-spark-runner-3-50f32d7dab.webp"
   },
   "hackpack/hp-spark-runner-4": {
-    "hash": "cc5f359526",
+    "hash": "844353c5e0",
     "size": [
       4760,
       8680
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-4/cc5f359526/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-4/844353c5e0/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-4-cc5f359526.webp"
+    "preview": "previews/hackpack/hp-spark-runner-4-844353c5e0.webp"
   },
   "hackpack/hp-spark-runner-5": {
-    "hash": "638da4069d",
+    "hash": "598192a556",
     "size": [
-      7480,
+      8160,
       9920
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-5/638da4069d/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-5/598192a556/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/hackpack/hp-spark-runner-5-638da4069d.webp"
+    "preview": "previews/hackpack/hp-spark-runner-5-598192a556.webp"
   },
   "hackpack/hp-spark-runner-6": {
-    "hash": "099655618d",
+    "hash": "e9d42609c6",
     "size": [
       6800,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-6/099655618d/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-6/e9d42609c6/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-6-099655618d.webp"
+    "preview": "previews/hackpack/hp-spark-runner-6-e9d42609c6.webp"
   },
   "hackpack/hp-spark-runner-7": {
-    "hash": "ae6ecf19fb",
+    "hash": "78b7bcab78",
     "size": [
-      4760,
+      5440,
       7440
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-7/ae6ecf19fb/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-7/78b7bcab78/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-7-ae6ecf19fb.webp"
+    "preview": "previews/hackpack/hp-spark-runner-7-78b7bcab78.webp"
   },
   "hackpack/hp-spark-runner-8": {
-    "hash": "77d8f88ce3",
+    "hash": "1e73a148c7",
     "size": [
       7480,
       6200
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-8/77d8f88ce3/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-spark-runner-8/1e73a148c7/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-8-77d8f88ce3.webp"
+    "preview": "previews/hackpack/hp-spark-runner-8-1e73a148c7.webp"
   },
   "hackpack/hp-spark-runner-9": {
-    "hash": "9412af5a40",
+    "hash": "57006f7f40",
+    "size": [
+      8160,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-spark-runner-9/57006f7f40/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-spark-runner-9-57006f7f40.webp"
+  },
+  "hackpack/hp-system-cracker-10a": {
+    "hash": "eadd82d32c",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-10a/eadd82d32c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-10a-eadd82d32c.webp"
+  },
+  "hackpack/hp-system-cracker-10b": {
+    "hash": "17f8af8f4d",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-10b/17f8af8f4d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-10b-17f8af8f4d.webp"
+  },
+  "hackpack/hp-system-cracker-10c": {
+    "hash": "2cb0bdd49d",
+    "size": [
+      4080,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-10c/2cb0bdd49d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-10c-2cb0bdd49d.webp"
+  },
+  "hackpack/hp-system-cracker-11a": {
+    "hash": "861d08ee09",
+    "size": [
+      10880,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-11a/861d08ee09/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-11a-861d08ee09.webp"
+  },
+  "hackpack/hp-system-cracker-11b": {
+    "hash": "d4527e1ea8",
+    "size": [
+      9520,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-11b/d4527e1ea8/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-11b-d4527e1ea8.webp"
+  },
+  "hackpack/hp-system-cracker-11c": {
+    "hash": "e7a34c9507",
+    "size": [
+      5440,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-11c/e7a34c9507/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-11c-e7a34c9507.webp"
+  },
+  "hackpack/hp-system-cracker-12a": {
+    "hash": "a86ef7fc30",
+    "size": [
+      6120,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-12a/a86ef7fc30/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-12a-a86ef7fc30.webp"
+  },
+  "hackpack/hp-system-cracker-12b": {
+    "hash": "647e6c1a12",
+    "size": [
+      4080,
+      8680
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-12b/647e6c1a12/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-12b-647e6c1a12.webp"
+  },
+  "hackpack/hp-system-cracker-12c": {
+    "hash": "021c947447",
+    "size": [
+      3400,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-12c/021c947447/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-12c-021c947447.webp"
+  },
+  "hackpack/hp-system-cracker-13a": {
+    "hash": "83c9d13ee1",
+    "size": [
+      4760,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-13a/83c9d13ee1/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-13a-83c9d13ee1.webp"
+  },
+  "hackpack/hp-system-cracker-13b": {
+    "hash": "180ca92961",
+    "size": [
+      5440,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-13b/180ca92961/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-13b-180ca92961.webp"
+  },
+  "hackpack/hp-system-cracker-14": {
+    "hash": "04b90782ff",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-14/04b90782ff/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-14-04b90782ff.webp"
+  },
+  "hackpack/hp-system-cracker-15a": {
+    "hash": "f452cd95d6",
+    "size": [
+      3400,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-15a/f452cd95d6/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-15a-f452cd95d6.webp"
+  },
+  "hackpack/hp-system-cracker-15b": {
+    "hash": "14a4099c0b",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-15b/14a4099c0b/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-15b-14a4099c0b.webp"
+  },
+  "hackpack/hp-system-cracker-15c": {
+    "hash": "258ab973a1",
+    "size": [
+      5440,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-15c/258ab973a1/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-15c-258ab973a1.webp"
+  },
+  "hackpack/hp-system-cracker-15d": {
+    "hash": "04809acbdb",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-15d/04809acbdb/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-15d-04809acbdb.webp"
+  },
+  "hackpack/hp-system-cracker-16a": {
+    "hash": "889b4fab2d",
+    "size": [
+      5440,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-16a/889b4fab2d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-16a-889b4fab2d.webp"
+  },
+  "hackpack/hp-system-cracker-16b": {
+    "hash": "f4b7c8c45e",
+    "size": [
+      8840,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-16b/f4b7c8c45e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-16b-f4b7c8c45e.webp"
+  },
+  "hackpack/hp-system-cracker-17a": {
+    "hash": "2345d59019",
+    "size": [
+      5440,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-17a/2345d59019/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-17a-2345d59019.webp"
+  },
+  "hackpack/hp-system-cracker-17b": {
+    "hash": "2baee31564",
+    "size": [
+      6800,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-17b/2baee31564/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-17b-2baee31564.webp"
+  },
+  "hackpack/hp-system-cracker-17c": {
+    "hash": "cc06d61c3e",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-17c/cc06d61c3e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-17c-cc06d61c3e.webp"
+  },
+  "hackpack/hp-system-cracker-17d": {
+    "hash": "dd411c7561",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-17d/dd411c7561/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-17d-dd411c7561.webp"
+  },
+  "hackpack/hp-system-cracker-18a": {
+    "hash": "6d807ea90f",
+    "size": [
+      5440,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-18a/6d807ea90f/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-18a-6d807ea90f.webp"
+  },
+  "hackpack/hp-system-cracker-18b": {
+    "hash": "b7f8dfd3b9",
+    "size": [
+      4080,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-18b/b7f8dfd3b9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-18b-b7f8dfd3b9.webp"
+  },
+  "hackpack/hp-system-cracker-18c": {
+    "hash": "dfab7b9109",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-18c/dfab7b9109/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-18c-dfab7b9109.webp"
+  },
+  "hackpack/hp-system-cracker-19": {
+    "hash": "45940cf6fb",
+    "size": [
+      5440,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-19/45940cf6fb/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-19-45940cf6fb.webp"
+  },
+  "hackpack/hp-system-cracker-1a": {
+    "hash": "fd98e1ab62",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-1a/fd98e1ab62/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-1a-fd98e1ab62.webp"
+  },
+  "hackpack/hp-system-cracker-1b": {
+    "hash": "f3d68f163d",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-1b/f3d68f163d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-1b-f3d68f163d.webp"
+  },
+  "hackpack/hp-system-cracker-1c": {
+    "hash": "af6b2e2d72",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-1c/af6b2e2d72/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-1c-af6b2e2d72.webp"
+  },
+  "hackpack/hp-system-cracker-20": {
+    "hash": "1a3c0f2463",
+    "size": [
+      8160,
+      9920
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-20/1a3c0f2463/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-20-1a3c0f2463.webp"
+  },
+  "hackpack/hp-system-cracker-2a": {
+    "hash": "610b8d3768",
+    "size": [
+      4760,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-2a/610b8d3768/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-2a-610b8d3768.webp"
+  },
+  "hackpack/hp-system-cracker-2b": {
+    "hash": "f2843ecd16",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-2b/f2843ecd16/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-2b-f2843ecd16.webp"
+  },
+  "hackpack/hp-system-cracker-2c": {
+    "hash": "decea2fa4b",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-2c/decea2fa4b/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-2c-decea2fa4b.webp"
+  },
+  "hackpack/hp-system-cracker-2d": {
+    "hash": "19dfbedeb2",
+    "size": [
+      4760,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-2d/19dfbedeb2/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-2d-19dfbedeb2.webp"
+  },
+  "hackpack/hp-system-cracker-3a": {
+    "hash": "da9400155b",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-3a/da9400155b/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-3a-da9400155b.webp"
+  },
+  "hackpack/hp-system-cracker-3b": {
+    "hash": "749186da89",
+    "size": [
+      4080,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-3b/749186da89/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-3b-749186da89.webp"
+  },
+  "hackpack/hp-system-cracker-4a": {
+    "hash": "a85d9e7259",
+    "size": [
+      6120,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-4a/a85d9e7259/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-4a-a85d9e7259.webp"
+  },
+  "hackpack/hp-system-cracker-4b": {
+    "hash": "7502470642",
+    "size": [
+      4080,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-4b/7502470642/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-4b-7502470642.webp"
+  },
+  "hackpack/hp-system-cracker-5a": {
+    "hash": "2e56cbe3ad",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-5a/2e56cbe3ad/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-5a-2e56cbe3ad.webp"
+  },
+  "hackpack/hp-system-cracker-5b": {
+    "hash": "c228ec3fd7",
+    "size": [
+      4080,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-5b/c228ec3fd7/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-5b-c228ec3fd7.webp"
+  },
+  "hackpack/hp-system-cracker-5c": {
+    "hash": "166e69cf2c",
+    "size": [
+      3400,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-5c/166e69cf2c/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-5c-166e69cf2c.webp"
+  },
+  "hackpack/hp-system-cracker-6a": {
+    "hash": "1c9b28adc9",
+    "size": [
+      3400,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-6a/1c9b28adc9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 4,
+    "preview": "previews/hackpack/hp-system-cracker-6a-1c9b28adc9.webp"
+  },
+  "hackpack/hp-system-cracker-6b": {
+    "hash": "3df0ac34f9",
+    "size": [
+      3400,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-6b/3df0ac34f9/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-6b-3df0ac34f9.webp"
+  },
+  "hackpack/hp-system-cracker-6c": {
+    "hash": "2510dfc709",
+    "size": [
+      6120,
+      7440
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-6c/2510dfc709/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-6c-2510dfc709.webp"
+  },
+  "hackpack/hp-system-cracker-7a": {
+    "hash": "0d226113a1",
+    "size": [
+      8160,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-7a/0d226113a1/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-7a-0d226113a1.webp"
+  },
+  "hackpack/hp-system-cracker-7b": {
+    "hash": "85a8c7412a",
+    "size": [
+      4080,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-7b/85a8c7412a/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-7b-85a8c7412a.webp"
+  },
+  "hackpack/hp-system-cracker-7c": {
+    "hash": "430ce46a87",
     "size": [
       7480,
       4960
     ],
-    "tiles": "tiles/hackpack/hp-spark-runner-9/9412af5a40/{z}/{y}/{x}.webp",
+    "tiles": "tiles/hackpack/hp-system-cracker-7c/430ce46a87/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 5,
-    "preview": "previews/hackpack/hp-spark-runner-9-9412af5a40.webp"
+    "preview": "previews/hackpack/hp-system-cracker-7c-430ce46a87.webp"
+  },
+  "hackpack/hp-system-cracker-8a": {
+    "hash": "05f758e182",
+    "size": [
+      6800,
+      9920
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-8a/05f758e182/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-8a-05f758e182.webp"
+  },
+  "hackpack/hp-system-cracker-8b": {
+    "hash": "b52f56f62e",
+    "size": [
+      4760,
+      3720
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-8b/b52f56f62e/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-8b-b52f56f62e.webp"
+  },
+  "hackpack/hp-system-cracker-8c": {
+    "hash": "dc88963f0d",
+    "size": [
+      4080,
+      6200
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-8c/dc88963f0d/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-8c-dc88963f0d.webp"
+  },
+  "hackpack/hp-system-cracker-9a": {
+    "hash": "bf1fcd40b1",
+    "size": [
+      4760,
+      4960
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-9a/bf1fcd40b1/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/hackpack/hp-system-cracker-9a-bf1fcd40b1.webp"
+  },
+  "hackpack/hp-system-cracker-9b": {
+    "hash": "55a542d6c3",
+    "size": [
+      6120,
+      8680
+    ],
+    "tiles": "tiles/hackpack/hp-system-cracker-9b/55a542d6c3/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/hackpack/hp-system-cracker-9b-55a542d6c3.webp"
   },
   "sly1/sly1-a-cunning-disguise": {
     "hash": "c4c59d48dd",
@@ -2988,88 +3612,88 @@
     "preview": "previews/sly4/sly4-paris-streets-992d8094b6.webp"
   },
   "sly4/sly4-spark-runner-1": {
-    "hash": "aba40decf9",
+    "hash": "3d3ff32aac",
     "size": [
       10880,
       7440
     ],
-    "tiles": "tiles/sly4/sly4-spark-runner-1/aba40decf9/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly4/sly4-spark-runner-1/3d3ff32aac/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly4/sly4-spark-runner-1-aba40decf9.webp"
+    "preview": "previews/sly4/sly4-spark-runner-1-3d3ff32aac.webp"
   },
   "sly4/sly4-spark-runner-2": {
-    "hash": "8cec542ad9",
-    "size": [
-      4760,
-      7440
-    ],
-    "tiles": "tiles/sly4/sly4-spark-runner-2/8cec542ad9/{z}/{y}/{x}.webp",
-    "tileSize": 256,
-    "overlap": 2,
-    "levels": 5,
-    "preview": "previews/sly4/sly4-spark-runner-2-8cec542ad9.webp"
-  },
-  "sly4/sly4-spark-runner-3": {
-    "hash": "d9243e34e6",
-    "size": [
-      8160,
-      7440
-    ],
-    "tiles": "tiles/sly4/sly4-spark-runner-3/d9243e34e6/{z}/{y}/{x}.webp",
-    "tileSize": 256,
-    "overlap": 2,
-    "levels": 5,
-    "preview": "previews/sly4/sly4-spark-runner-3-d9243e34e6.webp"
-  },
-  "sly4/sly4-spark-runner-4": {
-    "hash": "8a1a7e9fa7",
-    "size": [
-      8160,
-      9920
-    ],
-    "tiles": "tiles/sly4/sly4-spark-runner-4/8a1a7e9fa7/{z}/{y}/{x}.webp",
-    "tileSize": 256,
-    "overlap": 2,
-    "levels": 6,
-    "preview": "previews/sly4/sly4-spark-runner-4-8a1a7e9fa7.webp"
-  },
-  "sly4/sly4-spark-runner-5": {
-    "hash": "a7f167fda1",
-    "size": [
-      8160,
-      6200
-    ],
-    "tiles": "tiles/sly4/sly4-spark-runner-5/a7f167fda1/{z}/{y}/{x}.webp",
-    "tileSize": 256,
-    "overlap": 2,
-    "levels": 5,
-    "preview": "previews/sly4/sly4-spark-runner-5-a7f167fda1.webp"
-  },
-  "sly4/sly4-spark-runner-6": {
-    "hash": "b36c7145d4",
-    "size": [
-      8840,
-      11160
-    ],
-    "tiles": "tiles/sly4/sly4-spark-runner-6/b36c7145d4/{z}/{y}/{x}.webp",
-    "tileSize": 256,
-    "overlap": 2,
-    "levels": 6,
-    "preview": "previews/sly4/sly4-spark-runner-6-b36c7145d4.webp"
-  },
-  "sly4/sly4-spark-runner-7": {
-    "hash": "6411f7b8f8",
+    "hash": "33b8e2a875",
     "size": [
       5440,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-spark-runner-2/33b8e2a875/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-spark-runner-2-33b8e2a875.webp"
+  },
+  "sly4/sly4-spark-runner-3": {
+    "hash": "6c867ad3da",
+    "size": [
+      8160,
+      7440
+    ],
+    "tiles": "tiles/sly4/sly4-spark-runner-3/6c867ad3da/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 5,
+    "preview": "previews/sly4/sly4-spark-runner-3-6c867ad3da.webp"
+  },
+  "sly4/sly4-spark-runner-4": {
+    "hash": "9676dc9ea3",
+    "size": [
+      8160,
       9920
     ],
-    "tiles": "tiles/sly4/sly4-spark-runner-7/6411f7b8f8/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly4/sly4-spark-runner-4/9676dc9ea3/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly4/sly4-spark-runner-7-6411f7b8f8.webp"
+    "preview": "previews/sly4/sly4-spark-runner-4-9676dc9ea3.webp"
+  },
+  "sly4/sly4-spark-runner-5": {
+    "hash": "a483691658",
+    "size": [
+      8840,
+      6200
+    ],
+    "tiles": "tiles/sly4/sly4-spark-runner-5/a483691658/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-spark-runner-5-a483691658.webp"
+  },
+  "sly4/sly4-spark-runner-6": {
+    "hash": "b2905700a6",
+    "size": [
+      9520,
+      11160
+    ],
+    "tiles": "tiles/sly4/sly4-spark-runner-6/b2905700a6/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-spark-runner-6-b2905700a6.webp"
+  },
+  "sly4/sly4-spark-runner-7": {
+    "hash": "a10b1bb7c0",
+    "size": [
+      5440,
+      11160
+    ],
+    "tiles": "tiles/sly4/sly4-spark-runner-7/a10b1bb7c0/{z}/{y}/{x}.webp",
+    "tileSize": 256,
+    "overlap": 2,
+    "levels": 6,
+    "preview": "previews/sly4/sly4-spark-runner-7-a10b1bb7c0.webp"
   },
   "sly4/sly4-system-cracker-1a": {
     "hash": "9fd834979a",

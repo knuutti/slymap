@@ -1,0 +1,942 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    62.0,
+    -230.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA436"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    272.0,
+    -278.5,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA477"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    272.0,
+    -227.5,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA478"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    332.0,
+    -230.5,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA479"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    377.0,
+    -230.5,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA480"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    332.0,
+    -275.5,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA481"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    152.0,
+    -275.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA482"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    77.0,
+    -230.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA483"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    89.0,
+    -215.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA484"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    152.0,
+    -230.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA485"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    160.0,
+    -275.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA486"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    160.0,
+    -230.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA487"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -50.5,
+    -425.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperB434"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    9.5,
+    -478.0,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD416"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    69.5,
+    -463.0,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD428"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    39.5,
+    -238.0,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD432"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    391.0,
+    -268.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "INST_AtomC1"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    354.5,
+    -229.0,
+    25.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups010"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    147.5,
+    -178.0,
+    18.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups018"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    46.5,
+    -343.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups021"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    243.5,
+    -289.0,
+    25.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups022"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    153.5,
+    -253.0,
+    18.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups023"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    114.5,
+    -274.0,
+    18.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups024"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    216.5,
+    -243.5,
+    18.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups025"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    216.5,
+    -262.0,
+    18.5
+   ],
+   "parameters": {
+    "object": "INST_TimePickups026"
+   }
+  },
+  {
+   "type": "Hack Goal",
+   "name": "Goal",
+   "position": [
+    -95.5,
+    -448.0,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BowlCupFinishA400"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    39.5,
+    -470.5,
+    13.0
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA18"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    47.0,
+    -313.0,
+    14.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardA3"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    62.0,
+    -373.0,
+    14.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardA5"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    189.5,
+    -253.0,
+    14.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardB1"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    -50.5,
+    -448.5,
+    14.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardB3"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    114.5,
+    -208.0,
+    14.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardB7"
+   }
+  },
+  {
+   "type": "Moving Board",
+   "name": "Trapdoor",
+   "position": [
+    279.5,
+    -253.0,
+    22.5
+   ],
+   "parameters": {
+    "object": "INST_FallingBoardB8"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -50.5,
+    -470.5,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperB1"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    77.0,
+    -283.0,
+    14.0
+   ],
+   "parameters": {
+    "object": "INST_BumperB7"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    114.5,
+    -254.0,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA7"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    62.0,
+    -305.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB1"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    47.0,
+    -365.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB2"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    62.0,
+    -320.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB3"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    47.0,
+    -380.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB4"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -28.0,
+    -470.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB5"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -28.0,
+    -425.5,
+    14.82
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardB6"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    54.5,
+    -253.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom024"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    54.5,
+    -283.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom025"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    54.5,
+    -418.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom027"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    24.5,
+    -448.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom028"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    54.5,
+    -448.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom029"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    -11.5,
+    -448.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom030"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    -11.5,
+    -429.5,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom031"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    -11.5,
+    -469.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom032"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    -28.0,
+    -448.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_Atom033"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom",
+   "position": [
+    78.5,
+    -178.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "INST_AtomC01"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    369.5,
+    -358.0,
+    32.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_LevelG"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    47.0,
+    -307.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB31"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    47.0,
+    -319.5,
+    17.5
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB32"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    62.0,
+    -343.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB33"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    62.0,
+    -379.0,
+    17.5
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB34"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    62.0,
+    -366.5,
+    17.5
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB35"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    342.0,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB21"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    369.5,
+    -281.5,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB22"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    369.5,
+    -297.5,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB23"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    369.5,
+    -268.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB24"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    360.5,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB25"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    249.5,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB61"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    265.0,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB62"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    279.5,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB63"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    309.5,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB64"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    294.5,
+    -253.0,
+    25.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB65"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    189.5,
+    -283.0,
+    18.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB71"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    189.5,
+    -252.5,
+    18.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB72"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    189.5,
+    -268.0,
+    18.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB73"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    189.5,
+    -237.5,
+    18.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB74"
+   }
+  },
+  {
+   "type": "Atom",
+   "name": "Atom (appears later)",
+   "position": [
+    189.5,
+    -220.0,
+    18.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_AtomB75"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    114.5,
+    -178.0,
+    17.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SPA_G1"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    243.5,
+    -220.0,
+    24.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SPA_G2"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    39.5,
+    -457.0,
+    16.5
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SPA_G3"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    228.5,
+    -253.0,
+    16.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SPA_G4"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    -118.5,
+    -448.0,
+    16.0
+   ],
+   "parameters": {
+    "object": "SentitySpawner_Mask_SPA_G5"
+   }
+  }
+ ]
+}

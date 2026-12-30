@@ -1,0 +1,102 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -28.75,
+    -110.85,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA01"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -33.51,
+    -41.56,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA01"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    36.04,
+    6.94,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA04"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    0.03,
+    -34.63,
+    0.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA06"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    -33.51,
+    -13.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship011"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    36.04,
+    -13.86,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship06"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -33.29,
+    -6.63,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  },
+  {
+   "type": "Hack Bead Barrier",
+   "name": "Security barrier",
+   "position": [
+    -16.58,
+    -111.04,
+    0.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_SecurityBarrier0"
+   }
+  }
+ ]
+}

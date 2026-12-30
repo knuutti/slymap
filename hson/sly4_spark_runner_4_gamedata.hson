@@ -1,0 +1,854 @@
+{
+ "type": "Locations",
+ "game": "sly4",
+ "objects": [
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    52.34,
+    109.52,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA3004"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -48.84,
+    109.52,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperA3005"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -32.5,
+    -126.9,
+    24.79
+   ],
+   "parameters": {
+    "object": "INST_BumperB3002"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    12.5,
+    -138.72,
+    22.7
+   ],
+   "parameters": {
+    "object": "INST_BumperB3005"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    213.52,
+    -220.03,
+    0.33
+   ],
+   "parameters": {
+    "object": "INST_BumperB3007"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    213.52,
+    -295.03,
+    0.33
+   ],
+   "parameters": {
+    "object": "INST_BumperB3008"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -43.34,
+    162.02,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD3000"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    443.62,
+    -287.53,
+    -23.95
+   ],
+   "parameters": {
+    "object": "INST_BumperD3002"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    46.66,
+    162.02,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD3007"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    46.66,
+    192.02,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD3020"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    -43.34,
+    192.02,
+    30.0
+   ],
+   "parameters": {
+    "object": "INST_BumperD3021"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    383.62,
+    -287.53,
+    -23.95
+   ],
+   "parameters": {
+    "object": "INST_BumperD3022"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    383.62,
+    -227.53,
+    -23.95
+   ],
+   "parameters": {
+    "object": "INST_BumperD3023"
+   }
+  },
+  {
+   "type": "Bumper",
+   "name": "Bumper",
+   "position": [
+    443.61,
+    -227.53,
+    -23.95
+   ],
+   "parameters": {
+    "object": "INST_BumperD3024"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -9.76,
+    -254.22,
+    22.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups01"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -47.49,
+    -283.32,
+    18.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups02"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    -84.49,
+    -246.9,
+    12.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups03"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    273.12,
+    -257.04,
+    4.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups04"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    207.14,
+    -257.04,
+    4.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups05"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    243.44,
+    -283.55,
+    4.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups06"
+   }
+  },
+  {
+   "type": "Time Charge",
+   "name": "Time Charge",
+   "position": [
+    243.44,
+    -229.62,
+    4.0
+   ],
+   "parameters": {
+    "object": "INST_TimePickups07"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    265.0,
+    -203.53,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4001"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    265.0,
+    -311.53,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4002"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    1.66,
+    111.16,
+    30.5
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4003"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -151.4,
+    -246.45,
+    7.52
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4004"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -28.34,
+    237.02,
+    30.5
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4005"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    31.66,
+    237.02,
+    30.5
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4006"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    17.5,
+    -188.5,
+    6.0
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4007"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    17.5,
+    -230.0,
+    6.0
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4008"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    10.0,
+    -80.0,
+    30.5
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4009"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    -30.0,
+    -52.5,
+    30.5
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4010"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    312.5,
+    -223.5,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4011"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    312.5,
+    -290.0,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4012"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    75.0,
+    -188.5,
+    6.0
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4013"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    75.0,
+    -230.0,
+    6.0
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4014"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    285.0,
+    -223.5,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4015"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Bumper hazard",
+   "position": [
+    285.0,
+    -290.0,
+    0.83
+   ],
+   "parameters": {
+    "object": "INST_BumperHazardA4016"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    49.62,
+    -208.85,
+    6.04
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardA3000"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    -85.0,
+    -101.51,
+    26.46
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardA3002"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Paddle hazard",
+   "position": [
+    65.0,
+    -101.51,
+    26.46
+   ],
+   "parameters": {
+    "object": "INST_PaddleHazardA3003"
+   }
+  },
+  {
+   "type": "Hack Goal",
+   "name": "Goal",
+   "position": [
+    413.62,
+    -257.53,
+    -23.95
+   ],
+   "parameters": {
+    "object": "INST_BowlCupFinishA4001"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -50.84,
+    132.02,
+    29.0
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA3000"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    54.16,
+    132.02,
+    29.0
+   ],
+   "parameters": {
+    "object": "INST_PitHazardA3001"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    31.66,
+    177.02,
+    29.0
+   ],
+   "parameters": {
+    "object": "INST_PitHazardB3003"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    -28.34,
+    177.02,
+    29.0
+   ],
+   "parameters": {
+    "object": "INST_PitHazardB3004"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    314.12,
+    -257.53,
+    -0.67
+   ],
+   "parameters": {
+    "object": "INST_PitHazardB3005"
+   }
+  },
+  {
+   "type": "Hack Hazard",
+   "name": "Pit hazard",
+   "position": [
+    243.52,
+    -257.53,
+    -0.67
+   ],
+   "parameters": {
+    "object": "INST_PitHazardB3006"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    1.66,
+    210.02,
+    31.43
+   ],
+   "parameters": {
+    "object": "Spawn_Player_Default"
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU01",
+   "position": [
+    221.49,
+    1.6,
+    -255.38
+   ],
+   "parameters": {
+    "object": "TriggerCPU01",
+    "height": [
+     -4.28,
+     7.48
+    ],
+    "vertices": [
+     [
+      -1.28,
+      -32.9
+     ],
+     [
+      1.29,
+      -32.9
+     ],
+     [
+      1.29,
+      32.89
+     ],
+     [
+      -1.28,
+      32.89
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU03",
+   "position": [
+    107.16,
+    7.22,
+    -205.84
+   ],
+   "parameters": {
+    "object": "TriggerCPU03",
+    "height": [
+     1.33,
+     13.1
+    ],
+    "vertices": [
+     [
+      -1.29,
+      -32.89
+     ],
+     [
+      1.28,
+      -32.89
+     ],
+     [
+      1.28,
+      32.9
+     ],
+     [
+      -1.29,
+      32.9
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU05",
+   "position": [
+    2.71,
+    32.29,
+    159.62
+   ],
+   "parameters": {
+    "object": "TriggerCPU05",
+    "height": [
+     26.41,
+     38.17
+    ],
+    "vertices": [
+     [
+      -32.89,
+      -1.29
+     ],
+     [
+      32.9,
+      -1.29
+     ],
+     [
+      32.9,
+      1.29
+     ],
+     [
+      -32.89,
+      1.29
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU06",
+   "position": [
+    -11.91,
+    17.5,
+    -252.51
+   ],
+   "parameters": {
+    "object": "TriggerCPU06",
+    "height": [
+     11.62,
+     23.38
+    ],
+    "vertices": [
+     [
+      -19.8,
+      -1.29
+     ],
+     [
+      19.79,
+      -1.29
+     ],
+     [
+      19.79,
+      1.29
+     ],
+     [
+      -19.8,
+      1.29
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerCPU07",
+   "position": [
+    -11.08,
+    32.29,
+    -99.49
+   ],
+   "parameters": {
+    "object": "TriggerCPU07",
+    "height": [
+     26.41,
+     38.17
+    ],
+    "vertices": [
+     [
+      -32.89,
+      -1.29
+     ],
+     [
+      32.9,
+      -1.29
+     ],
+     [
+      32.9,
+      1.28
+     ],
+     [
+      -32.89,
+      1.28
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "Trigger_GameGoal",
+   "position": [
+    413.81,
+    -36.9,
+    -257.53
+   ],
+   "parameters": {
+    "object": "Trigger_GameGoal",
+    "height": [
+     -37.67,
+     -36.12
+    ],
+    "vertices": [
+     [
+      -5.4,
+      -5.16
+     ],
+     [
+      5.4,
+      -5.16
+     ],
+     [
+      5.4,
+      5.16
+     ],
+     [
+      -5.4,
+      5.16
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerJumpLeft_01",
+   "position": [
+    -26.75,
+    32.79,
+    109.49
+   ],
+   "parameters": {
+    "object": "TriggerJumpLeft_01",
+    "height": [
+     21.86,
+     43.73
+    ],
+    "vertices": [
+     [
+      -17.66,
+      -5.15
+     ],
+     [
+      17.66,
+      -5.15
+     ],
+     [
+      17.66,
+      5.16
+     ],
+     [
+      -17.66,
+      5.16
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Event Trigger",
+   "name": "TriggerJumpRight_01",
+   "position": [
+    29.93,
+    32.79,
+    109.49
+   ],
+   "parameters": {
+    "object": "TriggerJumpRight_01",
+    "height": [
+     21.86,
+     43.73
+    ],
+    "vertices": [
+     [
+      -17.66,
+      -5.15
+     ],
+     [
+      17.66,
+      -5.15
+     ],
+     [
+      17.66,
+      5.16
+     ],
+     [
+      -17.66,
+      5.16
+     ]
+    ]
+   }
+  }
+ ]
+}

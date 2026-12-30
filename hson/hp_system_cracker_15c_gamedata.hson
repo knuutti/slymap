@@ -1,0 +1,882 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -94.8,
+    58.86,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier045"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -100.8,
+    55.39,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier046"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -106.8,
+    58.86,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier047"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -94.8,
+    51.93,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier048"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -100.8,
+    48.47,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier049"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -106.8,
+    51.93,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier050"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -41.99,
+    100.44,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier051"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -41.99,
+    107.37,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier052"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -47.99,
+    34.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier053"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -47.99,
+    27.7,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier054"
+   }
+  },
+  {
+   "type": "Hack Tank Barrier",
+   "name": "Tank barrier",
+   "position": [
+    -47.99,
+    20.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_TankBarrier055"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    -37.15,
+    148.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA03"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    16.85,
+    166.23,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA01"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -59.99,
+    103.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA04"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -100.8,
+    69.25,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA05"
+   }
+  },
+  {
+   "type": "Hack Propeller",
+   "name": "Propeller",
+   "position": [
+    -59.99,
+    27.7,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_PropellerA06"
+   }
+  },
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Speeder garage",
+   "position": [
+    -35.99,
+    27.7,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpeeder01"
+   }
+  },
+  {
+   "type": "Hack Power-up Spot",
+   "name": "Power Shot",
+   "position": [
+    -19.15,
+    83.11,
+    -78.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalPowerShot02"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -23.11,
+    138.5,
+    -79.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA017"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -23.06,
+    159.3,
+    -79.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA018"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -20.04,
+    34.47,
+    -79.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA019"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    -20.09,
+    20.66,
+    -79.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA020"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    16.85,
+    148.92,
+    -79.25
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA021"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    16.85,
+    117.74,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0341"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    16.85,
+    124.66,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0342"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    16.85,
+    131.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0343"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    10.85,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0344"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    10.85,
+    128.13,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0345"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    10.85,
+    121.2,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0346"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    22.85,
+    121.2,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0347"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    22.85,
+    128.13,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0348"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    22.85,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0349"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    138.52,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0350"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -13.15,
+    141.98,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0351"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -13.15,
+    148.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0354"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    145.45,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0355"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -13.15,
+    155.84,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0357"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    152.38,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0358"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -13.15,
+    162.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0360"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    159.3,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0361"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    131.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0362"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -13.15,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0363"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -1.15,
+    141.98,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0365"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -1.15,
+    148.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0366"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -1.15,
+    155.84,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0367"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -1.15,
+    162.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0368"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -1.15,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0369"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    -7.15,
+    166.23,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0370"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    138.52,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0371"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    34.85,
+    141.98,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0372"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    34.85,
+    148.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0373"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    145.45,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0374"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    34.85,
+    155.84,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0375"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    152.38,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0376"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    34.85,
+    162.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0377"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    159.3,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0378"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    131.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0379"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    34.85,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0380"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    46.85,
+    141.98,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0381"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    46.85,
+    148.91,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0382"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    46.85,
+    155.84,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0383"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    46.85,
+    162.77,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0384"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    46.85,
+    135.05,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0385"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    40.85,
+    166.23,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0386"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    52.84,
+    83.09,
+    -78.0
+   ],
+   "parameters": {
+    "object": "INST_DigitalSlyMaskB04"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    40.84,
+    103.88,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB04"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    58.84,
+    107.34,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB07"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    70.84,
+    121.2,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB08"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    28.84,
+    90.02,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB09"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    52.84,
+    76.16,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB1"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    58.84,
+    79.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB2"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Drone spawner",
+   "position": [
+    46.84,
+    79.63,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunShipB3"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    -71.99,
+    62.34,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_O03"
+   }
+  }
+ ]
+}

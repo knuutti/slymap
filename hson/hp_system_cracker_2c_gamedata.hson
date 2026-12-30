@@ -1,0 +1,402 @@
+{
+ "type": "Locations",
+ "game": "hackpack",
+ "objects": [
+  {
+   "type": "Hack Avatar Garage",
+   "name": "Spaceship garage",
+   "position": [
+    262.64,
+    -37.99,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_GarageSpaceship01"
+   }
+  },
+  {
+   "type": "Hack Port",
+   "name": "Docking gate",
+   "position": [
+    328.59,
+    -103.84,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_DockingGateA11"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    348.15,
+    -62.37,
+    -79.23
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA03"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    336.27,
+    -69.19,
+    -79.23
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA04"
+   }
+  },
+  {
+   "type": "Hack Color Lock",
+   "name": "Lock",
+   "position": [
+    346.65,
+    -72.68,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_Lock05"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    310.61,
+    -79.6,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA032"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    322.58,
+    -79.6,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA034"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.58,
+    -89.99,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA036"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    376.69,
+    -34.51,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA073"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    376.69,
+    -41.44,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA074"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    364.69,
+    -41.44,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA075"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    364.69,
+    -34.51,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA076"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.69,
+    -31.04,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA077"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    370.69,
+    -44.9,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA078"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -41.44,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA081"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -34.51,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA082"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    316.66,
+    -48.35,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA03"
+   }
+  },
+  {
+   "type": "Hack Switch",
+   "name": "Switch",
+   "position": [
+    316.67,
+    -27.59,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SCSwitchA04"
+   }
+  },
+  {
+   "type": "Hack Color Key",
+   "name": "Key",
+   "position": [
+    286.64,
+    -72.62,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SystemCrackerKey05"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    272.53,
+    -47.97,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA051"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    272.55,
+    -28.05,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA052"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    284.73,
+    -62.34,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA053"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    296.57,
+    -69.21,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA054"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    324.58,
+    -76.16,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA055"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    308.95,
+    -76.13,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA056"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    356.7,
+    -28.05,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA061"
+   }
+  },
+  {
+   "type": "Hack Laser Post",
+   "name": "Laser post",
+   "position": [
+    356.67,
+    -47.97,
+    -79.27
+   ],
+   "parameters": {
+    "object": "INST_LaserPostA062"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -55.31,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0104"
+   }
+  },
+  {
+   "type": "Hack Gem",
+   "name": "Gem",
+   "position": [
+    316.64,
+    -20.55,
+    -80.0
+   ],
+   "parameters": {
+    "object": "INST_SC_GemA0105"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    298.68,
+    -37.95,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship013"
+   }
+  },
+  {
+   "type": "Hack Enemy Spawner",
+   "name": "Gunship spawner",
+   "position": [
+    334.63,
+    -38.0,
+    -80.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_EnemyGunship014"
+   }
+  },
+  {
+   "type": "Hack Ship Start",
+   "name": "Player start",
+   "position": [
+    316.65,
+    -6.81,
+    -79.0
+   ],
+   "parameters": {
+    "object": "Spawn_Player_B03"
+   }
+  },
+  {
+   "type": "Mask",
+   "name": "Sly Mask",
+   "position": [
+    370.65,
+    -38.03,
+    -78.0
+   ],
+   "parameters": {
+    "object": "SEntitySpawner_Masks_SYS_B2"
+   }
+  }
+ ]
+}

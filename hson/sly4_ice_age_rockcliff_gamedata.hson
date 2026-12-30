@@ -72,5 +72,7 @@
 {"type": "Entrance", "name": "Rock Cliff Start", "position": [5.5, -4.51, -7.96], "parameters": {"spawn": "Spawn_Player_RockCliffStart", "checkpointFor": "Going Up", "goals": ["IGC: BINO Rockcliff intro", "Find the Temporal Sprocket"]}},
 {"type": "Entrance", "name": "Wall Climb1", "position": [-26.35, -43.48, 64.58], "parameters": {"spawn": "Spawn_Player_WallClimb1", "checkpointFor": "Going Up", "goals": ["Continue up the mountain"]}},
 {"type": "Entrance", "name": "Start", "position": [5.27, -4.22, -8.01], "parameters": {"spawn": "Spawn_Player_Start"}},
-{"type": "Entrance", "name": "Cliff Top", "position": [58.29, -137.86, 228.85], "parameters": {"spawn": "Spawn_Player_CliffTop", "checkpointFor": "Going Up", "goals": ["Climb but don't wake the babies 4"]}}
+{"type": "Entrance", "name": "Cliff Top", "position": [58.29, -137.86, 228.85], "parameters": {"spawn": "Spawn_Player_CliffTop", "checkpointFor": "Going Up", "goals": ["Climb but don't wake the babies 4"]}},
+{"type": "Interaction Area", "name": "Level exit: Sprocket01", "position": [4.49, 89.87, -114.3], "parameters": {"reach": 5.5, "measured": "3D, from the character to the interact point: height counts too", "object": "STeleporter_Sprocket01", "definition": "Teleporter", "radius": 5.5, "shape": "Capsule", "size": [11.0, 11.0, 11.0]}},
+{"type": "Interaction Area", "name": "Level exit: Sprocket02", "position": [74.28, 231.49, -132.19], "parameters": {"reach": 5.5, "measured": "3D, from the character to the interact point: height counts too", "object": "STeleporter_Sprocket02", "definition": "Teleporter", "radius": 5.5, "shape": "Capsule", "size": [11.0, 11.0, 11.0]}}
 ]}

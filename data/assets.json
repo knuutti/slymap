@@ -1272,16 +1272,16 @@
     "preview": "previews/sly1/sly1-a-stealthy-approach-c1af807f7e.webp"
   },
   "sly1/sly1-a-strange-reunion": {
-    "hash": "86b1bde260",
+    "hash": "b30f6e372e",
     "size": [
       9520,
       9920
     ],
-    "tiles": "tiles/sly1/sly1-a-strange-reunion/86b1bde260/{z}/{y}/{x}.webp",
+    "tiles": "tiles/sly1/sly1-a-strange-reunion/b30f6e372e/{z}/{y}/{x}.webp",
     "tileSize": 256,
     "overlap": 2,
     "levels": 6,
-    "preview": "previews/sly1/sly1-a-strange-reunion-86b1bde260.webp"
+    "preview": "previews/sly1/sly1-a-strange-reunion-b30f6e372e.webp"
   },
   "sly1/sly1-a-temporary-truce": {
     "hash": "37d7d2f72e",

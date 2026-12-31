@@ -5,6 +5,10 @@ function getLinearDistance(pointA, pointB) {
   return Math.round(Math.hypot(pointB[0] - pointA[0], pointB[1] - pointA[1]));
 }
 
+function formatLength(mapLength, projection) {
+  return Math.round(projection.toGameLength(mapLength)) + ' units';
+}
+
 function getPopupContent(layer, projection) {
   if (!projection) {
     return null; // map without a calib: no game units to measure in
@@ -14,7 +18,7 @@ function getPopupContent(layer, projection) {
   }
   if (layer instanceof L.Circle) {
     return 'Center: ' + projection.toGame(layer.getLatLng()).join(', ') + '<br />' +
-      'Radius: ' + Math.round(projection.toGameLength(layer.getRadius())) + ' units';
+      'Radius: ' + formatLength(layer.getRadius(), projection);
   }
   if (layer instanceof L.Polyline) {
     const latlngs = layer.getLatLngs();
@@ -40,6 +44,13 @@ function getPopupContent(layer, projection) {
  * null when it has no calib. */
 export function setupDrawing(map, getProjection) {
   const drawnItems = new L.FeatureGroup().addTo(map);
+
+  // Leaflet.draw's tooltips (drawing or resizing a circle) take map lengths
+  // for metres; show game units like the popups do
+  L.GeometryUtil.readableDistance = (distance) => {
+    const projection = getProjection();
+    return projection ? formatLength(distance, projection) : 'N/A';
+  };
 
   map.addControl(new L.Control.Draw({
     position: 'topleft',

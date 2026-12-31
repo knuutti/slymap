@@ -1676,8 +1676,8 @@ L.Draw.Circle = L.Draw.SimpleShape.extend({
 		if (this._isDrawing) {
 			this._drawShape(latlng);
 
-			// Get the new radius (rounded to 1 dp)
-			radius = this._shape.getRadius().toFixed(1);
+			// Not rounded here: readableDistance does that after converting to game units
+			radius = this._shape.getRadius();
 
 			var subtext = '';
 			if (showRadius) {

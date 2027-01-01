@@ -1,7 +1,9 @@
 /* The object panel on the right of the map: object type toggles with a
  * text filter and counts. A type opens to a list of its objects, grouped by
- * job, that can be shown and hidden one by one. Collapsed, it is a button over the map's
+ * job or kind, that can be shown and hidden one by one. Collapsed, it is a button over the map's
  * top-right corner that shows how many types are on. */
+
+import { groupings } from './grouping.js';
 
 const NARROW_SCREEN = window.matchMedia('(max-width: 700px)');
 const PANEL_STATE_KEY = 'slymap.objectPanelOpen';
@@ -30,7 +32,7 @@ function storeOpen(open) {
 }
 
 /* onToggle(type, on) when a type is switched, onToggleObjects(type, ids, on)
- * for single objects or a job's objects, onHighlight(item, on) when the
+ * for single objects or a group's objects, onHighlight(item, on) when the
  * pointer enters or leaves an object's row, onClear() for "Clear all",
  * onResize() when the panel changes the map's width, onOpenChange(open) when
  * the user opens or closes it (not for its first state, see isOpen()). */
@@ -63,6 +65,7 @@ export function createObjectPanel(root, {
   const list = root.querySelector('.object-list');
   const empty = root.querySelector('.empty');
   let rows = [];
+  const groupedBy = new Map(); // type -> 'job' or 'kind', when chosen by the user
   let state = { enabled: new Set(), hidden: new Set() };
 
   function setOpen(open, remember = true) {
@@ -115,7 +118,8 @@ export function createObjectPanel(root, {
     const element = document.createElement('div');
     element.className = 'object-details';
     element.setAttribute('role', 'group');
-    const checks = [];
+    const options = groupings(items);
+    let checks = [];
     const add = (className, text, members) => {
       const check = createCheckRow(className, text,
         (on) => onToggleObjects(type, members.map((item) => item.id), on));
@@ -125,12 +129,10 @@ export function createObjectPanel(root, {
     };
 
     const byName = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true });
-    const jobs = [...new Set(items.map((item) => item.job))]
-      .sort((a, b) => !a - !b || a.localeCompare(b));   // objects without a job last
-    jobs.forEach((job) => {
-      const members = items.filter((item) => item.job === job).sort(byName);
-      if (jobs.length > 1) {
-        add('object-job', job || 'No job', members);
+    const addGroup = (group) => {
+      const members = [...group.items].sort(byName);
+      if (group.label) {
+        add('object-group', group.label, members);
       }
       members.forEach((item) => {
         const sameName = members.filter((other) => other.name === item.name);
@@ -139,7 +141,39 @@ export function createObjectPanel(root, {
         label.addEventListener('mouseenter', () => onHighlight(item, true));
         label.addEventListener('mouseleave', () => onHighlight(item, false));
       });
-    });
+    };
+
+    /* Job / Kind buttons, for types that can be grouped either way */
+    const createGroupSwitch = (selected) => {
+      const bar = document.createElement('div');
+      bar.className = 'object-group-by';
+      bar.append('Group by');
+      ['job', 'kind'].forEach((by) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = by == 'job' ? 'Job' : 'Kind';
+        button.setAttribute('aria-pressed', String(by === selected));
+        button.addEventListener('click', () => {
+          groupedBy.set(type, by);
+          build();
+          rows.forEach((row) => row.type === type && row.update(state.enabled, state.hidden));
+          element.querySelector('.object-group-by [aria-pressed="true"]').focus();
+        });
+        bar.append(button);
+      });
+      return bar;
+    };
+
+    function build() {
+      const option = options.find(({ by }) => by === groupedBy.get(type)) ?? options[0];
+      checks = [];
+      element.replaceChildren();
+      if (options.length > 1) {
+        element.append(createGroupSwitch(option.by));
+      }
+      (option?.groups ?? [{ items }]).forEach(addGroup);
+    }
+    build();
 
     return {
       element,

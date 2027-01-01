@@ -1,5 +1,7 @@
 /* Builds one Leaflet layer group per object type from a map's data files. */
 
+import { objectKind } from './grouping.js';
+
 const ICON_SIZE = 30;
 const ICON_HIGHLIGHT = '#ffff88';
 
@@ -192,7 +194,7 @@ export async function fetchObjects(file) {
 }
 
 /* Returns { [type]: { group, label, highlight, items } }. `items` are the
- * type's objects, { id, name, job, layer, at, radius }; the group holds the visible ones. */
+ * type's objects, { id, name, job, kind, layer, at, radius }; the group holds the visible ones. */
 export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
   const layers = {};
   const files = await Promise.all(mapDef.data.map(async (file) => [file, await fetchObjects(file)]));
@@ -219,6 +221,7 @@ export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
         id,
         name: String(item.name ?? job ?? style.label),
         job: job ? [job].flat().join(', ') : '',
+        kind: objectKind(item, style),
         layer,
         at,
         radius: item.parameters?.despawnRadius ?? item.parameters?.radius,

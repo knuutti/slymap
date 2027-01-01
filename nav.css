@@ -818,7 +818,40 @@ body.browsing #browse {
 	background: var(--control);
 }
 
-.object-details .object-job {
+.object-group-by {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 2px 10px 4px 26px;
+	color: var(--muted);
+	font-size: 12px;
+}
+
+.object-group-by button {
+	height: 20px;
+	padding: 0 8px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--control);
+	color: var(--fg);
+	font-size: 12px;
+	cursor: default;
+}
+
+.object-group-by button:first-of-type {
+	margin-left: 4px;
+}
+
+.object-group-by button:hover {
+	background: var(--control-hover);
+}
+
+.object-group-by button[aria-pressed="true"] {
+	background: var(--highlight);
+	border-color: var(--accent);
+}
+
+.object-details .object-group {
 	padding-left: 26px;
 	font-weight: 600;
 }

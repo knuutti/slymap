@@ -32,8 +32,10 @@ and open `http://localhost:8000/`. Pages are addressed as:
   searching for an object type, e.g. `treasure`, lists the maps that have it)
 * `#/sly2/paris?layers=Bottle,Job%20Triggers` – a map with object layers on
 
-In the object panel, the arrow next to a type lists its objects by job; each
-object or job can be turned off on its own (also from an object's popup). This
+In the object panel, the arrow next to a type lists its objects in groups: by job,
+or by kind (all street lamps, all logs, ...; kinds with only one object are
+under *Other*). Types that have both get a *Group by* switch. Each object or
+group can be turned off on its own (also from an object's popup). This
 is remembered until the page is reloaded and is not part of the link.
 
 ### Drawing tools
@@ -57,7 +59,9 @@ Old `?map=paris` links are redirected.
   and preview of every map. Maps missing here are shown from their full
   image.
 * `data/marker-types.json` – icon / colour / label per object type. Types not
-  listed get a fixed colour derived from their name.
+  listed get a fixed colour derived from their name. An object's kind in the
+  panel is its name without the numbering (`Street lamp 3` -> Street lamp);
+  `kindBy` names a parameter to use instead, for objects that have it.
 * `hson/` – object data per map (`{"objects": [{type, position, parameters}]}`).
 * `base_img/` – source map images (not in git; kept locally).
 * `tools/` – `build-tiles.mjs` and `upload.mjs` (see below).
@@ -65,9 +69,10 @@ Old `?map=paris` links are redirected.
   `js/calibration.js`, `calibrate.css`).
 * `js/` – the app (ES modules): `main.js` (page and map state), `nav.js`
   (browse page and sidebar), `objects.js` (object search), `router.js`, `manifest.js`, `coords.js`,
-  `markers.js`, `controls.js`, `draw.js` and `draw/` (drawing tools). Styles:
+  `markers.js`, `grouping.js` (groups in the object panel), `controls.js`, `draw.js` and `draw/` (drawing tools). Styles:
   `styles.css` (map), `nav.css` (browse page, sidebar) and `draw.css` (drawing).
-* `tests/` – `npm test` checks the drawing data, commands and share links.
+* `tests/` – `npm test` checks the drawing data, commands and share links, and
+  the object groups.
 
 ## Adding a map
 

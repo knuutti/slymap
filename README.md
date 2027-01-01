@@ -36,6 +36,15 @@ In the object panel, the arrow next to a type lists its objects by job; each
 object or job can be turned off on its own (also from an object's popup). This
 is remembered until the page is reloaded and is not part of the link.
 
+### Drawing tools
+
+The toolbar on the map draws points, lines, routes, polygons, boxes, circles
+and text, for measuring and planning. Drawings can be dragged, restyled, put in
+layers and attached to points, and the *Drawings* panel also takes typed
+commands such as `A = (100, 200)` and `Circle(A, 5000)`. They are saved in the
+browser per map, and can be shared as a link (`&draw=...`) or a file.
+[docs/drawing-tools.md](docs/drawing-tools.md) has the use cases and design.
+
 Old `?map=paris` links are redirected.
 
 ## Project layout
@@ -56,8 +65,9 @@ Old `?map=paris` links are redirected.
   `js/calibration.js`, `calibrate.css`).
 * `js/` – the app (ES modules): `main.js` (page and map state), `nav.js`
   (browse page and sidebar), `objects.js` (object search), `router.js`, `manifest.js`, `coords.js`,
-  `markers.js`, `controls.js`, `draw.js`. Styles: `styles.css` (map) and
-  `nav.css` (browse page, sidebar).
+  `markers.js`, `controls.js`, `draw.js` and `draw/` (drawing tools). Styles:
+  `styles.css` (map), `nav.css` (browse page, sidebar) and `draw.css` (drawing).
+* `tests/` – `npm test` checks the drawing data, commands and share links.
 
 ## Adding a map
 
@@ -192,4 +202,3 @@ builds that are no longer used.
 
 * leaflet.js (linked from their CDN)
 * [leaflet-canvas-markers](https://github.com/lipton-ice-tea/leaflet-canvas-markers)
-* leaflet-draw

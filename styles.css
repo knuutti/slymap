@@ -101,34 +101,7 @@ body { margin: 0; }
 	background-color: rgba(180, 200, 250, .7);
 }
 
-.leaflet-draw-actions a {
-	color: white;
-}
 
-.distance {
-	list-style-type: none;
-	margin: 0;
-	padding: 0;
-}
-.distance li:first-child {
-	padding: 0;
-}
-.distance li {
-	padding-left: 20px;
-}
-ul.rectangle_tooltip { list-style-type: none; margin: 0; padding: 0; }
-
-/* the drawing colour, under the draw toolbar */
-.colors input[type=color] {
-	display: block;
-	width: 32px;
-	height: 26px;
-	padding: 1px;
-	border: 1px solid var(--line);
-	border-radius: 2px;
-	background: var(--control);
-	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
-}
 pre {
 	font-family: var(--mono);
 }

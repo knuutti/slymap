@@ -63,6 +63,7 @@ export function createProjection(calib) {
   const factor = 10 ** Math.max(0, Math.ceil(Math.log10(scale)));
   const round = (value) => Math.round(value * factor) / factor;
   return {
+    precision: factor,
     toLatLng: (game) => {
       const [u, v] = orientation.toImage(game);
       return L.latLng(-(originY + scale * v), originX + scale * u);

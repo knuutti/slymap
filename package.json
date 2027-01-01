@@ -6,6 +6,7 @@
     "node": ">=20.12"
   },
   "scripts": {
+    "test": "node --test tests/draw.test.mjs",
     "tiles": "node tools/build-tiles.mjs",
     "upload": "node tools/upload.mjs"
   },

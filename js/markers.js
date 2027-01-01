@@ -106,7 +106,7 @@ function getShape(item, style, projection) {
   return L.polygon(corners.map((corner) => projection.toLatLng(corner)), { color, weight: 1 });
 }
 
-function getPopup(item, label, filename, findMap, id) {
+function getPopup(item, label, filename, findMap, id, at) {
   const params = item.parameters ?? {};
   // an object can lead to another map, e.g. a job trigger to the job's map
   const target = params.link && findMap(params.link);
@@ -120,7 +120,9 @@ function getPopup(item, label, filename, findMap, id) {
   return (
     '<h1>' + (item.name ?? params.jobName ?? label) + '</h1>' +
     link +
-    `<p><button type="button" class="popup-hide" data-id="${id}">Hide this object</button></p>` +
+    `<p><button type="button" class="popup-hide" data-id="${id}">Hide this object</button>` +
+    (at ? ` <button type="button" class="popup-draw" data-draw="point" data-id="${id}">Mark point</button>` +
+      ` <button type="button" class="popup-draw" data-draw="circle" data-id="${id}">Draw circle</button>` : '') + '</p>' +
     '<p><span class="emphasize">position:</span> ' + item.position.map(Math.round).join(', ') + '</p>' +
     '<p><span class="emphasize">file:</span> ' + filename + '</p>' +
     model +
@@ -157,6 +159,20 @@ export function createObjectLayer(item, style, projection) {
   return shape && !marker.options.img ? shape : marker;
 }
 
+/* In-game { x, y, z } of an object drawn as a marker, box or circle; null for
+ * outlines and paths, whose position isn't a spot on them. Shapes keep the
+ * height in position[1], markers in position[2]. */
+function gamePosition(item, layer) {
+  const params = item.parameters ?? {};
+  const isMarker = layer instanceof L.CircleMarker && !(layer instanceof L.Circle);
+  if (!isMarker && (params.vertices || params.points)) {
+    return null;
+  }
+  const [x, a, b] = item.position;
+  const [y, z] = isMarker ? [a, b] : [b, a];
+  return { x, y, ...(Number.isFinite(z) ? { z } : {}) };
+}
+
 /* Object type as used for layers, e.g. "Job Triggers" */
 export function objectType(item) {
   return item.parameters?.type ? `${item.type} ${item.parameters.type}` : item.type;
@@ -176,7 +192,7 @@ export async function fetchObjects(file) {
 }
 
 /* Returns { [type]: { group, label, highlight, items } }. `items` are the
- * type's objects, { id, name, job, layer }; the group holds the visible ones. */
+ * type's objects, { id, name, job, layer, at, radius }; the group holds the visible ones. */
 export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
   const layers = {};
   const files = await Promise.all(mapDef.data.map(async (file) => [file, await fetchObjects(file)]));
@@ -198,13 +214,16 @@ export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
       }
       const id = nextId++;
       const job = item.parameters?.jobName;
+      const at = gamePosition(item, layer);
       layers[type].items.push({
         id,
         name: String(item.name ?? job ?? style.label),
         job: job ? [job].flat().join(', ') : '',
         layer,
+        at,
+        radius: item.parameters?.despawnRadius ?? item.parameters?.radius,
       });
-      layer.bindPopup(getPopup(item, style.label, filename, findMap, id), { maxWidth: 550 })
+      layer.bindPopup(getPopup(item, style.label, filename, findMap, id, at), { maxWidth: 550 })
         .addTo(layers[type].group);
       if (item.parameters?.despawnRadius && !item.parameters.radius) {
         showRadiusWithPopup(layer, projection.toMapLength(item.parameters.despawnRadius), style.color);

@@ -4,7 +4,6 @@
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>SlyMap</title>
-		<link rel="stylesheet" href="./leafdraw/leaflet.draw.css"></link>
 		 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"
      integrity="sha256-kLaT2GOSpHechhsozzB+flnD+zUyjE2LlfWPgU04xyI="
      crossorigin=""/>
@@ -15,16 +14,17 @@
 
 		<link rel="stylesheet" type="text/css" href="styles.css"></link>
 		<link rel="stylesheet" type="text/css" href="nav.css"></link>
+		<link rel="stylesheet" type="text/css" href="draw.css"></link>
 	</head>
 	<body>
 		<div id="map-view">
 			<aside id="sidebar"></aside>
+			<aside id="draw-panel" aria-label="Drawings" hidden></aside>
 			<div id="map"></div>
 			<aside id="object-panel"></aside>
 		</div>
 		<div id="browse"></div>
 		<script src="./leaflet-canvas-markers.js"></script>
-		<script src="./leafdraw/leaflet.draw-src.js"></script>
 		<script type="module" src="./js/main.js"></script>
 	</body>
 </html>

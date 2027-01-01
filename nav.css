@@ -868,7 +868,7 @@ body.browsing #browse {
 
 /* --- the map's own controls and popups --------------------------------- */
 
-.popup-hide {
+.popup-hide, .popup-draw {
 	height: 22px;
 	padding: 0 8px;
 	border: 1px solid var(--line);
@@ -878,7 +878,7 @@ body.browsing #browse {
 	font-size: 12px;
 }
 
-.popup-hide:hover {
+.popup-hide:hover, .popup-draw:hover {
 	background: var(--control-hover);
 }
 
@@ -900,39 +900,6 @@ body.browsing #browse {
 
 #map .leaflet-bar a:hover {
 	background-color: var(--control-hover);
-}
-
-/* the draw toolbar's icons are dark: draw its buttons light and invert them */
-#map .leaflet-draw-toolbar a {
-	background-color: #c5c5c5;
-	border-bottom-color: #bababa;
-	filter: invert(1);
-}
-
-#map .leaflet-draw-toolbar a:hover {
-	background-color: #bababa;
-}
-
-#map .leaflet-draw-actions a {
-	height: 30px;
-	line-height: 30px;
-	color: var(--fg);
-	background: var(--control);
-	border-left: 1px solid var(--line);
-	font: 12px/30px var(--font);
-}
-
-#map .leaflet-draw-actions a:hover {
-	background: var(--control-hover);
-}
-
-#map .leaflet-draw-actions li:last-child a {
-	border-radius: 0 2px 2px 0;
-}
-
-#map .leaflet-draw-tooltip {
-	border-radius: 2px;
-	font: 12px/18px var(--font);
 }
 
 #map .leaflet-popup-content-wrapper, #map .leaflet-popup-tip {

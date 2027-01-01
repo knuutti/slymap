@@ -2,6 +2,8 @@
  *   #/                                    all games
  *   #/<game>                              one game's maps
  *   #/<game>/<map>?layers=Bottle,Alarms   a map
+ *   ...&draw=<text>                       with a shared drawing; taken off the
+ *                                         address once the drawing is added
  * Page changes push a history entry (back/forward work), layer toggles
  * replace the current one. */
 
@@ -12,8 +14,10 @@ export function parseRoute() {
   const layers = layersParam
     ? layersParam.slice('layers='.length).split(',').filter(Boolean).map(safeDecode)
     : [];
+  // a shared drawing, see js/draw/share.js
+  const draw = query.split('&').find((part) => part.startsWith('draw='))?.slice('draw='.length) ?? '';
   const [gameId = '', mapId = ''] = path.split('/').filter(Boolean);
-  return { gameId, mapId, mapKey: `${gameId}/${mapId}`, layers };
+  return { gameId, mapId, mapKey: `${gameId}/${mapId}`, layers, draw };
 }
 
 export function routeHash(path, layers = []) {

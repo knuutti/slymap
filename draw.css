@@ -1,0 +1,338 @@
+/* The drawing tools: toolbar, bar, drawings on the map and the Drawings
+ * panel. Colours and shared controls come from nav.css. */
+
+[hidden] { display: none !important; }
+
+#draw-panel, #draw-panel *, .draw-bar, .draw-bar *, .draw-toolbar {
+	box-sizing: border-box;
+	font-family: var(--font);
+}
+
+#draw-panel :focus-visible, .draw-bar :focus-visible, .draw-toolbar :focus-visible {
+	outline: 1px solid var(--accent);
+	outline-offset: 1px;
+}
+
+/* touch gestures on the map are handled in script */
+#map { touch-action: none; }
+
+/* --- buttons and inputs -------------------------------------------------- */
+
+.draw-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+	width: 26px;
+	height: 26px;
+	padding: 0;
+	border: 1px solid transparent;
+	border-radius: 2px;
+	background: none;
+	color: var(--fg);
+	font-size: 14px;
+	cursor: default;
+}
+.draw-button:hover:enabled { background: var(--control-hover); }
+.draw-button:disabled { opacity: 0.35; }
+.draw-button[aria-pressed="true"] { background: var(--highlight); border-color: var(--accent); }
+
+.draw-button svg, .draw-bar-icon svg, .draw-toggle svg:not(.draw-icon), .draw-locked svg {
+	width: 18px;
+	height: 18px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
+.draw-text-button {
+	height: 24px;
+	padding: 0 10px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--control);
+	color: var(--fg);
+}
+.draw-text-button:hover:enabled { background: var(--control-hover); }
+.draw-text-button:disabled { opacity: 0.5; }
+
+.draw-bar input:not([type=color], [type=checkbox]), .draw-bar textarea,
+.draw-field input:not([type=color], [type=checkbox], [type=range]), .draw-field select,
+.draw-properties textarea {
+	min-width: 0;
+	height: 24px;
+	padding: 2px 6px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--input);
+	color: var(--fg);
+	font-size: 12px;
+}
+.draw-bar input:invalid, .draw-field input:invalid { border-color: #ff5c5c; }
+.draw-bar textarea, .draw-properties textarea { resize: vertical; line-height: 18px; }
+.draw-number { width: 72px; }
+.draw-bar .draw-position { width: 150px; }
+
+.draw-colors { display: inline-flex; align-items: center; gap: 3px; flex: none; }
+.draw-swatch {
+	width: 16px;
+	height: 16px;
+	padding: 0;
+	border: 1px solid rgba(0, 0, 0, 0.6);
+	border-radius: 2px;
+	background: var(--c);
+}
+.draw-swatch[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3px #fff; }
+.draw-colors input[type=color] {
+	width: 24px;
+	height: 20px;
+	margin-left: 3px;
+	padding: 1px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--input);
+}
+
+.draw-icons { display: flex; flex-wrap: wrap; gap: 2px; }
+.draw-icon-choice {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	padding: 3px;
+	border: 1px solid transparent;
+	border-radius: 2px;
+	background: none;
+}
+.draw-icon-choice:hover { background: var(--control-hover); }
+.draw-icon-choice[aria-pressed="true"] { background: var(--highlight); border-color: var(--accent); }
+.draw-icon-choice img, .draw-toggle img { width: 100%; height: 100%; object-fit: contain; }
+
+.draw-icon {
+	width: 100%;
+	height: 100%;
+	overflow: visible;
+	fill: var(--c);
+	stroke: #000;
+	stroke-width: 1.5;
+	stroke-linejoin: round;
+	paint-order: stroke;
+}
+.draw-icon .hollow { fill: none; stroke: var(--c); stroke-width: 3; }
+.draw-icon .hole { fill: #000; stroke: none; opacity: 0.6; }
+
+/* --- toolbar and bar ----------------------------------------------------- */
+
+.draw-toolbar {
+	display: flex;
+	flex-flow: column wrap;
+	align-content: flex-start;
+	max-height: calc(100dvh - 120px);
+	padding: 2px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--control);
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+.draw-toolbar hr { width: 22px; margin: 2px auto; border: 0; border-top: 1px solid var(--line); }
+
+/* beside the toolbar, clear of the Objects button */
+.leaflet-container .draw-bar {
+	position: absolute;
+	z-index: 1000;
+	top: 10px;
+	left: 50px;
+	right: 120px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 8px;
+	float: none;
+	width: fit-content;
+	margin: 0;
+	padding: 4px 8px;
+	border: 1px solid var(--line);
+	border-radius: 2px;
+	background: var(--panel);
+	color: var(--fg);
+	font: 13px/1.4 var(--font);
+	box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+	cursor: default;
+}
+.draw-bar strong { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.draw-bar-icon { display: inline-flex; color: var(--muted); }
+.draw-hint:empty { display: none; }
+.draw-repeat { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); white-space: nowrap; }
+.draw-bar .draw-field { display: inline-flex; align-items: center; gap: 6px; }
+
+/* --- on the map ---------------------------------------------------------- */
+
+#map.draw-tool, #map.draw-tool .leaflet-interactive { cursor: crosshair; }
+#map.draw-hover, #map.draw-hover .leaflet-interactive { cursor: move; }
+#map.draw-dragging, #map.draw-dragging * { cursor: grabbing; }
+
+.draw-mark { pointer-events: none; }
+.draw-point img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 1px #000); }
+.draw-point.selected { filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 3px #fff); }
+
+.draw-label span, .draw-text span {
+	position: absolute;
+	transform: translate(-50%, -50%);
+	white-space: pre;
+}
+.draw-label span {
+	padding: 0 5px;
+	border-left: 3px solid var(--c);
+	border-radius: 2px;
+	background: rgba(20, 20, 20, 0.82);
+	color: #fff;
+	font: 600 12px/18px var(--font);
+}
+.draw-label.small span { transform: translate(-50%, calc(-100% - 7px)); font-weight: normal; font-size: 11px; line-height: 15px; }
+.draw-label.above span { transform: translate(-50%, calc(-100% - 7px)); }
+.draw-label.beside span { transform: translate(10px, -22px); }
+.draw-label.beside.tall span { transform: translate(14px, -30px); }
+.draw-text span {
+	font-family: var(--font);
+	font-weight: 600;
+	line-height: 1.3;
+	text-align: center;
+	text-shadow: 0 0 3px #000, 0 0 3px #000, 0 0 2px #000;
+}
+.draw-text.selected span { outline: 1px dashed #fff; outline-offset: 3px; }
+
+.draw-handle { box-sizing: border-box; border: 2px solid #111; background: #fff; }
+.draw-handle.radius, .draw-handle.insert { border-radius: 50%; }
+.draw-handle.insert { opacity: 0.65; }
+.draw-snap { box-sizing: border-box; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 3px #000, inset 0 0 3px #000; }
+
+/* --- panel --------------------------------------------------------------- */
+
+#draw-panel {
+	position: relative;
+	z-index: 1100;
+	display: flex;
+	flex: none;
+	flex-direction: column;
+	width: 290px;
+	min-height: 0;
+	color: var(--fg);
+	background: var(--panel);
+	border-right: 1px solid var(--line-soft);
+}
+#draw-panel.unavailable > :not(.object-panel-header) { display: none; }
+#draw-panel .object-panel-header { flex: none; }
+.draw-header-buttons { display: inline-flex; }
+
+.draw-menu, .draw-suggestions {
+	position: absolute;
+	z-index: 2;
+	display: flex;
+	flex-direction: column;
+	border: 1px solid var(--line);
+	background: var(--menu);
+	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+.draw-menu { top: 31px; right: 4px; }
+.draw-suggestions { top: 72px; left: 8px; right: 8px; }
+.draw-menu button, .draw-suggestions button {
+	padding: 6px 12px;
+	border: 0;
+	background: none;
+	color: var(--fg);
+	font-size: 12px;
+	text-align: left;
+}
+.draw-menu button:hover:enabled, .draw-suggestions button:hover { background: var(--highlight); }
+.draw-menu button:disabled { opacity: 0.5; }
+
+.draw-command-row { display: flex; align-items: center; gap: 4px; padding: 8px 8px 4px; }
+#draw-panel .draw-command { font-family: var(--mono); font-size: 12px; }
+.draw-output { margin: 0; padding: 0 10px 6px; font-size: 12px; overflow-wrap: anywhere; }
+.draw-output:empty { display: none; }
+.draw-output.error { color: #ff8a8a; }
+
+.draw-help { flex: 0 1 auto; max-height: 45%; overflow-y: auto; padding: 0 8px 6px; border-top: 1px solid var(--line-soft); font-size: 12px; }
+.draw-help p { margin: 6px 2px; color: var(--muted); }
+.draw-help button { display: block; width: 100%; padding: 3px 4px; border: 0; background: none; color: var(--muted); font-size: 12px; text-align: left; }
+.draw-help button:hover { background: var(--control); }
+.draw-help code { display: block; color: var(--fg); font-family: var(--mono); }
+
+.draw-list { flex: 1 1 120px; min-height: 90px; overflow-y: auto; padding-bottom: 8px; border-top: 1px solid var(--line-soft); }
+.draw-list .empty { margin: 8px 12px; }
+.draw-layer, .draw-object { display: flex; align-items: center; min-height: 28px; padding-right: 4px; }
+.draw-layer { gap: 2px; background: var(--menu); border-bottom: 1px solid var(--line-soft); font-weight: 600; }
+.draw-layer input.search { flex: 1; min-width: 0; height: 22px; }
+.draw-layer .object-count { margin: 0 4px; font-weight: normal; }
+.draw-expand { width: 20px; color: var(--muted); }
+.draw-expand[aria-expanded="true"] svg { transform: rotate(90deg); }
+.draw-tag { flex: none; padding: 0 5px; border-radius: 2px; background: var(--highlight); font-size: 10px; font-weight: normal; line-height: 16px; }
+.draw-layer.off .draw-layer-name, .draw-object.off .draw-object-name, .draw-toggle:not(.on) { opacity: 0.45; }
+
+.draw-layer-name, .draw-object-name {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	padding: 4px;
+	border: 0;
+	background: none;
+	color: inherit;
+	font-size: 13px;
+	font-weight: inherit;
+	text-align: left;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	cursor: default;
+}
+.draw-object { padding-left: 18px; }
+.draw-object:hover { background: var(--control); }
+.draw-object.selected { background: var(--highlight); }
+.draw-object-name { display: flex; gap: 8px; align-self: stretch; align-items: center; }
+.draw-object-name span:first-child { flex: none; max-width: 60%; overflow: hidden; text-overflow: ellipsis; }
+.draw-value { min-width: 0; overflow: hidden; color: var(--muted); font-size: 12px; text-overflow: ellipsis; }
+.draw-object.selected .draw-value { color: inherit; }
+.draw-locked { display: inline-flex; color: var(--muted); }
+.draw-locked svg { width: 13px; height: 13px; }
+
+.draw-toggle { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; padding: 4px; border: 0; background: none; }
+.draw-check { width: 12px; height: 12px; border: 2px solid var(--accent); border-radius: 2px; }
+.draw-toggle.on .draw-check { background: var(--accent); }
+
+.draw-properties { display: flex; flex-direction: column; gap: 6px; flex: 0 1 auto; max-height: 55%; overflow-y: auto; padding: 0 10px 10px; border-top: 1px solid var(--line); background: var(--window); }
+.draw-properties > * { flex: none; }
+.draw-properties-title { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; margin: 0 -10px; padding: 2px 4px 2px 10px; background: var(--menu); }
+.draw-properties-title h3 { margin: 0; font-size: 13px; font-weight: 600; }
+.draw-properties .draw-field { display: grid; grid-template-columns: 74px minmax(0, 1fr); align-items: center; font-size: 12px; }
+.draw-properties .draw-field > span:first-child { color: var(--muted); }
+.draw-properties .draw-field input[type=checkbox] { justify-self: start; margin: 4px 0; }
+.draw-properties .draw-field input[type=range] { width: 100%; }
+.draw-properties .draw-number { width: 100%; }
+.draw-properties .draw-definition { font-family: var(--mono); }
+.draw-info { font-size: 12px; overflow-wrap: anywhere; }
+.draw-inside { display: flex; justify-content: space-between; padding-left: 10px; color: var(--muted); }
+
+/* Phones: the panel is a sheet over the bottom of the map, so the map stays
+ * in view; the bar goes along the bottom. */
+@media (max-width: 700px) {
+	#draw-panel {
+		position: absolute;
+		left: var(--rail-width);
+		right: 0;
+		bottom: 0;
+		width: auto;
+		height: 55%;
+		border-top: 1px solid var(--line);
+		box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.5);
+	}
+	.leaflet-container .draw-bar {
+		top: auto;
+		bottom: 30px;
+		left: 6px;
+		right: 6px;
+	}
+	.draw-button { width: 30px; height: 30px; }
+	.draw-swatch { width: 20px; height: 20px; }
+}

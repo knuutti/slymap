@@ -1,8 +1,8 @@
 import { loadManifest } from './manifest.js';
 import { createBaseLayer, createProjection, isCalibrated, imageBounds, zoomRange, DEFAULT_IMAGE_SIZE } from './coords.js';
-import { parseRoute, navigate, replaceRoute, migrateLegacyUrl } from './router.js';
+import { parseRoute, navigate, replaceRoute, routeHash, migrateLegacyUrl } from './router.js';
 import { loadMapLayers } from './markers.js';
-import { MousePosition, ColorPicker } from './controls.js';
+import { MousePosition } from './controls.js';
 import { setupDrawing } from './draw.js';
 import { SmoothWheelZoom } from './wheelzoom.js';
 import { createBrowse, createSidebar, isPlainClick } from './nav.js';
@@ -30,8 +30,14 @@ const hiddenObjects = new Map(); // map key -> Set of hidden object ids, for thi
 let savedView = null; // the map's view while the browse page is shown
 
 const mousePosition = new MousePosition().addTo(map);
-const drawing = setupDrawing(map, () => current.projection);
-new ColorPicker((color) => drawing.setColor(color)).addTo(map);
+const drawing = setupDrawing(map, document.getElementById('draw-panel'), {
+  getMapObjects: shownObjects,
+  linkTo: (text) => {
+    const hash = routeHash(current.def.key, [...current.enabled]);
+    return `${location.origin}${location.pathname}${hash}${hash.includes('?') ? '&' : '?'}draw=${text}`;
+  },
+  onResize: () => map.invalidateSize(),
+});
 const objectPanel = createObjectPanel(document.getElementById('object-panel'), {
   onToggle: toggleLayer,
   onToggleObjects: toggleObjects,
@@ -69,11 +75,34 @@ document.getElementById('map').addEventListener('click', (event) => {
   }
 });
 
+// the "Mark point" and "Draw circle" buttons in object popups
+document.getElementById('map').addEventListener('click', (event) => {
+  const button = event.target.closest('.popup-draw');
+  const item = button && Object.values(current?.layers ?? {}).flatMap((layer) => layer.items)
+    .find(({ id }) => id === Number(button.dataset.id));
+  if (item) {
+    map.closePopup();
+    drawing.addAt({ ...item.at, name: item.name }, button.dataset.draw, item.radius);
+  }
+});
+
 map.on('mousemove', (event) => {
   if (current?.projection) {
     mousePosition.setPosition(current.projection.toGame(event.latlng));
   }
 });
+
+/* The objects that are on, with their in-game position: for snapping and for
+ * counting what is inside a drawn area. */
+let shown = null;
+function shownObjects() {
+  shown ??= [...current?.enabled ?? []].flatMap((type) => {
+    const layer = current.layers?.[type];
+    return (layer?.items ?? []).filter((item) => item.at && !current.hidden.has(item.id))
+      .map((item) => ({ ...item.at, label: layer.label }));
+  });
+  return shown;
+}
 
 function setEnabledLayers(types) {
   current.enabled = new Set(types.filter((type) => current.layers?.[type]));
@@ -93,6 +122,8 @@ function setEnabledLayers(types) {
     }
   });
   objectPanel.setEnabled(current.enabled, current.hidden);
+  shown = null;
+  drawing.refresh();
   if (!document.body.classList.contains('browsing')) {
     replaceRoute(current.def.key, [...current.enabled]);
   }
@@ -155,7 +186,7 @@ function unloadCurrentMap() {
   current.base.remove();
   current.links.remove();
   Object.values(current.layers ?? {}).forEach((layer) => layer.group.remove());
-  drawing.clear();
+  shown = null;
 }
 
 function showBrowse(gameId) {
@@ -170,7 +201,12 @@ function showRoute() {
   const route = parseRoute();
   const def = route.mapId && manifest.maps.get(route.mapKey);
   if (def) {
-    return showMap(def, route.layers);
+    showMap(def, route.layers);
+    if (route.draw) {
+      drawing.addShared(route.draw);
+      replaceRoute(def.key, route.layers);
+    }
+    return;
   }
   const game = manifest.findGame(route.gameId);
   if (route.gameId && (!game || route.mapId)) {
@@ -231,6 +267,7 @@ async function showMap(def, layers) {
   sidebar.setMap(def);
   document.title = `${def.name} - SlyMap`;
   mousePosition.setPosition(projection ? [0, 0] : null);
+  drawing.setMap(def.key, projection);
 
   if (!projection) {
     current.layers = {};

@@ -335,7 +335,7 @@ body.browsing #browse {
 	border-color: var(--line);
 }
 
-.icon-button.drawings-toggle[aria-expanded="true"] {
+.sidebar-rail .icon-button[aria-expanded="true"] {
 	background: var(--highlight);
 	border-color: var(--accent);
 }

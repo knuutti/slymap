@@ -9,7 +9,7 @@ const NARROW_SCREEN = window.matchMedia('(max-width: 700px)');
 const SIDEBAR_STATE_KEY = 'slymap.sidebarOpen';
 
 const ICONS = {
-  menu: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',
+  maps: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>',
   home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>',
   prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
   draw: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM13.5 7.5l3 3M13 20h7"/></svg>',
@@ -189,7 +189,7 @@ export function createBrowse(root, manifest) {
 export function createSidebar(root, manifest, { getLayers, onResize, onToggleDrawings }) {
   root.innerHTML = `
     <div class="sidebar-rail">
-      <button class="icon-button sidebar-toggle" type="button" aria-controls="sidebar-panel">${ICONS.menu}</button>
+      <button class="icon-button sidebar-toggle" type="button" aria-controls="sidebar-panel">${ICONS.maps}</button>
       <a class="icon-button" href="#/" title="All maps" aria-label="All maps">${ICONS.home}</a>
       <button class="icon-button drawings-toggle" type="button" aria-controls="draw-panel">${ICONS.draw}</button>
     </div>

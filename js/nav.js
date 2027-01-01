@@ -189,8 +189,8 @@ export function createBrowse(root, manifest) {
 export function createSidebar(root, manifest, { getLayers, onResize, onToggleDrawings }) {
   root.innerHTML = `
     <div class="sidebar-rail">
-      <button class="icon-button sidebar-toggle" type="button" aria-controls="sidebar-panel">${ICONS.maps}</button>
       <a class="icon-button" href="#/" title="All maps" aria-label="All maps">${ICONS.home}</a>
+      <button class="icon-button sidebar-toggle" type="button" aria-controls="sidebar-panel">${ICONS.maps}</button>
       <button class="icon-button drawings-toggle" type="button" aria-controls="draw-panel">${ICONS.draw}</button>
     </div>
     <div class="sidebar-panel" id="sidebar-panel">

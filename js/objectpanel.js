@@ -32,8 +32,11 @@ function storeOpen(open) {
 /* onToggle(type, on) when a type is switched, onToggleObjects(type, ids, on)
  * for single objects or a job's objects, onHighlight(item, on) when the
  * pointer enters or leaves an object's row, onClear() for "Clear all",
- * onResize() when the panel changes the map's width. */
-export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight, onClear, onResize }) {
+ * onResize() when the panel changes the map's width, onOpenChange(open) when
+ * the user opens or closes it (not for its first state, see isOpen()). */
+export function createObjectPanel(root, {
+  onToggle, onToggleObjects, onHighlight, onClear, onResize, onOpenChange,
+}) {
   root.innerHTML = `
     <button class="object-panel-open" type="button" aria-controls="object-panel-body">
       ${ICONS.layers}<span>Objects</span><span class="object-panel-badge"></span>
@@ -69,6 +72,13 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
       storeOpen(open);
     }
     onResize();
+  }
+
+  const isOpen = () => !root.classList.contains('collapsed');
+
+  function changeOpen(open) {
+    setOpen(open);
+    onOpenChange(open);
   }
 
   function applyFilter() {
@@ -181,16 +191,19 @@ export function createObjectPanel(root, { onToggle, onToggleObjects, onHighlight
   }
 
   openButton.addEventListener('click', () => {
-    setOpen(true);
+    changeOpen(true);
     filter.focus();
   });
-  root.querySelector('.object-panel-close').addEventListener('click', () => setOpen(false));
+  root.querySelector('.object-panel-close').addEventListener('click', () => changeOpen(false));
   clearButton.addEventListener('click', () => onClear());
   filter.addEventListener('input', applyFilter);
 
   setOpen(NARROW_SCREEN.matches ? false : readStoredOpen() ?? true, false);
 
   return {
+    isOpen,
+    toggleOpen: () => changeOpen(!isOpen()),
+
     /* layers: { [type]: { label, highlight, items } }, enabled: Set of types,
      * emptyText: shown when there are no layers */
     setLayers(layers, enabled, emptyText = 'No objects mapped yet.') {

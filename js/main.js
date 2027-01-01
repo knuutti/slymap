@@ -45,6 +45,7 @@ const objectPanel = createObjectPanel(document.getElementById('object-panel'), {
   onHighlight: highlightObject,
   onClear: () => setEnabledLayers([]),
   onResize: () => map.invalidateSize(),
+  onOpenChange: (open) => sidebar.setObjectsOpen(open),
 });
 
 // layers this map lacks stay selected for the next map that has them
@@ -53,8 +54,10 @@ const currentLayers = () => current ? [...current.enabled, ...current.carried] :
 const sidebar = createSidebar(document.getElementById('sidebar'), manifest, {
   getLayers: currentLayers,
   onToggleDrawings: () => drawing.togglePanel(),
+  onToggleObjects: () => objectPanel.toggleOpen(),
   onResize: () => map.invalidateSize(),
 });
+sidebar.setObjectsOpen(objectPanel.isOpen());
 const browse = createBrowse(document.getElementById('browse'), manifest);
 
 // "Open map" links in object popups keep the layers that are on

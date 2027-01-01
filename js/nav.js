@@ -13,6 +13,7 @@ const ICONS = {
   home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10"/></svg>',
   prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
   draw: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM13.5 7.5l3 3M13 20h7"/></svg>',
+  objects: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>',
   next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
 };
 
@@ -185,13 +186,15 @@ export function createBrowse(root, manifest) {
 
 /* getLayers() returns the object layers to carry over to the next map;
  * onResize() is called when the sidebar changes the map's width;
- * onToggleDrawings() when the Drawings panel's button is pressed. */
-export function createSidebar(root, manifest, { getLayers, onResize, onToggleDrawings }) {
+ * onToggleDrawings() and onToggleObjects() when those panels' buttons are
+ * pressed. */
+export function createSidebar(root, manifest, { getLayers, onResize, onToggleDrawings, onToggleObjects }) {
   root.innerHTML = `
     <div class="sidebar-rail">
       <a class="icon-button" href="#/" title="All maps" aria-label="All maps">${ICONS.home}</a>
       <button class="icon-button sidebar-toggle" type="button" aria-controls="sidebar-panel">${ICONS.maps}</button>
       <button class="icon-button drawings-toggle" type="button" aria-controls="draw-panel">${ICONS.draw}</button>
+      <button class="icon-button objects-toggle" type="button" aria-controls="object-panel-body">${ICONS.objects}</button>
     </div>
     <div class="sidebar-panel" id="sidebar-panel">
       <a class="brand" href="#/">SlyMap</a>
@@ -207,6 +210,7 @@ export function createSidebar(root, manifest, { getLayers, onResize, onToggleDra
 
   const toggle = root.querySelector('.sidebar-toggle');
   const drawings = root.querySelector('.drawings-toggle');
+  const objects = root.querySelector('.objects-toggle');
   const crumbs = root.querySelector('.crumbs');
   const name = root.querySelector('.current-name');
   const location = root.querySelector('.current-location');
@@ -302,11 +306,13 @@ export function createSidebar(root, manifest, { getLayers, onResize, onToggleDra
     }
   });
   toggle.addEventListener('click', () => setOpen(root.classList.contains('collapsed')));
-  drawings.addEventListener('click', () => {
-    if (NARROW_SCREEN.matches) {
-      setOpen(false, false);   // both would cover the map
-    }
-    onToggleDrawings();
+  [[drawings, onToggleDrawings], [objects, onToggleObjects]].forEach(([button, onPress]) => {
+    button.addEventListener('click', () => {
+      if (NARROW_SCREEN.matches) {
+        setOpen(false, false);   // both would cover the map
+      }
+      onPress();
+    });
   });
   gameButtons.addEventListener('click', (event) => {
     const button = event.target.closest('button[data-game]');
@@ -320,11 +326,19 @@ export function createSidebar(root, manifest, { getLayers, onResize, onToggleDra
 
   setOpen(NARROW_SCREEN.matches ? false : readStoredOpen() ?? true, false);
 
+  function showState(button, open, title) {
+    button.setAttribute('aria-expanded', String(open));
+    button.title = title;
+    button.setAttribute('aria-label', title);
+  }
+
   return {
     setDrawingsOpen(open) {
-      drawings.setAttribute('aria-expanded', String(open));
-      drawings.title = open ? 'Hide drawings' : 'Show drawings: layers, commands, save and share';
-      drawings.setAttribute('aria-label', drawings.title);
+      showState(drawings, open, open ? 'Hide drawings' : 'Show drawings: layers, commands, save and share');
+    },
+
+    setObjectsOpen(open) {
+      showState(objects, open, open ? 'Hide objects' : 'Show objects');
     },
 
     setMap(entry) {

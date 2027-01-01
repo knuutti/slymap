@@ -25,7 +25,7 @@ heading/speed based times, drawings shown on several maps, live collaboration.
 ## How it works for the user
 
 * **Toolbar** on the map: Move, Point, Line, Route, Polygon, Box, Circle, Text;
-  snap, undo, redo; the Drawings panel. Each tool has a one-letter key.
+  snap, undo, redo. Each tool has a one-letter key.
 * **Bar at the top of the map**: says what to click next and holds the tool's
   options (colour, icon, radius). With a drawing selected it holds that
   drawing's main value, colour, duplicate and delete.
@@ -41,7 +41,8 @@ heading/speed based times, drawings shown on several maps, live collaboration.
 * **Circle**: click the centre, then click the edge or type the radius. With a
   radius typed in first, one click places the circle. Ending on an existing
   point makes a circle through that point.
-* **Drawings panel**, separate from the object panel: command line, layers with
+* **Drawings panel**, separate from the object panel and opened from the
+  sidebar's rail: share, save and open buttons, command line, layers with
   their drawings, and the selected drawing's properties.
 * **Command line**: GeoGebra's syntax; see the in-app help (`?`).
 * Map object popups have *Mark point* and *Draw circle*.

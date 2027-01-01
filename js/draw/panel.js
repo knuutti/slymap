@@ -21,7 +21,7 @@ export function createPanel(root, store, {
   let open = false;
   let editor = null;       // { key, update }
 
-  /* --- header and menu --- */
+  /* --- saving and sharing --- */
 
   const file = el('input', { type: 'file', accept: '.json,application/json', hidden: true, onchange: () => {
     if (file.files[0]) {
@@ -29,18 +29,13 @@ export function createPanel(root, store, {
     }
     file.value = '';
   } });
-  const menu = el('div', { className: 'draw-menu', hidden: true, role: 'menu' });
-  const clearItem = el('button', { type: 'button', role: 'menuitem', textContent: 'Delete all drawings', onclick: () => store.clear() });
-  const shareItem = el('button', { type: 'button', role: 'menuitem', textContent: 'Copy share link', onclick: () => onShare() });
-  const exportItem = el('button', { type: 'button', role: 'menuitem', textContent: 'Save to a file', onclick: () => onExport() });
-  menu.append(shareItem, exportItem,
-    el('button', { type: 'button', role: 'menuitem', textContent: 'Open a file…', onclick: () => file.click() }), clearItem);
-  const menuButton = iconButton('menu', 'Share, save and open', () => { menu.hidden = !menu.hidden; });
-  document.addEventListener('click', (event) => {
-    if (!menuButton.contains(event.target)) {
-      menu.hidden = true;
-    }
-  });
+  const fileButton = (name, text, title, onclick) => el('button', {
+    type: 'button', className: 'draw-text-button', title, onclick, innerHTML: icon(name),
+  }, text);
+  const shareButton = fileButton('link', 'Share', 'Copy a link that opens this map with these drawings', () => onShare());
+  const saveButton = fileButton('save', 'Save', 'Save this map\'s drawings to a file', () => onExport());
+  const openButton = fileButton('open', 'Open', 'Add the drawings from a file', () => file.click());
+  const clearButton = iconButton('trash', 'Delete all drawings on this map', () => store.clear());
 
   /* --- command line --- */
 
@@ -335,10 +330,12 @@ export function createPanel(root, store, {
     el('div', { className: 'object-panel-header' },
       el('h2', { textContent: 'Drawings' }),
       el('span', { className: 'draw-header-buttons' },
-        iconButton('add', 'New layer', () => store.addLayer()), menuButton,
+        iconButton('add', 'New layer', () => store.addLayer()), clearButton,
         iconButton('close', 'Hide drawings panel', () => setOpen(false)))),
-    menu, file,
-    el('div', { className: 'draw-command-row' }, command, helpButton), suggestions, output, help,
+    file,
+    el('div', { className: 'draw-file-row' }, shareButton, saveButton, openButton),
+    el('p', { className: 'draw-saved', textContent: 'Kept in this browser automatically.' }),
+    el('div', { className: 'draw-command-row' }, command, helpButton, suggestions), output, help,
     list, properties);
 
   function update() {
@@ -346,9 +343,9 @@ export function createPanel(root, store, {
       return;
     }
     const empty = !store.state.objects.length;
-    shareItem.disabled = empty;
-    exportItem.disabled = empty;
-    clearItem.disabled = empty && store.state.layers.length === 1;
+    shareButton.disabled = empty;
+    saveButton.disabled = empty;
+    clearButton.disabled = empty && store.state.layers.length === 1;
     renderList();
     renderEditor();
   }

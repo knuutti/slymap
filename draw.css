@@ -227,7 +227,7 @@
 #draw-panel .object-panel-header { flex: none; }
 .draw-header-buttons { display: inline-flex; }
 
-.draw-menu, .draw-suggestions {
+.draw-suggestions {
 	position: absolute;
 	z-index: 2;
 	display: flex;
@@ -236,9 +236,8 @@
 	background: var(--menu);
 	box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
 }
-.draw-menu { top: 31px; right: 4px; }
-.draw-suggestions { top: 72px; left: 8px; right: 8px; }
-.draw-menu button, .draw-suggestions button {
+.draw-suggestions { top: 100%; left: 8px; right: 8px; }
+.draw-suggestions button {
 	padding: 6px 12px;
 	border: 0;
 	background: none;
@@ -246,10 +245,14 @@
 	font-size: 12px;
 	text-align: left;
 }
-.draw-menu button:hover:enabled, .draw-suggestions button:hover { background: var(--highlight); }
-.draw-menu button:disabled { opacity: 0.5; }
+.draw-suggestions button:hover { background: var(--highlight); }
 
-.draw-command-row { display: flex; align-items: center; gap: 4px; padding: 8px 8px 4px; }
+.draw-file-row { display: flex; gap: 4px; padding: 8px 8px 0; }
+.draw-file-row .draw-text-button { display: inline-flex; flex: 1; align-items: center; justify-content: center; gap: 5px; font-size: 12px; }
+.draw-file-row svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.draw-saved { margin: 4px 10px 0; color: var(--muted); font-size: 11px; }
+
+.draw-command-row { position: relative; display: flex; align-items: center; gap: 4px; padding: 8px 8px 4px; }
 #draw-panel .draw-command { font-family: var(--mono); font-size: 12px; }
 .draw-output { margin: 0; padding: 0 10px 6px; font-size: 12px; overflow-wrap: anywhere; }
 .draw-output:empty { display: none; }

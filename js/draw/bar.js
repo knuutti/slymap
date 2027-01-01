@@ -35,7 +35,7 @@ const ToolbarControl = L.Control.extend({
   },
 });
 
-export function createToolbar(map, store, tools, { onTogglePanel }) {
+export function createToolbar(map, store, tools) {
   const toolButtons = TOOLS.map(({ id, key, title }) => {
     const button = iconButton(id, `${title} (${key})`, () => tools.setTool(tools.tool === id ? 'move' : id));
     return { id, button };
@@ -43,18 +43,16 @@ export function createToolbar(map, store, tools, { onTogglePanel }) {
   const snap = iconButton('snap', 'Snap to objects and points (hold Alt to skip)', () => tools.setSnapping(!tools.snapping));
   const undo = iconButton('undo', 'Undo (Ctrl+Z)', () => store.undo());
   const redo = iconButton('redo', 'Redo (Ctrl+Y)', () => store.redo());
-  const panel = iconButton('panel', 'Drawings: list, command line, sharing', onTogglePanel);
   const element = el('div', { className: 'draw-toolbar', role: 'toolbar', ariaLabel: 'Drawing tools' },
-    ...toolButtons.map(({ button }) => button), el('hr'), snap, undo, redo, el('hr'), panel);
+    ...toolButtons.map(({ button }) => button), el('hr'), snap, undo, redo);
   L.DomEvent.disableClickPropagation(element);
   L.DomEvent.disableScrollPropagation(element);
   new ToolbarControl({ element }).addTo(map);
 
   return {
-    update(panelOpen) {
+    update() {
       toolButtons.forEach(({ id, button }) => button.setAttribute('aria-pressed', String(tools.tool === id)));
       snap.setAttribute('aria-pressed', String(tools.snapping));
-      panel.setAttribute('aria-pressed', String(panelOpen));
       undo.disabled = !store.canUndo();
       redo.disabled = !store.canRedo();
     },

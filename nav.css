@@ -335,6 +335,11 @@ body.browsing #browse {
 	border-color: var(--line);
 }
 
+.icon-button.drawings-toggle[aria-expanded="true"] {
+	background: var(--highlight);
+	border-color: var(--accent);
+}
+
 #sidebar svg, #object-panel svg {
 	width: 18px;
 	height: 18px;

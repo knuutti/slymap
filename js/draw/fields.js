@@ -22,7 +22,6 @@ const ICON_PATHS = {
   snap: '<path d="M6 4v8a6 6 0 0 0 12 0V4h-4v8a2 2 0 0 1-4 0V4zM6 8h4M14 8h4"/>',
   undo: '<path d="M8 4L3 9l5 5M3 9h11a6 6 0 0 1 0 12h-3"/>',
   redo: '<path d="M16 4l5 5-5 5M21 9H10a6 6 0 0 0 0 12h3"/>',
-  panel: '<path d="M4 6h3M10 6h10M4 12h3M10 12h10M4 18h3M10 18h10"/>',
   copy: '<path d="M9 9h11v11H9zM5 15H4V4h11v1"/>',
   trash: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',
   more: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/>',
@@ -30,7 +29,9 @@ const ICON_PATHS = {
   expand: '<path d="M9 6l6 6-6 6"/>',
   add: '<path d="M12 5v14M5 12h14"/>',
   lock: '<path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/>',
-  menu: '<circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/>',
+  link: '<path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/>',
+  save: '<path d="M12 4v11M7 10l5 5 5-5M4 20h16"/>',
+  open: '<path d="M3 19V5h6l2 3h10v11z"/>',
   pencil: '<path d="M4 20l1-4L16 5l3 3L8 19z"/>',
 };
 export const icon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON_PATHS[name]}</svg>`;

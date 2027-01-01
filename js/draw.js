@@ -22,8 +22,9 @@ const isTyping = (target) => target instanceof Element &&
 
 /* getMapObjects() returns the map objects that are shown, as
  * { x, y, z?, label }; linkTo(text) the address that opens the current map
- * with a shared drawing; onResize() is called when the panel's width changes. */
-export function setupDrawing(map, panelRoot, { getMapObjects, linkTo, onResize }) {
+ * with a shared drawing; onResize() is called when the panel's width changes;
+ * onPanelToggle(open) when it opens or closes, never during setup. */
+export function setupDrawing(map, panelRoot, { getMapObjects, linkTo, onResize, onPanelToggle }) {
   const store = createStore(safeStorage());
   const view = createView(map, store);
   let projection = null;
@@ -39,7 +40,8 @@ export function setupDrawing(map, panelRoot, { getMapObjects, linkTo, onResize }
     cancelAnimationFrame(frame);
     frame = 0;
     view.render(tools.scene());
-    toolbar.update(panel.open);
+    toolbar.update();
+    onPanelToggle(panel.open);
     bar.update();
     panel.update();
   }
@@ -145,7 +147,7 @@ export function setupDrawing(map, panelRoot, { getMapObjects, linkTo, onResize }
     },
   });
 
-  const toolbar = createToolbar(map, store, tools, { onTogglePanel: () => panel.setOpen(!panel.open) });
+  const toolbar = createToolbar(map, store, tools);
   const bar = createBar(map, store, tools, {
     onMore: () => panel.setOpen(true),
     countInside: (object) => insideList(object)?.reduce((sum, { count }) => sum + count, 0) ?? null,
@@ -244,6 +246,8 @@ export function setupDrawing(map, panelRoot, { getMapObjects, linkTo, onResize }
         store.add({ type: 'point', pts: [pt], name });
       }
     },
+
+    togglePanel: () => panel.setOpen(!panel.open),
 
     /* The map objects that are shown changed. */
     refresh: render,

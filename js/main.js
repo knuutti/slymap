@@ -37,6 +37,7 @@ const drawing = setupDrawing(map, document.getElementById('draw-panel'), {
     return `${location.origin}${location.pathname}${hash}${hash.includes('?') ? '&' : '?'}draw=${text}`;
   },
   onResize: () => map.invalidateSize(),
+  onPanelToggle: (open) => sidebar.setDrawingsOpen(open),
 });
 const objectPanel = createObjectPanel(document.getElementById('object-panel'), {
   onToggle: toggleLayer,
@@ -51,6 +52,7 @@ const currentLayers = () => current ? [...current.enabled, ...current.carried] :
 
 const sidebar = createSidebar(document.getElementById('sidebar'), manifest, {
   getLayers: currentLayers,
+  onToggleDrawings: () => drawing.togglePanel(),
   onResize: () => map.invalidateSize(),
 });
 const browse = createBrowse(document.getElementById('browse'), manifest);

@@ -7,7 +7,7 @@ const NARROW_SCREEN = window.matchMedia('(max-width: 700px)');
 const PANEL_STATE_KEY = 'slymap.objectPanelOpen';
 
 const ICONS = {
-  layers: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5zM3 13l9 5 9-5"/></svg>',
+  layers: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5l9 5-9 5-9-5 9-5zM3 14.5l9 5 9-5"/></svg>',
   expand: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
   close: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
 };

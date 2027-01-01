@@ -102,9 +102,10 @@ export function createObjectPanel(root, {
     checkbox.addEventListener('change', () => onChange(checkbox.checked));
     return {
       label,
-      checkbox,
       set(shown, total) {
-        checkbox.checked = shown > 0;
+        // partly shown isn't checked, so a click on it shows all of them
+        checkbox.checked = shown > 0 && shown === total;
+        checkbox.indeterminate = shown > 0 && shown < total;
         label.classList.toggle('on', shown > 0);
         label.classList.toggle('partial', shown > 0 && shown < total);
         label.querySelector('.object-count').textContent =
@@ -203,7 +204,7 @@ export function createObjectPanel(root, {
     element.append(header);
 
     const row = {
-      type, element, checkbox: check.checkbox, text: layer.label.toLowerCase(), details: null,
+      type, element, text: layer.label.toLowerCase(), details: null,
       update(enabled, hidden) {
         const on = enabled.has(type);
         check.set(on ? layer.items.filter((item) => !hidden.has(item.id)).length : 0, layer.items.length);
@@ -254,7 +255,7 @@ export function createObjectPanel(root, {
     setEnabled(enabled, hidden = new Set()) {
       state = { enabled, hidden };
       rows.forEach((row) => row.update(enabled, hidden));
-      const count = rows.filter((row) => row.checkbox.checked).length;
+      const count = rows.filter((row) => enabled.has(row.type)).length;
       // always in place, so the rows below don't move when a type is switched
       summary.querySelector('span').textContent =
         count ? `${count} ${count == 1 ? 'type' : 'types'} shown` : 'No layers selected';

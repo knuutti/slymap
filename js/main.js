@@ -40,7 +40,7 @@ const drawing = setupDrawing(map, document.getElementById('draw-panel'), {
   onPanelToggle: (open) => sidebar.setDrawingsOpen(open),
 });
 const objectPanel = createObjectPanel(document.getElementById('object-panel'), {
-  onToggle: toggleLayer,
+  onToggle: toggleAllObjects,
   onToggleObjects: toggleObjects,
   onHighlight: highlightObject,
   onClear: () => setEnabledLayers([]),
@@ -142,6 +142,11 @@ function toggleLayer(type, on) {
     types.delete(type);
   }
   setEnabledLayers([...types, ...current.carried]);
+}
+
+/* Switches a type with all of its objects, also those hidden one by one. */
+function toggleAllObjects(type, on) {
+  toggleObjects(type, current.layers[type].items.map((item) => item.id), on);
 }
 
 /* Shows or hides single objects of a type. Showing one while the type is off

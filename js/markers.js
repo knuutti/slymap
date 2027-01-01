@@ -125,6 +125,8 @@ function getPopup(item, label, filename, findMap, id, at) {
     `<p><button type="button" class="popup-hide" data-id="${id}">Hide this object</button>` +
     (at ? ` <button type="button" class="popup-draw" data-draw="point" data-id="${id}">Mark point</button>` +
       ` <button type="button" class="popup-draw" data-draw="circle" data-id="${id}">Draw circle</button>` : '') + '</p>' +
+    (hasHiddenRadius(item)
+      ? '<p><label class="popup-keep-radius"><input type="checkbox"> Keep despawn radius on the map</label></p>' : '') +
     '<p><span class="emphasize">position:</span> ' + item.position.map(Math.round).join(', ') + '</p>' +
     '<p><span class="emphasize">file:</span> ' + filename + '</p>' +
     model +
@@ -133,16 +135,40 @@ function getPopup(item, label, filename, findMap, id, at) {
   );
 }
 
-/* A circle around a marker while its popup is open. */
+/* Has its despawn radius only as a number, not drawn as the object's shape. */
+function hasHiddenRadius(item) {
+  return Boolean(item.parameters?.despawnRadius && !item.parameters.radius);
+}
+
+/* A circle around a marker while its popup is open, or for as long as the
+ * marker is on the map when the popup's "Keep despawn radius" is ticked. */
 function showRadiusWithPopup(layer, radius, color) {
   let circle = null;
-  layer.on('popupopen', () => {
-    circle = L.circle(layer.getLatLng(), { color, radius, fillOpacity: 0.1, interactive: false }).addTo(layer._map);
+  let open = false;
+  let keep = false;
+  const update = (onMap) => {
+    if (onMap && (open || keep)) {
+      circle ??= L.circle(layer.getLatLng(), { color, radius, fillOpacity: 0.1, interactive: false }).addTo(layer._map);
+    } else {
+      circle?.remove();
+      circle = null;
+    }
+  };
+  layer.on('popupopen', ({ popup }) => {
+    open = true;
+    update(true);
+    const checkbox = popup.getElement().querySelector('.popup-keep-radius input');
+    checkbox.checked = keep;
+    checkbox.onchange = () => {
+      keep = checkbox.checked;
+    };
   });
   layer.on('popupclose', () => {
-    circle?.remove();
-    circle = null;
+    open = false;
+    update(Boolean(layer._map));
   });
+  layer.on('add', () => update(true));
+  layer.on('remove', () => update(false));
 }
 
 /* Long outlines would fill the whole popup, so only their length is shown. */
@@ -228,7 +254,7 @@ export async function loadMapLayers(mapDef, projection, markerTypes, findMap) {
       });
       layer.bindPopup(getPopup(item, style.label, filename, findMap, id, at), { maxWidth: 550 })
         .addTo(layers[type].group);
-      if (item.parameters?.despawnRadius && !item.parameters.radius) {
+      if (hasHiddenRadius(item)) {
         showRadiusWithPopup(layer, projection.toMapLength(item.parameters.despawnRadius), style.color);
       }
     });
